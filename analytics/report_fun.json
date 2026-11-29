@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-11-28T14:56:56.077762+00:00",
+  "generated": "2026-11-29T14:56:24.894303+00:00",
   "subscribers": "38",
-  "total_views": "31625",
+  "total_views": "32003",
   "videos_analysed": 399,
-  "median_views_per_day": 0.79,
+  "median_views_per_day": 0.84,
   "top_10": [
-    {
-      "title": "Why Your Household Fridge Doesn't Create Cold! \ud83e\uddca #home #science #physics",
-      "views": 96,
-      "vpd": 174.55,
-      "verdict": "WINNER",
-      "id": "AG54PqlpnXs"
-    },
-    {
-      "title": "Why Your Refrigerator Is Actually Heating Your Kitchen",
-      "views": 67,
-      "vpd": 134.0,
-      "verdict": "TOO_NEW",
-      "id": "SFnpRwEppdw"
-    },
     {
       "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
       "views": 996,
-      "vpd": 130.98,
+      "vpd": 115.76,
       "verdict": "WINNER",
       "id": "H5wkIPZSiwU"
     },
     {
       "title": "Why Crabs Only Walk Sideways! \ud83e\udd80 #facts #animals #biology",
       "views": 1140,
-      "vpd": 117.37,
+      "vpd": 106.42,
       "verdict": "WINNER",
       "id": "MjY9tGAYJxA"
     },
     {
-      "title": "Is Your Toilet Bowl Water Clean?",
-      "views": 220,
-      "vpd": 89.8,
+      "title": "Why Your Bones Aren't Solid Like Concrete! \ud83e\uddb4 #skeleton #biology #science",
+      "views": 64,
+      "vpd": 104.49,
       "verdict": "WINNER",
-      "id": "lncHB594ENQ"
+      "id": "ZVAvzHOhzHw"
     },
     {
-      "title": "Why Does Your Earwax Move Out By Itself? \ud83d\udc42 #facts #biology #body",
-      "views": 282,
-      "vpd": 87.44,
+      "title": "Why Your Ears Don't Just Hear Through Air! \ud83c\udfa7 #biology #science #senses",
+      "views": 48,
+      "vpd": 78.37,
       "verdict": "WINNER",
-      "id": "zUEKXcYpnZc"
+      "id": "SuBVUfm-cQ0"
     },
     {
       "title": "Does Browning Meat Really Seal In The Juices? \ud83e\udd69 #food #cooking #science",
       "views": 1042,
-      "vpd": 75.35,
+      "vpd": 70.27,
       "verdict": "WINNER",
       "id": "uUiRYvkF410"
     },
     {
-      "title": "Does Your Body Make a Liter of Mucus Daily? \ud83d\udca7 #body #biology #health",
-      "views": 87,
-      "vpd": 56.59,
+      "title": "Why Does Your Earwax Move Out By Itself? \ud83d\udc42 #facts #biology #body",
+      "views": 282,
+      "vpd": 66.75,
       "verdict": "WINNER",
-      "id": "jzh0LjI9KQo"
+      "id": "zUEKXcYpnZc"
     },
     {
-      "title": "Why Your Car Tires Don't Just Roll on Air! \ud83d\ude97 #cars #physics #science",
-      "views": 29,
-      "vpd": 53.13,
+      "title": "Why Your Household Fridge Doesn't Create Cold! \ud83e\uddca #home #science #physics",
+      "views": 102,
+      "vpd": 65.98,
       "verdict": "WINNER",
-      "id": "FkgUuqDvsKM"
+      "id": "AG54PqlpnXs"
     },
     {
-      "title": "Why Does Spicy Food Burn When You Poop? \ud83c\udf36\ufe0f #food #science #biology",
-      "views": 191,
-      "vpd": 52.39,
+      "title": "Is Your Toilet Bowl Water Clean?",
+      "views": 218,
+      "vpd": 63.19,
       "verdict": "WINNER",
-      "id": "-5OnIbNGvS8"
+      "id": "lncHB594ENQ"
+    },
+    {
+      "title": "Why Do You Feel Heavy After Eating Pasta?",
+      "views": 34,
+      "vpd": 55.51,
+      "verdict": "WINNER",
+      "id": "W1IcvUDpNE0"
+    },
+    {
+      "title": "Why Your Refrigerator Is Actually Heating Your Kitchen",
+      "views": 66,
+      "vpd": 45.13,
+      "verdict": "WINNER",
+      "id": "SFnpRwEppdw"
     }
   ],
   "bottom_5": [
@@ -134,9 +134,21 @@
       "rate": 0.88
     },
     {
+      "tag": "fire",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
+    },
+    {
       "tag": "digestion",
       "wins": 4,
       "seen": 6,
+      "rate": 0.67
+    },
+    {
+      "tag": "sound",
+      "wins": 2,
+      "seen": 3,
       "rate": 0.67
     },
     {
@@ -174,25 +186,13 @@
       "wins": 2,
       "seen": 3,
       "rate": 0.67
-    },
-    {
-      "tag": "myths",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "ice",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 128,
-    "AVERAGE": 124,
-    "UNDERPERFORMER": 141,
-    "TOO_NEW": 6
+    "WINNER": 133,
+    "AVERAGE": 122,
+    "UNDERPERFORMER": 137,
+    "TOO_NEW": 7
   },
   "engagement_top_15": [
     {
@@ -226,6 +226,16 @@
       "id": "H1TSCAUs1Ck"
     },
     {
+      "title": "Is Your Window Glass Melting Slowly?",
+      "views": 32,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 31.25,
+      "comment_rate": 31.25,
+      "engagement": 187.5,
+      "id": "iwnaZ7cP8vc"
+    },
+    {
       "title": "Why Water Actually Puts Out Fire \ud83d\udd25 #facts #science #physics",
       "views": 32,
       "likes": 1,
@@ -246,14 +256,14 @@
       "id": "TCV0RXzZjz4"
     },
     {
-      "title": "Is Your Window Glass Melting Slowly?",
-      "views": 33,
-      "likes": 1,
+      "title": "Why Your Car Tires Don't Just Roll on Air! \ud83d\ude97 #cars #physics #science",
+      "views": 30,
+      "likes": 0,
       "comments": 1,
-      "like_rate": 30.3,
-      "comment_rate": 30.3,
-      "engagement": 181.82,
-      "id": "iwnaZ7cP8vc"
+      "like_rate": 0.0,
+      "comment_rate": 33.33,
+      "engagement": 166.67,
+      "id": "FkgUuqDvsKM"
     },
     {
       "title": "Does the Sun control your tides? #facts#science#ocean",
@@ -334,29 +344,9 @@
       "comment_rate": 30.3,
       "engagement": 151.52,
       "id": "6vMttpeahfM"
-    },
-    {
-      "title": "Does your voice sound different to you? #biology#senses#perception",
-      "views": 33,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 30.3,
-      "engagement": 151.52,
-      "id": "FPTJ9yfd01M"
     }
   ],
   "engagement_bottom_10": [
-    {
-      "title": "How Much Iron Is Inside Your Human Blood? \ud83e\ude78 #facts #biology #science",
-      "views": 404,
-      "likes": 2,
-      "comments": 1,
-      "like_rate": 4.95,
-      "comment_rate": 2.48,
-      "engagement": 17.33,
-      "id": "oK7bmCh9zzY"
-    },
     {
       "title": "Why Guinness Bubbles Actually Sink! \ud83c\udf7a #facts #physics #science",
       "views": 353,
@@ -386,6 +376,16 @@
       "comment_rate": 0.0,
       "engagement": 15.87,
       "id": "_neGl3E7AgM"
+    },
+    {
+      "title": "Why Your Bones Aren't Solid Like Concrete! \ud83e\uddb4 #skeleton #biology #science",
+      "views": 64,
+      "likes": 1,
+      "comments": 0,
+      "like_rate": 15.62,
+      "comment_rate": 0.0,
+      "engagement": 15.62,
+      "id": "ZVAvzHOhzHw"
     },
     {
       "title": "Does the moon change size? #facts#astronomy#perception",
@@ -448,5 +448,5 @@
       "id": "KQ268yfUGrY"
     }
   ],
-  "median_engagement": 72.46
+  "median_engagement": 72.73
 }
