@@ -1,33 +1,33 @@
 # Is anything silently dead?
 
-Checked 2026-11-28. A green workflow run only means the script exited zero. These are the numbers that go quiet instead of loud.
+Checked 2026-11-29. A green workflow run only means the script exited zero. These are the numbers that go quiet instead of loud.
 
 ## History
 
-    data written           2026-11-27 (1 days ago)
-    last upload            2026-11-27 (1 days ago)
-    documentary topics     65 left of 110, 7 a week -> 9.3 weeks
+    data written           2026-11-28 (1 days ago)
+    last upload            2026-11-28 (1 days ago)
+    documentary topics     64 left of 110, 7 a week -> 9.1 weeks
     shorts a day           10
-    subscribe test         216 videos assigned
-    last 7 days            4214 views, 42 likes, 16 comments
+    subscribe test         226 videos assigned
+    last 7 days            4757 views, 51 likes, 13 comments
 
 ## Rise
 
-    data written           2026-11-27 (1 days ago)
-    last upload            2026-11-27 (1 days ago)
-    documentary topics     84 left of 127, 4 a week -> 21.0 weeks
+    data written           2026-11-28 (1 days ago)
+    last upload            2026-11-28 (1 days ago)
+    documentary topics     87 left of 130, 4 a week -> 21.8 weeks
     shorts a day           10
-    subscribe test         108 videos assigned
-    last 7 days            1584 views, 23 likes, 6 comments
+    subscribe test         118 videos assigned
+    last 7 days            3192 views, 53 likes, 11 comments
 
 ## FaRu Fact
 
-    data written           2026-11-27 (1 days ago)
-    last upload            2026-11-27 (1 days ago)
+    data written           2026-11-28 (1 days ago)
+    last upload            2026-11-28 (1 days ago)
     documentary topics     47 left of 87, 4 a week -> 11.8 weeks
     shorts a day           10
-    subscribe test         162 videos assigned
-    last 7 days            2070 views, 17 likes, 24 comments
+    subscribe test         172 videos assigned
+    last 7 days            1499 views, 13 likes, 25 comments
 
 ## Publishable scripts left, after the gate
 

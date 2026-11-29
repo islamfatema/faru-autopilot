@@ -6,22 +6,22 @@ The question changed on 2026-11-24. Placement was the old one and it is answered
 
 ## History That Explains the World
 
-    ends with the four-word ask  n=  6     669 views   0 subs   0.00 per 1k    63% watched
-    no ask, next-video card only n=  6     413 views   0 subs   0.00 per 1k    68% watched
+    ends with the four-word ask  n=  8    1402 views   0 subs   0.00 per 1k    62% watched
+    no ask, next-video card only n= 10    1409 views   1 subs   0.71 per 1k    63% watched
 
-    Too early to read. Needs 15 videos and 1500 views in each half; has 6/6 videos and 669/413 views.
+    Too early to read. Needs 15 videos and 1500 views in each half; has 8/10 videos and 1402/1409 views.
 
 ## Rise With Fate
 
-    ends with the four-word ask  n=  6     727 views   0 subs   0.00 per 1k   100% watched
-    no ask, next-video card only n=  5     287 views   0 subs   0.00 per 1k    52% watched
+    ends with the four-word ask  n= 13    1890 views   0 subs   0.00 per 1k    69% watched
+    no ask, next-video card only n= 10     899 views   2 subs   2.22 per 1k    60% watched
 
-    Too early to read. Needs 15 videos and 1500 views in each half; has 6/5 videos and 727/287 views.
+    Too early to read. Needs 15 videos and 1500 views in each half; has 13/10 videos and 1890/899 views.
 
 ## FaRu Fact
 
-    ends with the four-word ask  n=  5     113 views   0 subs   0.00 per 1k    28% watched
-    no ask, next-video card only n=  7     258 views   0 subs   0.00 per 1k    20% watched
+    ends with the four-word ask  n= 11     339 views   0 subs   0.00 per 1k    39% watched
+    no ask, next-video card only n= 11     728 views   0 subs   0.00 per 1k    35% watched
 
-    Too early to read. Needs 15 videos and 1500 views in each half; has 5/7 videos and 113/258 views.
+    Too early to read. Needs 15 videos and 1500 views in each half; has 11/11 videos and 339/728 views.
 
