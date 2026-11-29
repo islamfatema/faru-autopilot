@@ -1,21 +1,21 @@
 {
  "channel": "FaRu Fact",
- "start": "2026-10-31",
- "end": "2026-11-27",
+ "start": "2026-11-01",
+ "end": "2026-11-28",
  "channel_totals": {
-  "views": 9819,
-  "estimatedMinutesWatched": 1176,
+  "views": 10584,
+  "estimatedMinutesWatched": 1226,
   "averageViewDuration": 19,
-  "averageViewPercentage": 46.77,
-  "subscribersGained": 9,
-  "subscribersLost": 2,
-  "likes": 81,
-  "comments": 70,
+  "averageViewPercentage": 46.91,
+  "subscribersGained": 10,
+  "subscribersLost": 1,
+  "likes": 82,
+  "comments": 80,
   "shares": 2
  },
  "impressions": 0,
  "ctr": 0,
- "subs_per_1k": 0.92,
+ "subs_per_1k": 0.94,
  "videos": [
   {
    "id": "MjY9tGAYJxA",
@@ -88,6 +88,16 @@
    "minutes_watched": 27
   },
   {
+   "id": "zUEKXcYpnZc",
+   "title": "Why Does Your Earwax Move Out By Itself? \ud83d\udc42 #facts #biology #body",
+   "views": 278,
+   "pct_viewed": 33.39,
+   "avg_duration": 14,
+   "subs_gained": 0,
+   "subs_per_1k": 0.0,
+   "minutes_watched": 17
+  },
+  {
    "id": "A9w2CkhFFps",
    "title": "Why Does Your Dry Skeleton Weigh So Little? \ud83e\uddb4 #body #science #skeleton",
    "views": 269,
@@ -118,24 +128,14 @@
    "minutes_watched": 22
   },
   {
-   "id": "zUEKXcYpnZc",
-   "title": "Why Does Your Earwax Move Out By Itself? \ud83d\udc42 #facts #biology #body",
-   "views": 198,
-   "pct_viewed": 35.27,
-   "avg_duration": 14,
+   "id": "lncHB594ENQ",
+   "title": "Is Your Toilet Bowl Water Clean?",
+   "views": 226,
+   "pct_viewed": 55.63,
+   "avg_duration": 10,
    "subs_gained": 0,
    "subs_per_1k": 0.0,
-   "minutes_watched": 13
-  },
-  {
-   "id": "mvT5JCBaMCY",
-   "title": "Does a Watermelon Seed Grow Inside You? \ud83c\udf49 #food #body #science",
-   "views": 163,
-   "pct_viewed": 43.39,
-   "avg_duration": 8,
-   "subs_gained": 0,
-   "subs_per_1k": 0.0,
-   "minutes_watched": 7
+   "minutes_watched": 10
   }
  ]
 }
