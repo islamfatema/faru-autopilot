@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-11-29T14:56:24.894303+00:00",
-  "subscribers": "38",
-  "total_views": "32003",
+  "generated": "2026-11-30T18:09:39.189188+00:00",
+  "subscribers": "39",
+  "total_views": "32312",
   "videos_analysed": 399,
-  "median_views_per_day": 0.84,
+  "median_views_per_day": 0.88,
   "top_10": [
     {
       "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
       "views": 996,
-      "vpd": 115.76,
+      "vpd": 102.28,
       "verdict": "WINNER",
       "id": "H5wkIPZSiwU"
     },
     {
       "title": "Why Crabs Only Walk Sideways! \ud83e\udd80 #facts #animals #biology",
       "views": 1140,
-      "vpd": 106.42,
+      "vpd": 96.2,
       "verdict": "WINNER",
       "id": "MjY9tGAYJxA"
     },
     {
-      "title": "Why Your Bones Aren't Solid Like Concrete! \ud83e\uddb4 #skeleton #biology #science",
-      "views": 64,
-      "vpd": 104.49,
-      "verdict": "WINNER",
-      "id": "ZVAvzHOhzHw"
-    },
-    {
-      "title": "Why Your Ears Don't Just Hear Through Air! \ud83c\udfa7 #biology #science #senses",
-      "views": 48,
-      "vpd": 78.37,
-      "verdict": "WINNER",
-      "id": "SuBVUfm-cQ0"
-    },
-    {
       "title": "Does Browning Meat Really Seal In The Juices? \ud83e\udd69 #food #cooking #science",
       "views": 1042,
-      "vpd": 70.27,
+      "vpd": 65.28,
       "verdict": "WINNER",
       "id": "uUiRYvkF410"
     },
     {
+      "title": "Why Does Your Jawbone Bite With So Much Force?",
+      "views": 43,
+      "vpd": 60.35,
+      "verdict": "WINNER",
+      "id": "bQiYGc8ct0o"
+    },
+    {
+      "title": "Why Your Bones Aren't Solid Like Concrete! \ud83e\uddb4 #skeleton #biology #science",
+      "views": 104,
+      "vpd": 59.57,
+      "verdict": "WINNER",
+      "id": "ZVAvzHOhzHw"
+    },
+    {
+      "title": "Why Are Your Eyeballs Immune To Your Immune System? \ud83d\udc41\ufe0f #body #science #biology",
+      "views": 34,
+      "vpd": 55.14,
+      "verdict": "WINNER",
+      "id": "iDm5FAY7QMc"
+    },
+    {
       "title": "Why Does Your Earwax Move Out By Itself? \ud83d\udc42 #facts #biology #body",
       "views": 282,
-      "vpd": 66.75,
+      "vpd": 52.63,
       "verdict": "WINNER",
       "id": "zUEKXcYpnZc"
     },
     {
-      "title": "Why Your Household Fridge Doesn't Create Cold! \ud83e\uddca #home #science #physics",
-      "views": 102,
-      "vpd": 65.98,
-      "verdict": "WINNER",
-      "id": "AG54PqlpnXs"
+      "title": "Earth's Year Isn't Exactly 365 Days Long! \ud83d\uddd3\ufe0f #facts #space #science",
+      "views": 24,
+      "vpd": 48.0,
+      "verdict": "TOO_NEW",
+      "id": "hIx2WO9OCAE"
     },
     {
       "title": "Is Your Toilet Bowl Water Clean?",
-      "views": 218,
-      "vpd": 63.19,
+      "views": 219,
+      "vpd": 47.78,
       "verdict": "WINNER",
       "id": "lncHB594ENQ"
     },
     {
-      "title": "Why Do You Feel Heavy After Eating Pasta?",
-      "views": 34,
-      "vpd": 55.51,
+      "title": "Why Your Household Fridge Doesn't Create Cold! \ud83e\uddca #home #science #physics",
+      "views": 106,
+      "vpd": 39.5,
       "verdict": "WINNER",
-      "id": "W1IcvUDpNE0"
-    },
-    {
-      "title": "Why Your Refrigerator Is Actually Heating Your Kitchen",
-      "views": 66,
-      "vpd": 45.13,
-      "verdict": "WINNER",
-      "id": "SFnpRwEppdw"
+      "id": "AG54PqlpnXs"
     }
   ],
   "bottom_5": [
@@ -140,25 +140,19 @@
       "rate": 0.75
     },
     {
+      "tag": "kitchen",
+      "wins": 8,
+      "seen": 12,
+      "rate": 0.67
+    },
+    {
       "tag": "digestion",
       "wins": 4,
       "seen": 6,
       "rate": 0.67
     },
     {
-      "tag": "sound",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
       "tag": "display",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "safety",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -176,23 +170,29 @@
       "rate": 0.67
     },
     {
-      "tag": "cooking",
+      "tag": "reflex",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     },
     {
-      "tag": "reflex",
+      "tag": "myths",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "ice",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 133,
-    "AVERAGE": 122,
-    "UNDERPERFORMER": 137,
-    "TOO_NEW": 7
+    "WINNER": 140,
+    "AVERAGE": 121,
+    "UNDERPERFORMER": 134,
+    "TOO_NEW": 4
   },
   "engagement_top_15": [
     {
@@ -256,6 +256,26 @@
       "id": "TCV0RXzZjz4"
     },
     {
+      "title": "Why Are Your Eyeballs Immune To Your Immune System? \ud83d\udc41\ufe0f #body #science #biology",
+      "views": 34,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 29.41,
+      "comment_rate": 29.41,
+      "engagement": 176.47,
+      "id": "iDm5FAY7QMc"
+    },
+    {
+      "title": "Why Do You Feel Heavy After Eating Pasta?",
+      "views": 36,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 27.78,
+      "comment_rate": 27.78,
+      "engagement": 166.67,
+      "id": "W1IcvUDpNE0"
+    },
+    {
       "title": "Why Your Car Tires Don't Just Roll on Air! \ud83d\ude97 #cars #physics #science",
       "views": 30,
       "likes": 0,
@@ -286,6 +306,16 @@
       "id": "mjKiSxffw_c"
     },
     {
+      "title": "Why Does Your Body Ache All the Time? \ud83e\uddb4 #body #science #health",
+      "views": 37,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 27.03,
+      "comment_rate": 27.03,
+      "engagement": 162.16,
+      "id": "2pN5EDqXEF8"
+    },
+    {
       "title": "Is a watermelon a berry? #facts#shorts#food",
       "views": 31,
       "likes": 0,
@@ -314,39 +344,19 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "9APZk4QmZ28"
-    },
-    {
-      "title": "Does your body burn more calories when cold? #facts#science#biology",
-      "views": 32,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 31.25,
-      "engagement": 156.25,
-      "id": "-Eo-0Rc3RCk"
-    },
-    {
-      "title": "Why Does Your Heart Beat Faster When You Stand Up? \ud83e\udec0 #body #science #heart",
-      "views": 33,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 30.3,
-      "engagement": 151.52,
-      "id": "naB8Q7L-9AE"
-    },
-    {
-      "title": "How many folds to reach the moon? #facts#shorts#math",
-      "views": 33,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 30.3,
-      "engagement": 151.52,
-      "id": "6vMttpeahfM"
     }
   ],
   "engagement_bottom_10": [
+    {
+      "title": "How Much Iron Is Inside Your Human Blood? \ud83e\ude78 #facts #biology #science",
+      "views": 404,
+      "likes": 2,
+      "comments": 1,
+      "like_rate": 4.95,
+      "comment_rate": 2.48,
+      "engagement": 17.33,
+      "id": "oK7bmCh9zzY"
+    },
     {
       "title": "Why Guinness Bubbles Actually Sink! \ud83c\udf7a #facts #physics #science",
       "views": 353,
@@ -376,16 +386,6 @@
       "comment_rate": 0.0,
       "engagement": 15.87,
       "id": "_neGl3E7AgM"
-    },
-    {
-      "title": "Why Your Bones Aren't Solid Like Concrete! \ud83e\uddb4 #skeleton #biology #science",
-      "views": 64,
-      "likes": 1,
-      "comments": 0,
-      "like_rate": 15.62,
-      "comment_rate": 0.0,
-      "engagement": 15.62,
-      "id": "ZVAvzHOhzHw"
     },
     {
       "title": "Does the moon change size? #facts#astronomy#perception",
@@ -448,5 +448,5 @@
       "id": "KQ268yfUGrY"
     }
   ],
-  "median_engagement": 72.73
+  "median_engagement": 73.53
 }
