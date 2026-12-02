@@ -141,24 +141,32 @@ def draw_banner(path, w=2048, h=1152):
         k = i / float(h)
         d.rectangle([0, i, w, i + 6],
                     fill=(int(18 + 30 * k), int(20 + 26 * k), int(46 + 60 * k)))
-    cx, cy = w / 2.0, h / 2.0
-    # the dancing shapes from the videos, across the safe strip
-    for i, col in enumerate(SEN.POP[:7]):
-        x = cx - 520 + i * 173
-        y = cy - 20 + (40 if i % 2 else -40)
-        SEN.shape(d, i % 5, x, y, 74, col, 0.3 * i, 0.6)
-    f = font(150)
+    cx = w / 2.0
+    # Everything lives inside the strip every device shows: 1235x338 centred,
+    # which on a 2048x1152 banner is y 407 to 745. The first version put the
+    # title and the shapes at the same height and the words sat on top of the
+    # faces.
+    top = (h - 338) / 2.0
+    f = font(118)
     t = "LuluLand Baby"
     tw = d.textlength(t, font=f)
+    ty = top + 6
     for dx in (-6, 0, 6):
         for dy in (-6, 0, 6):
             if dx or dy:
-                d.text((cx - tw / 2 + dx, cy - 185 + dy), t, font=f, fill=(12, 12, 22))
-    d.text((cx - tw / 2, cy - 185), t, font=f, fill=(255, 255, 255))
-    f2 = font(58)
-    s = "colours  -  counting  -  shapes  -  animal sounds"
-    sw = d.textlength(s, font=f2)
-    d.text((cx - sw / 2, cy + 110), s, font=f2, fill=(255, 226, 120))
+                d.text((cx - tw / 2 + dx, ty + dy), t, font=f, fill=(12, 12, 22))
+    d.text((cx - tw / 2, ty), t, font=f, fill=(255, 255, 255))
+
+    # the dancing shapes, in their own band under the title
+    sy = top + 192
+    for i, col in enumerate(SEN.POP[:7]):
+        x = cx - 468 + i * 156
+        SEN.shape(d, i % 5, x, sy + (16 if i % 2 else -16), 52, col, 0.3 * i, 0.6)
+
+    f2 = font(50)
+    s2 = "colours  -  counting  -  shapes  -  animal sounds"
+    sw = d.textlength(s2, font=f2)
+    d.text((cx - sw / 2, top + 276), s2, font=f2, fill=(255, 226, 120))
     img.save(path)
     return path
 
