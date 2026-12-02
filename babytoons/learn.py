@@ -44,6 +44,7 @@ from PIL import ImageFont  # noqa: E402
 import draw as D  # noqa: E402
 import sensory as SEN  # noqa: E402
 import sing as S  # noqa: E402
+import sfx as FX  # noqa: E402
 
 FPS = 24
 FONTS = [r"C:\Windows\Fonts\ARLRDBD.TTF", r"C:\Windows\Fonts\comicbd.ttf",
@@ -141,6 +142,38 @@ def confetti(s, t, n=26):
         s.d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=c)
 
 
+def host(s, u, mood="watch"):
+    """A friendly face in the corner through the whole video.
+
+    A baby holds on a face longer than on anything else, and the same face
+    every time is what makes a channel a place rather than a pile of videos.
+    It reacts: it waits with them, it is surprised with them, it claps.
+    """
+    x, y, r = s.w * 0.845, s.h * 0.165, 120
+    if mood == "clap":
+        bob = abs(math.sin(u * math.pi * 8)) * 22
+        for sx in (-1, 1):
+            hx = x + sx * (r * 0.9 + math.sin(u * math.pi * 8) * 20 * sx)
+            s.d.ellipse([hx - 34, y + r * 0.5 - 34, hx + 34, y + r * 0.5 + 34],
+                        fill=(255, 226, 190), outline=D.INK, width=7)
+    else:
+        bob = math.sin(u * math.pi * 3) * 10
+    D.CHARACTERS["bunny"](s, x, y - bob, r, u,
+                          talking=0.8 if mood == "clap" else 0.0)
+
+
+def peekaboo(s, u, col, shp):
+    """Two hands over the thing, opening. The single most reliable way there
+    is to keep a one-year-old looking at a screen."""
+    open_amt = D.ease(min(1.0, max(0.0, (u - 0.45) * 2.4)))
+    SEN.shape(s.d, shp, s.w * 0.5, s.h * 0.46, 290, col, u * 3,
+              0.4 + 0.6 * open_amt)
+    for sx in (-1, 1):
+        hx = s.w * 0.5 + sx * (120 + open_amt * 520)
+        s.d.ellipse([hx - 230, s.h * 0.46 - 260, hx + 230, s.h * 0.46 + 260],
+                    fill=(255, 226, 190), outline=D.INK, width=14)
+
+
 def segment_frames(s_dir, idx0, item, ask_secs, reveal_secs, fun_secs, kind):
     """Draw one lesson. Returns how many frames were written."""
     word, col, shp, _line = item
@@ -166,6 +199,7 @@ def segment_frames(s_dir, idx0, item, ask_secs, reveal_secs, fun_secs, kind):
                               radius=34, fill=(255, 150, 40),
                               outline=(12, 12, 20), width=14)
         big_word(s, "?", s.h * 0.40, 1.5, (12, 12, 20))
+        host(s, u, "watch")
         s.img.save(os.path.join(s_dir, "f%05d.png" % (idx0 + n)))
         n += 1
 
@@ -200,6 +234,7 @@ def segment_frames(s_dir, idx0, item, ask_secs, reveal_secs, fun_secs, kind):
                           0.4 + 0.6 * abs(math.sin(u * 12)))
         if u > 0.45:
             big_word(s, word, s.h * 0.78, min(1.0, (u - 0.45) * 4))
+        host(s, u, "watch")
         s.img.save(os.path.join(s_dir, "f%05d.png" % (idx0 + n)))
         n += 1
 
@@ -227,6 +262,7 @@ def segment_frames(s_dir, idx0, item, ask_secs, reveal_secs, fun_secs, kind):
                       (290 / (1 if count == 1 else 2.1)) * squash, col,
                       u * 7, 0.5 + 0.5 * bounce)
         big_word(s, word, s.h * 0.78, 1.0)
+        host(s, u, "clap")
         D.brand(s)
         s.img.save(os.path.join(s_dir, "f%05d.png" % (idx0 + n)))
         n += 1
@@ -255,6 +291,22 @@ def build(topic, out, minutes=6, engine="edge"):
         voice = os.path.join(tmp, "voice.wav")
         got_voice = _voice_track(vo, voice, engine)
 
+        # A baby turns towards a sound before it turns towards a picture, and
+        # a soundtrack with no events in it is where they look away. Each one
+        # is tied to the thing it belongs to.
+        events = []
+        for rep in range(rounds):
+            for k, item in enumerate(T["items"]):
+                t0 = (rep * len(T["items"]) + k) * per
+                events.append((t0 + 0.9, "boing"))          # the box wobbles
+                events.append((t0 + ASK - 0.15, "whoosh"))  # the lid goes up
+                events.append((t0 + ASK + 0.25, "pop"))     # it bursts out
+                events.append((t0 + ASK + 1.1, "ding"))     # the word lands
+                events.append((t0 + ASK + REV + 0.1, "sparkle"))
+                events.append((t0 + ASK + REV + 2.4, "giggle"))
+        fx = os.path.join(tmp, "fx.wav")
+        got_fx = FX.render_track(events, total + 2, fx)
+
         music = os.path.join(tmp, "music.wav")
         SEN.tune(music, min(total, 40.0))
 
@@ -272,11 +324,22 @@ def build(topic, out, minutes=6, engine="edge"):
         mloops = int(math.ceil(total / 40.0))
         args = ["ffmpeg", "-v", "error", "-y", "-i", silent,
                 "-stream_loop", str(mloops - 1), "-i", music]
+        chains, labels, idx_in = ["[1:a]volume=0.26[m]"], ["[m]"], 2
         if got_voice:
-            args += ["-i", voice,
-                     "-filter_complex",
-                     "[1:a]volume=0.30[m];[2:a]volume=1.0[v];"
-                     "[m][v]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]",
+            args += ["-i", voice]
+            chains.append("[%d:a]volume=1.0[v]" % idx_in)
+            labels.append("[v]")
+            idx_in += 1
+        if got_fx:
+            args += ["-i", fx]
+            chains.append("[%d:a]volume=0.62[x]" % idx_in)
+            labels.append("[x]")
+            idx_in += 1
+        if len(labels) > 1:
+            args += ["-filter_complex",
+                     ";".join(chains) + ";" + "".join(labels)
+                     + "amix=inputs=%d:normalize=0,alimiter=limit=0.95[a]"
+                     % len(labels),
                      "-map", "0:v", "-map", "[a]"]
         else:
             args += ["-map", "0:v", "-map", "1:a"]
