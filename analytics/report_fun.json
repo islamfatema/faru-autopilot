@@ -1,83 +1,90 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-11-30T18:09:39.189188+00:00",
+  "generated": "2026-12-02T00:59:52.090529+00:00",
   "subscribers": "39",
-  "total_views": "32312",
+  "total_views": "33264",
   "videos_analysed": 399,
-  "median_views_per_day": 0.88,
+  "median_views_per_day": 0.94,
   "top_10": [
+    {
+      "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
+      "views": 613,
+      "vpd": 790.97,
+      "verdict": "WINNER",
+      "id": "nbYhHUecJik"
+    },
+    {
+      "title": "Sloths Can Hold Their Breath Longer Than Dolphins \ud83e\udda5 #facts #shorts",
+      "views": 241,
+      "vpd": 270.28,
+      "verdict": "WINNER",
+      "id": "srzZQJnC88w"
+    },
+    {
+      "title": "Humans Didn't Always Have Different Blood Types! \ud83e\uddec #facts #biology #history",
+      "views": 158,
+      "vpd": 202.78,
+      "verdict": "WINNER",
+      "id": "ttP55KXPpFg"
+    },
+    {
+      "title": "Earth Only Has One Ocean! \ud83c\udf0a #facts #geography #science",
+      "views": 106,
+      "vpd": 125.32,
+      "verdict": "WINNER",
+      "id": "Px4iJIe1Jak"
+    },
+    {
+      "title": "Mauna Kea Is Taller Than Mount Everest! \u26f0\ufe0f #facts #geography #mountains",
+      "views": 96,
+      "vpd": 112.94,
+      "verdict": "WINNER",
+      "id": "7Z6JNTfNKPA"
+    },
     {
       "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
       "views": 996,
-      "vpd": 102.28,
+      "vpd": 90.37,
       "verdict": "WINNER",
       "id": "H5wkIPZSiwU"
     },
     {
       "title": "Why Crabs Only Walk Sideways! \ud83e\udd80 #facts #animals #biology",
       "views": 1140,
-      "vpd": 96.2,
+      "vpd": 86.8,
       "verdict": "WINNER",
       "id": "MjY9tGAYJxA"
     },
     {
+      "title": "The Fax Machine Was Patented Before the Telephone \ud83d\udce0 #history #technology #facts",
+      "views": 67,
+      "vpd": 75.14,
+      "verdict": "WINNER",
+      "id": "lkyi-lbBu_w"
+    },
+    {
+      "title": "Earth's Orbit Isn't A Perfect Circle! \ud83c\udf0d #facts #space #astronomy",
+      "views": 62,
+      "vpd": 69.53,
+      "verdict": "WINNER",
+      "id": "Yl6l-sc_5eE"
+    },
+    {
       "title": "Does Browning Meat Really Seal In The Juices? \ud83e\udd69 #food #cooking #science",
       "views": 1042,
-      "vpd": 65.28,
+      "vpd": 60.42,
       "verdict": "WINNER",
       "id": "uUiRYvkF410"
-    },
-    {
-      "title": "Why Does Your Jawbone Bite With So Much Force?",
-      "views": 43,
-      "vpd": 60.35,
-      "verdict": "WINNER",
-      "id": "bQiYGc8ct0o"
-    },
-    {
-      "title": "Why Your Bones Aren't Solid Like Concrete! \ud83e\uddb4 #skeleton #biology #science",
-      "views": 104,
-      "vpd": 59.57,
-      "verdict": "WINNER",
-      "id": "ZVAvzHOhzHw"
-    },
-    {
-      "title": "Why Are Your Eyeballs Immune To Your Immune System? \ud83d\udc41\ufe0f #body #science #biology",
-      "views": 34,
-      "vpd": 55.14,
-      "verdict": "WINNER",
-      "id": "iDm5FAY7QMc"
-    },
-    {
-      "title": "Why Does Your Earwax Move Out By Itself? \ud83d\udc42 #facts #biology #body",
-      "views": 282,
-      "vpd": 52.63,
-      "verdict": "WINNER",
-      "id": "zUEKXcYpnZc"
-    },
-    {
-      "title": "Earth's Year Isn't Exactly 365 Days Long! \ud83d\uddd3\ufe0f #facts #space #science",
-      "views": 24,
-      "vpd": 48.0,
-      "verdict": "TOO_NEW",
-      "id": "hIx2WO9OCAE"
-    },
-    {
-      "title": "Is Your Toilet Bowl Water Clean?",
-      "views": 219,
-      "vpd": 47.78,
-      "verdict": "WINNER",
-      "id": "lncHB594ENQ"
-    },
-    {
-      "title": "Why Your Household Fridge Doesn't Create Cold! \ud83e\uddca #home #science #physics",
-      "views": 106,
-      "vpd": 39.5,
-      "verdict": "WINNER",
-      "id": "AG54PqlpnXs"
     }
   ],
   "bottom_5": [
+    {
+      "title": "Can you tickle yourself? #mindbody#perception#selfawareness",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "swEXJ9yfNxs"
+    },
     {
       "title": "The Everyday Objects That Were Invented by Accident",
       "views": 0,
@@ -105,13 +112,6 @@
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
       "id": "NdXZdxuLztE"
-    },
-    {
-      "title": "Is your heart on the left side? #facts#biology#humanbody",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "lPetZwLgQrg"
     }
   ],
   "winning_tags": [
@@ -134,7 +134,25 @@
       "rate": 0.88
     },
     {
-      "tag": "fire",
+      "tag": "cooking",
+      "wins": 4,
+      "seen": 5,
+      "rate": 0.8
+    },
+    {
+      "tag": "environment",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
+    },
+    {
+      "tag": "geography",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
+    },
+    {
+      "tag": "safety",
       "wins": 3,
       "seen": 4,
       "rate": 0.75
@@ -146,9 +164,21 @@
       "rate": 0.67
     },
     {
+      "tag": "architecture",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
+    },
+    {
       "tag": "digestion",
       "wins": 4,
       "seen": 6,
+      "rate": 0.67
+    },
+    {
+      "tag": "fire",
+      "wins": 2,
+      "seen": 3,
       "rate": 0.67
     },
     {
@@ -156,43 +186,13 @@
       "wins": 2,
       "seen": 3,
       "rate": 0.67
-    },
-    {
-      "tag": "human",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "environment",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "reflex",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "myths",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "ice",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 140,
-    "AVERAGE": 121,
-    "UNDERPERFORMER": 134,
-    "TOO_NEW": 4
+    "WINNER": 144,
+    "AVERAGE": 116,
+    "UNDERPERFORMER": 139,
+    "TOO_NEW": 0
   },
   "engagement_top_15": [
     {
@@ -226,16 +226,6 @@
       "id": "H1TSCAUs1Ck"
     },
     {
-      "title": "Is Your Window Glass Melting Slowly?",
-      "views": 32,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 31.25,
-      "comment_rate": 31.25,
-      "engagement": 187.5,
-      "id": "iwnaZ7cP8vc"
-    },
-    {
       "title": "Why Water Actually Puts Out Fire \ud83d\udd25 #facts #science #physics",
       "views": 32,
       "likes": 1,
@@ -256,24 +246,44 @@
       "id": "TCV0RXzZjz4"
     },
     {
-      "title": "Why Are Your Eyeballs Immune To Your Immune System? \ud83d\udc41\ufe0f #body #science #biology",
-      "views": 34,
+      "title": "Carrots Weren't Always Orange! \ud83e\udd55 #facts #history #food",
+      "views": 33,
       "likes": 1,
       "comments": 1,
-      "like_rate": 29.41,
-      "comment_rate": 29.41,
-      "engagement": 176.47,
-      "id": "iDm5FAY7QMc"
+      "like_rate": 30.3,
+      "comment_rate": 30.3,
+      "engagement": 181.82,
+      "id": "UGZKIYdyTnE"
     },
     {
-      "title": "Why Do You Feel Heavy After Eating Pasta?",
+      "title": "Is Your Window Glass Melting Slowly?",
+      "views": 33,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 30.3,
+      "comment_rate": 30.3,
+      "engagement": 181.82,
+      "id": "iwnaZ7cP8vc"
+    },
+    {
+      "title": "Why Your Kitchen Foil Has Two Different Sides? \ud83c\udf73 #kitchen #science #facts",
+      "views": 35,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 28.57,
+      "comment_rate": 28.57,
+      "engagement": 171.43,
+      "id": "ZQ8op7uXZgU"
+    },
+    {
+      "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
       "views": 36,
       "likes": 1,
       "comments": 1,
       "like_rate": 27.78,
       "comment_rate": 27.78,
       "engagement": 166.67,
-      "id": "W1IcvUDpNE0"
+      "id": "jLaOwfga1rU"
     },
     {
       "title": "Why Your Car Tires Don't Just Roll on Air! \ud83d\ude97 #cars #physics #science",
@@ -296,24 +306,14 @@
       "id": "VH-LKtElc4A"
     },
     {
-      "title": "How long was the Great Pyramid the tallest structure #history#engineering#ancient",
-      "views": 67,
-      "likes": 1,
-      "comments": 2,
-      "like_rate": 14.93,
-      "comment_rate": 29.85,
-      "engagement": 164.18,
-      "id": "mjKiSxffw_c"
-    },
-    {
-      "title": "Why Does Your Body Ache All the Time? \ud83e\uddb4 #body #science #health",
+      "title": "Why Do You Feel Heavy After Eating Pasta?",
       "views": 37,
       "likes": 1,
       "comments": 1,
       "like_rate": 27.03,
       "comment_rate": 27.03,
       "engagement": 162.16,
-      "id": "2pN5EDqXEF8"
+      "id": "W1IcvUDpNE0"
     },
     {
       "title": "Is a watermelon a berry? #facts#shorts#food",
@@ -448,5 +448,5 @@
       "id": "KQ268yfUGrY"
     }
   ],
-  "median_engagement": 73.53
+  "median_engagement": 74.63
 }
