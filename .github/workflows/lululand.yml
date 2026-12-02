@@ -1,0 +1,58 @@
+name: LuluLand Baby - render a rhyme
+
+# Everything here is drawn, synthesised and spoken by babytoons/, so it costs
+# nothing and needs no key. It runs on a runner rather than on Fatema's
+# machine for one reason: edge-tts cannot be reached from her network, and
+# edge-tts is where the child voice lives. The Windows voice her laptop can
+# reach is an adult text reader, and her verdict on it was that it would
+# frighten a baby.
+
+on:
+  workflow_dispatch:
+    inputs:
+      rhyme:
+        description: "twinkle, mary, bridge or macdonald"
+        required: false
+        default: "twinkle"
+      verses:
+        description: "how many times the song is sung (11 is about two minutes)"
+        required: false
+        default: "11"
+      bpm:
+        description: "tempo"
+        required: false
+        default: "74"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ffmpeg and the drawing library
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --quiet pillow edge-tts
+
+      - name: Draw it
+        run: |
+          python babytoons/song.py \
+            --rhyme "${{ github.event.inputs.rhyme || 'twinkle' }}" \
+            --verses "${{ github.event.inputs.verses || '11' }}" \
+            --bpm "${{ github.event.inputs.bpm || '74' }}" \
+            --engine edge \
+            --out lululand.mp4
+          ls -la lululand.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lululand
+          path: lululand.mp4
+          retention-days: 7
