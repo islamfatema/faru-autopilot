@@ -1,0 +1,78 @@
+name: LuluLand Baby - post
+
+# Five a day. Every video is drawn, synthesised and spoken by babytoons/, so
+# a run costs nothing but runner minutes, and this repository is public so
+# those are free too.
+#
+# selfDeclaredMadeForKids is TRUE on every upload, in post.py, and it is not
+# a setting - it is a legal declaration under COPPA. It costs comments,
+# notifications and most of the ad rate. A children's channel that does not
+# make it is the kind of mistake that ends a channel.
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+    - cron: "0 11 * * *"
+    - cron: "0 15 * * *"
+    - cron: "0 19 * * *"
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "colours, numbers, animals, shapes (empty = next in the rotation)"
+        required: false
+      dry_run:
+        description: "true to build without uploading"
+        required: false
+        default: "false"
+
+concurrency:
+  group: lululand-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ffmpeg, fonts and the drawing library
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --quiet pillow edge-tts numpy
+
+      - name: Make one and put it up
+        env:
+          YT_REFRESH_TOKEN_BABY: ${{ secrets.YT_REFRESH_TOKEN_BABY }}
+          YT_PRIVACY: public
+        run: |
+          python babytoons/post.py \
+            ${{ github.event.inputs.topic && format('--topic {0}', github.event.inputs.topic) || '' }} \
+            ${{ github.event.inputs.dry_run == 'true' && '--dry' || '' }}
+
+      # The ledger is what stops the rotation repeating itself, so it has to
+      # survive the run.
+      - name: Remember what went up
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name  "faru-autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
+          git add babytoons/published.json || true
+          if git diff --cached --quiet; then
+            echo "nothing to record"
+          else
+            git commit -m "lululand: published [skip ci]"
+            for i in 1 2 3; do
+              git rebase --abort 2>/dev/null || true
+              git merge --abort 2>/dev/null || true
+              git pull --rebase --autostash --quiet origin main && git push --quiet origin main && break
+              sleep 5
+            done
+          fi
