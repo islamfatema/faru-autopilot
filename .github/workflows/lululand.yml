@@ -10,8 +10,20 @@ name: LuluLand Baby - render a rhyme
 on:
   workflow_dispatch:
     inputs:
+      kind:
+        description: "learn, sensory, lullaby or rhyme"
+        required: false
+        default: "learn"
+      topic:
+        description: "for learn: colours, numbers, animals, shapes"
+        required: false
+        default: "colours"
+      minutes:
+        description: "for learn/sensory/lullaby"
+        required: false
+        default: "6"
       rhyme:
-        description: "twinkle, mary, bridge or macdonald"
+        description: "for rhyme: twinkle, mary, bridge or macdonald"
         required: false
         default: "twinkle"
       verses:
@@ -39,7 +51,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install --quiet pillow edge-tts
+          pip install --quiet pillow edge-tts numpy
 
       - name: Draw it
         run: |

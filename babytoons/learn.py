@@ -1,0 +1,342 @@
+# -*- coding: utf-8 -*-
+"""Teach one thing at a time, loudly, and make it funny.
+
+    python babytoons/learn.py --topic colours --out colours.mp4
+    python babytoons/learn.py --topic animals --minutes 8
+
+Three attempts were shown to Fatema and each got a true answer back:
+
+    the rhyme video      the voice could not sing, and no word was clear
+    the sleep video      a baby does not watch it, a parent puts it on
+    the sensory video    babies do watch it, but it teaches nothing
+
+What she asked for after that is the thing worth building: real content -
+rhymes, colours, numbers, animals - in a way that is funny and that a baby
+will sit through. So this takes the sensory film's reason for working, which
+is high contrast and motion that never stops, and puts a lesson inside it.
+
+Every segment is the same shape, because a baby learns from the shape being
+the same and the answer being different:
+
+    1. the question, and the thing hiding behind a wobbling box
+    2. a beat of nothing, which is where a toddler shouts the answer
+    3. the lid flies off and the thing bursts out, big, with a face
+    4. the word, enormous, while the thing does something silly
+    5. the whole screen celebrates
+
+The voice is edge-tts AnaNeural, a child, speaking - not singing. Singing was
+tried twice and failed twice; speaking clearly over a bouncy tune is what the
+format actually needs.
+"""
+import argparse
+import colorsys
+import math
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from PIL import ImageFont  # noqa: E402
+import draw as D  # noqa: E402
+import sensory as SEN  # noqa: E402
+import sing as S  # noqa: E402
+
+FPS = 24
+FONTS = [r"C:\Windows\Fonts\ARLRDBD.TTF", r"C:\Windows\Fonts\comicbd.ttf",
+         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+
+# Each lesson: (what is said as the question, the answer word, the colour,
+# the shape index, and the silly line said while it dances).
+TOPICS = {
+    "colours": {
+        "title": "Learn Colours",
+        "ask": "What colour is this?",
+        "items": [
+            ("RED", (255, 59, 83), 0, "Red like a big round apple!"),
+            ("YELLOW", (255, 232, 32), 2, "Yellow like the sunshine!"),
+            ("BLUE", (32, 190, 235), 4, "Blue like the deep blue sea!"),
+            ("GREEN", (54, 212, 110), 3, "Green like the grass outside!"),
+            ("PINK", (255, 92, 190), 4, "Pink like a tiny piggy!"),
+            ("ORANGE", (255, 170, 20), 1, "Orange like a juicy orange!"),
+            ("PURPLE", (120, 110, 255), 2, "Purple like a sweet grape!"),
+            ("WHITE", (255, 255, 255), 0, "White like fluffy fresh snow!"),
+        ],
+    },
+    "numbers": {
+        "title": "Learn to Count",
+        "ask": "How many can you see?",
+        "items": [
+            ("ONE", (255, 59, 83), 0, "One little ball. Just one!"),
+            ("TWO", (255, 170, 20), 1, "Two! One and one makes two!"),
+            ("THREE", (255, 232, 32), 2, "Three! Can you count them?"),
+            ("FOUR", (54, 212, 110), 3, "Four! That is a lot!"),
+            ("FIVE", (32, 190, 235), 4, "Five! Like fingers on your hand!"),
+            ("SIX", (120, 110, 255), 0, "Six! Wow, so many!"),
+        ],
+    },
+    "animals": {
+        "title": "Animal Sounds",
+        "ask": "Who says this?",
+        "items": [
+            ("COW", (255, 59, 83), 0, "Moo! Moo! The cow says moo!"),
+            ("CAT", (255, 170, 20), 3, "Meow! Meow! The cat says meow!"),
+            ("DOG", (255, 232, 32), 0, "Woof! Woof! The dog says woof!"),
+            ("DUCK", (54, 212, 110), 2, "Quack! Quack! The duck says quack!"),
+            ("SHEEP", (255, 255, 255), 3, "Baa! Baa! The sheep says baa!"),
+            ("BEE", (255, 232, 32), 2, "Bzzz! Bzzz! The busy little bee!"),
+        ],
+    },
+    "shapes": {
+        "title": "Learn Shapes",
+        "ask": "What shape is this?",
+        "items": [
+            ("CIRCLE", (255, 59, 83), 0, "A circle! Round and round!"),
+            ("SQUARE", (32, 190, 235), 1, "A square! Four straight sides!"),
+            ("STAR", (255, 232, 32), 2, "A star! It shines up high!"),
+            ("HEART", (255, 92, 190), 4, "A heart! I love you too!"),
+            ("FLOWER", (54, 212, 110), 3, "A flower! It smells so sweet!"),
+        ],
+    },
+}
+
+
+def font(size):
+    for p in FONTS:
+        if os.path.exists(p):
+            try:
+                return ImageFont.truetype(p, size)
+            except Exception:
+                pass
+    return ImageFont.load_default()
+
+
+def big_word(s, text, y, grow=1.0, fill=(255, 255, 255)):
+    room = s.w - 70
+    size = int(190 * grow)
+    f = font(max(30, size))
+    w = s.d.textlength(text, font=f)
+    while w > room and size > 40:
+        size -= 6
+        f = font(size)
+        w = s.d.textlength(text, font=f)
+    x = (s.w - w) / 2
+    for dx in (-9, 0, 9):
+        for dy in (-9, 0, 9):
+            if dx or dy:
+                s.d.text((x + dx, y + dy), text, font=f, fill=(12, 12, 20))
+    s.d.text((x, y), text, font=f, fill=fill)
+
+
+def confetti(s, t, n=26):
+    for i in range(n):
+        p = ((t * (0.7 + (i % 4) * 0.25) + i / float(n)) % 1.0)
+        cx = (i * 197) % s.w
+        cy = p * s.h
+        c = SEN.POP[i % len(SEN.POP)]
+        r = 16 + (i % 3) * 9
+        s.d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=c)
+
+
+def segment_frames(s_dir, idx0, item, ask_secs, reveal_secs, fun_secs, kind):
+    """Draw one lesson. Returns how many frames were written."""
+    word, col, shp, _line = item
+    n = 0
+    total_ask = int(ask_secs * FPS)
+    total_rev = int(reveal_secs * FPS)
+    total_fun = int(fun_secs * FPS)
+
+    # 1 + 2: the question, and the box wobbling with something inside it
+    for i in range(total_ask):
+        u = i / float(total_ask)
+        s = D.Scene(bg=(8, 8, 14))
+        s.d.rectangle([0, 0, s.w, s.h], fill=(8, 8, 14))
+        hue = (u * 0.4) % 1.0
+        r, g, b = colorsys.hsv_to_rgb(hue, 0.5, 0.2)
+        s.d.ellipse([-s.w * 0.4, s.h * 0.1, s.w * 1.4, s.h * 0.9],
+                    fill=(int(r * 255), int(g * 255), int(b * 255)))
+        wob = math.sin(u * 2 * math.pi * 6) * 26 * (0.4 + u)
+        bx, by, bw = s.w * 0.5 + wob, s.h * 0.48, 300
+        s.d.rounded_rectangle([bx - bw, by - bw, bx + bw, by + bw], radius=70,
+                              fill=(255, 196, 60), outline=(12, 12, 20), width=14)
+        s.d.rounded_rectangle([bx - bw - 20, by - bw - 70, bx + bw + 20, by - bw + 50],
+                              radius=34, fill=(255, 150, 40),
+                              outline=(12, 12, 20), width=14)
+        big_word(s, "?", s.h * 0.40, 1.5, (12, 12, 20))
+        s.img.save(os.path.join(s_dir, "f%05d.png" % (idx0 + n)))
+        n += 1
+
+    # 3: the lid flies off and the thing bursts out
+    for i in range(total_rev):
+        u = i / float(total_rev)
+        s = D.Scene(bg=(8, 8, 14))
+        s.d.rectangle([0, 0, s.w, s.h], fill=(8, 8, 14))
+        hue = (0.1 + u * 0.5) % 1.0
+        r, g, b = colorsys.hsv_to_rgb(hue, 0.5, 0.22)
+        s.d.ellipse([-s.w * 0.4, s.h * 0.1, s.w * 1.4, s.h * 0.9],
+                    fill=(int(r * 255), int(g * 255), int(b * 255)))
+        if u < 0.5:
+            lid_y = s.h * 0.2 - u * 1400
+            s.d.rounded_rectangle([s.w * 0.5 - 320, lid_y - 70,
+                                   s.w * 0.5 + 320, lid_y + 50], radius=34,
+                                  fill=(255, 150, 40), outline=(12, 12, 20), width=14)
+        pop = D.ease(min(1.0, u * 1.8))
+        overshoot = 1.0 + 0.35 * math.sin(min(1.0, u * 1.8) * math.pi)
+        rr = 300 * pop * overshoot
+        if rr > 4:
+            # how many, for the counting topic
+            count = 1
+            if kind == "numbers":
+                count = ["ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX"].index(word) + 1
+            for c in range(count):
+                ang = 2 * math.pi * c / max(1, count)
+                ox = 0 if count == 1 else math.cos(ang) * 230
+                oy = 0 if count == 1 else math.sin(ang) * 230
+                SEN.shape(s.d, shp, s.w * 0.5 + ox, s.h * 0.46 + oy,
+                          rr / (1 if count == 1 else 2.1), col, u * 5,
+                          0.4 + 0.6 * abs(math.sin(u * 12)))
+        if u > 0.45:
+            big_word(s, word, s.h * 0.78, min(1.0, (u - 0.45) * 4))
+        s.img.save(os.path.join(s_dir, "f%05d.png" % (idx0 + n)))
+        n += 1
+
+    # 4 + 5: it dances while the silly line plays, and the screen celebrates
+    for i in range(total_fun):
+        u = i / float(total_fun)
+        s = D.Scene(bg=(8, 8, 14))
+        s.d.rectangle([0, 0, s.w, s.h], fill=(8, 8, 14))
+        hue = (0.35 + u * 0.8) % 1.0
+        r, g, b = colorsys.hsv_to_rgb(hue, 0.55, 0.24)
+        s.d.ellipse([-s.w * 0.4, s.h * 0.1, s.w * 1.4, s.h * 0.9],
+                    fill=(int(r * 255), int(g * 255), int(b * 255)))
+        confetti(s, u * 2.0)
+        bounce = abs(math.sin(u * math.pi * 6))
+        squash = 1.0 + 0.2 * math.sin(u * math.pi * 12)
+        count = 1
+        if kind == "numbers":
+            count = ["ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX"].index(word) + 1
+        for c in range(count):
+            ang = 2 * math.pi * c / max(1, count) + u * 2.2
+            ox = 0 if count == 1 else math.cos(ang) * 240
+            oy = 0 if count == 1 else math.sin(ang) * 240
+            SEN.shape(s.d, shp, s.w * 0.5 + ox,
+                      s.h * 0.44 - bounce * 90 + oy,
+                      (290 / (1 if count == 1 else 2.1)) * squash, col,
+                      u * 7, 0.5 + 0.5 * bounce)
+        big_word(s, word, s.h * 0.78, 1.0)
+        D.brand(s)
+        s.img.save(os.path.join(s_dir, "f%05d.png" % (idx0 + n)))
+        n += 1
+    return n
+
+
+def build(topic, out, minutes=6, engine="edge"):
+    T = TOPICS[topic]
+    tmp = tempfile.mkdtemp(prefix="learn")
+    try:
+        ASK, REV, FUN = 2.6, 2.2, 4.2
+        per = ASK + REV + FUN
+        rounds = max(1, int(round((minutes * 60.0) / (per * len(T["items"])))))
+
+        # voice first, so the picture can be cut to it
+        lines, n_idx, vo = [], 0, []
+        for rep in range(rounds):
+            for item in T["items"]:
+                base = (rep * len(T["items"]) + n_idx) * 0
+                t0 = (rep * len(T["items"]) + T["items"].index(item)) * per
+                vo.append((t0 + 0.25, T["ask"]))
+                vo.append((t0 + ASK + 0.65, item[0]))
+                vo.append((t0 + ASK + REV + 0.25, item[3]))
+        total = rounds * len(T["items"]) * per
+
+        voice = os.path.join(tmp, "voice.wav")
+        got_voice = _voice_track(vo, voice, engine)
+
+        music = os.path.join(tmp, "music.wav")
+        SEN.tune(music, min(total, 40.0))
+
+        idx = 0
+        for rep in range(rounds):
+            for item in T["items"]:
+                idx += segment_frames(tmp, idx, item, ASK, REV, FUN, topic)
+
+        silent = os.path.join(tmp, "v.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS),
+                        "-i", os.path.join(tmp, "f%05d.png"),
+                        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "22",
+                        silent], check=True)
+
+        mloops = int(math.ceil(total / 40.0))
+        args = ["ffmpeg", "-v", "error", "-y", "-i", silent,
+                "-stream_loop", str(mloops - 1), "-i", music]
+        if got_voice:
+            args += ["-i", voice,
+                     "-filter_complex",
+                     "[1:a]volume=0.30[m];[2:a]volume=1.0[v];"
+                     "[m][v]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]",
+                     "-map", "0:v", "-map", "[a]"]
+        else:
+            args += ["-map", "0:v", "-map", "1:a"]
+        args += ["-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", out]
+        subprocess.run(args, check=True)
+        return out, total
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def _voice_track(items, out_path, engine):
+    """Every spoken line, placed at its second."""
+    tmp = tempfile.mkdtemp(prefix="vo")
+    try:
+        said, parts, filters, n = {}, [], [], 0
+        for at, text in items:
+            if text not in said:
+                raw = os.path.join(tmp, "s%d.wav" % abs(hash(text)))
+                if not S.speak(text, raw, engine):
+                    continue
+                clean = os.path.join(tmp, "c%d.wav" % abs(hash(text)))
+                S._run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af",
+                        "silenceremove=start_periods=1:start_threshold=-45dB:"
+                        "start_duration=0.02,highpass=f=90,lowpass=f=7600,"
+                        "aecho=0.8:0.85:45:0.18,volume=1.2",
+                        "-ar", str(S.SR), "-ac", "1", clean])
+                said[text] = clean
+            ms = int(at * 1000)
+            parts.append(said[text])
+            filters.append("[%d:a]adelay=%d|%d[v%d]" % (n, ms, ms, n))
+            n += 1
+        if not parts:
+            return False
+        args = ["ffmpeg", "-v", "error", "-y"]
+        for p in parts:
+            args += ["-i", p]
+        args += ["-filter_complex",
+                 ";".join(filters) + ";" + "".join("[v%d]" % i for i in range(n))
+                 + "amix=inputs=%d:normalize=0,alimiter=limit=0.95" % n,
+                 "-ar", str(S.SR), "-ac", "1", out_path]
+        S._run(args)
+        return os.path.exists(out_path) and os.path.getsize(out_path) > 2000
+    except Exception as e:
+        print("voice track failed: %s" % str(e)[:120], flush=True)
+        return False
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--topic", default="colours", choices=sorted(TOPICS))
+    ap.add_argument("--minutes", type=int, default=6)
+    ap.add_argument("--engine", default="edge", choices=["edge", "sapi"])
+    ap.add_argument("--out", default=os.path.join(HERE, "learn.mp4"))
+    a = ap.parse_args()
+    out, total = build(a.topic, a.out, a.minutes, a.engine)
+    print("%s  %.0f seconds" % (out, total))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
