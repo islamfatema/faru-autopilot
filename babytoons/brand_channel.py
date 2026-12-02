@@ -147,10 +147,10 @@ def draw_banner(path, w=2048, h=1152):
     # title and the shapes at the same height and the words sat on top of the
     # faces.
     top = (h - 338) / 2.0
-    f = font(118)
+    f = font(100)
     t = "LuluLand Baby"
     tw = d.textlength(t, font=f)
-    ty = top + 6
+    ty = top + 4
     for dx in (-6, 0, 6):
         for dy in (-6, 0, 6):
             if dx or dy:
@@ -158,15 +158,15 @@ def draw_banner(path, w=2048, h=1152):
     d.text((cx - tw / 2, ty), t, font=f, fill=(255, 255, 255))
 
     # the dancing shapes, in their own band under the title
-    sy = top + 192
+    sy = top + 205
     for i, col in enumerate(SEN.POP[:7]):
-        x = cx - 468 + i * 156
-        SEN.shape(d, i % 5, x, sy + (16 if i % 2 else -16), 52, col, 0.3 * i, 0.6)
+        x = cx - 450 + i * 150
+        SEN.shape(d, i % 5, x, sy + (12 if i % 2 else -12), 46, col, 0.3 * i, 0.6)
 
-    f2 = font(50)
+    f2 = font(44)
     s2 = "colours  -  counting  -  shapes  -  animal sounds"
     sw = d.textlength(s2, font=f2)
-    d.text((cx - sw / 2, top + 276), s2, font=f2, fill=(255, 226, 120))
+    d.text((cx - sw / 2, top + 282), s2, font=f2, fill=(255, 226, 120))
     img.save(path)
     return path
 
