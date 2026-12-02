@@ -1,0 +1,40 @@
+name: LuluLand Baby - channel page
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "true to write it, false to only look"
+        required: false
+        default: "false"
+
+permissions:
+  contents: read
+
+jobs:
+  brand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core
+          pip install --quiet pillow numpy
+      - name: Set it
+        env:
+          YT_REFRESH_TOKEN_BABY: ${{ secrets.YT_REFRESH_TOKEN_BABY }}
+        run: |
+          python babytoons/brand_channel.py \
+            --expect "LuluLand Baby" \
+            ${{ github.event.inputs.apply == 'true' && '--apply' || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lululand-pictures
+          path: |
+            babytoons/channel_avatar.png
+            babytoons/channel_banner.png
+          retention-days: 14
