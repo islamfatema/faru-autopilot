@@ -1,21 +1,19 @@
 {
  "key": "fun",
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
+  "digestion",
   "food",
-  "brain",
-  "funfacts"
+  "biology",
+  "brain"
  ],
  "avoid_tags": [],
  "prefer_title_shapes": [],
- "prefer_length": [
-  "36-60s"
- ],
+ "prefer_length": [],
  "prefer_hours_utc": [
   "21",
-  "22",
-  "01"
+  "22"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"

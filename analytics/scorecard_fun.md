@@ -1,30 +1,30 @@
 # Subscriber scorecard - FaRu Fact
 
-Measured 2026-11-30 from YouTube Analytics. Gained and lost are both real; net is what matters.
+Measured 2026-12-02 from YouTube Analytics. Gained and lost are both real; net is what matters.
 
-    CURRENT SUBSCRIBERS            39
-    GAINED - LAST 7 DAYS           2
+    CURRENT SUBSCRIBERS            40
+    GAINED - LAST 7 DAYS           3
     LOST   - LAST 7 DAYS           0
-    NET    - LAST 7 DAYS           +2
-    GAINED - LAST 28 DAYS          10
+    NET    - LAST 7 DAYS           +3
+    GAINED - LAST 28 DAYS          11
     LOST   - LAST 28 DAYS          1
-    NET    - LAST 28 DAYS          +9
+    NET    - LAST 28 DAYS          +10
 
     BEST CONVERTER   How Long Can You Survive Without Sleep? 😴 #body #scien (+8.10 net subs / 1k views, 247 views)
     WORST CONVERTER  Why Airplane Black Boxes Are Actually Orange ✈️ #facts (996 views, 0 subscribers)
 
 ## Monetisation, by YouTube's own thresholds
 
-    subscribers              39 / 1,000        gap 961
+    subscribers              40 / 1,000        gap 960
     FAN FUNDING (the nearer gate - memberships, Super Thanks, Shopping; not ad revenue)
-    subscribers            39 / 500        gap 461
+    subscribers            40 / 500        gap 460
     watch hours          11.0 / 3000       gap 2989.0   long-form only
-    or Shorts views     27010 / 3000000    gap 2972990   (90 days, public count - the qualified one is roughly a quarter)
+    or Shorts views     25496 / 3000000    gap 2974504   (90 days, public count - the qualified one is roughly a quarter)
 
     AD REVENUE (the far gate; its bar rises 1 Feb 2027)
     watch hours (365d)       11.0 / 4,000      gap 3989.0   long-form only
-    of a 70.3 hour channel total - Shorts do not count toward this threshold
-    Shorts views (90d)        27010 / 10,000,000  gap 9972990
+    of a 70.8 hour channel total - Shorts do not count toward this threshold
+    Shorts views (90d)        25496 / 10,000,000  gap 9974504
 
-    at the last 28 days' rate: 2990 days to 1,000 subscribers, 111692 days to 4,000 hours
+    at the last 28 days' rate: 2688 days to 1,000 subscribers, 111692 days to 4,000 hours
 
