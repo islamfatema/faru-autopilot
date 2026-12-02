@@ -1,21 +1,21 @@
 {
  "channel": "History That Explains the World",
- "start": "2026-11-02",
- "end": "2026-11-29",
+ "start": "2026-11-04",
+ "end": "2026-12-01",
  "channel_totals": {
-  "views": 19838,
-  "estimatedMinutesWatched": 1883,
-  "averageViewDuration": 18,
-  "averageViewPercentage": 49.93,
-  "subscribersGained": 13,
+  "views": 21367,
+  "estimatedMinutesWatched": 1980,
+  "averageViewDuration": 17,
+  "averageViewPercentage": 50.55,
+  "subscribersGained": 15,
   "subscribersLost": 3,
-  "likes": 200,
-  "comments": 112,
-  "shares": 8
+  "likes": 218,
+  "comments": 127,
+  "shares": 9
  },
  "impressions": 0,
  "ctr": 0,
- "subs_per_1k": 0.66,
+ "subs_per_1k": 0.7,
  "videos": [
   {
    "id": "VbNtEPTJHJ8",
@@ -40,12 +40,22 @@
   {
    "id": "x8VXvmDUFpI",
    "title": "Romans Didn't Hate Greeks, They Admired Them \ud83c\udfdb\ufe0f #history #rome #greece",
-   "views": 661,
-   "pct_viewed": 117.71000000000001,
+   "views": 658,
+   "pct_viewed": 117.75,
    "avg_duration": 29,
    "subs_gained": 0,
    "subs_per_1k": 0.0,
    "minutes_watched": 125
+  },
+  {
+   "id": "VoqgXQ1QFvU",
+   "title": "Ancient Babies Wore No Disposable Diapers \ud83d\udc76 #history #parenting #innovation",
+   "views": 647,
+   "pct_viewed": 79.37,
+   "avg_duration": 15,
+   "subs_gained": 0,
+   "subs_per_1k": 0.0,
+   "minutes_watched": 75
   },
   {
    "id": "ca_SPWjBMz4",
@@ -80,8 +90,8 @@
   {
    "id": "eEsM5pORAkc",
    "title": "Ancient Parents Had Clever Ways Before Diapers",
-   "views": 440,
-   "pct_viewed": 46.27,
+   "views": 442,
+   "pct_viewed": 46.19,
    "avg_duration": 11,
    "subs_gained": 0,
    "subs_per_1k": 0.0,
@@ -90,11 +100,21 @@
   {
    "id": "01yguJ28n5w",
    "title": "Rome Was Not the Capital of the Roman Empire \ud83c\udfdb\ufe0f #history #rome #italy",
-   "views": 405,
-   "pct_viewed": 52,
+   "views": 407,
+   "pct_viewed": 51.800000000000004,
    "avg_duration": 12,
    "subs_gained": 0,
    "subs_per_1k": 0.0,
+   "minutes_watched": 30
+  },
+  {
+   "id": "oB3UzP2U7aQ",
+   "title": "Roman Soldiers Drank Vinegar Water Daily \ud83c\udfdb\ufe0f #history #rome #military",
+   "views": 396,
+   "pct_viewed": 42.15,
+   "avg_duration": 11,
+   "subs_gained": 1,
+   "subs_per_1k": 2.53,
    "minutes_watched": 30
   },
   {
@@ -110,32 +130,12 @@
   {
    "id": "yG5La3JboYs",
    "title": "Why Rome Is Catholic Capital, Not Jerusalem \u26ea #history #religion",
-   "views": 365,
-   "pct_viewed": 79.29,
+   "views": 370,
+   "pct_viewed": 79.6,
    "avg_duration": 16,
    "subs_gained": 0,
    "subs_per_1k": 0.0,
-   "minutes_watched": 35
-  },
-  {
-   "id": "NhrOrvGxRIA",
-   "title": "Roman Soldiers Ate Better Than You",
-   "views": 362,
-   "pct_viewed": 58.79,
-   "avg_duration": 12,
-   "subs_gained": 0,
-   "subs_per_1k": 0.0,
-   "minutes_watched": 27
-  },
-  {
-   "id": "5UfHs_NOx-Y",
-   "title": "Romans Didn't Hate Jesus. They Barely Knew Him #history #rome #religion",
-   "views": 344,
-   "pct_viewed": 68.39,
-   "avg_duration": 13,
-   "subs_gained": 0,
-   "subs_per_1k": 0.0,
-   "minutes_watched": 27
+   "minutes_watched": 36
   }
  ]
 }
