@@ -1,15 +1,15 @@
 {
  "key": "history",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "christianity",
+  "art",
   "empire",
-  "culture",
   "ancient",
-  "customs",
+  "culture",
   "engineering",
-  "architecture"
+  "facts"
  ],
  "avoid_tags": [
   "economics",
@@ -19,16 +19,13 @@
   "europe",
   "building"
  ],
- "prefer_title_shapes": [
-  "correction",
-  "comparison"
- ],
+ "prefer_title_shapes": [],
  "prefer_length": [],
  "prefer_hours_utc": [
   "22",
-  "05",
-  "13"
+  "06",
+  "05"
  ],
  "recovery_mode": false,
- "biggest_problem": "WEAK_SUBSCRIBE"
+ "biggest_problem": "WEAK_HOOK"
 }
