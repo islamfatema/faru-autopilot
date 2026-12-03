@@ -56,7 +56,7 @@ def speak_edge(text, out, voice="en-US-AnaNeural"):
     """
     import asyncio
     import edge_tts
-    asyncio.run(edge_tts.Communicate(text, voice, rate="-25%",
+    asyncio.run(edge_tts.Communicate(text, voice, rate="-30%",
                                      pitch="+0Hz", volume="+0%").save(out))
     return os.path.getsize(out) > 800
 

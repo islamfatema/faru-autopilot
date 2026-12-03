@@ -299,10 +299,12 @@ def build(topic, out, minutes=6, engine="edge"):
             for k, item in enumerate(T["items"]):
                 t0 = (rep * len(T["items"]) + k) * per
                 events.append((t0 + 0.9, "boing"))          # the box wobbles
-                events.append((t0 + ASK - 0.15, "whoosh"))  # the lid goes up
                 events.append((t0 + ASK + 0.25, "pop"))     # it bursts out
                 events.append((t0 + ASK + 1.1, "ding"))     # the word lands
                 events.append((t0 + ASK + REV + 0.1, "sparkle"))
+                # the whoosh is gone: band-passed noise under a
+                # small voice is hiss, and it was the loudest
+                # thing in the band the consonants live in.
                 events.append((t0 + ASK + REV + 2.4, "giggle"))
         fx = os.path.join(tmp, "fx.wav")
         got_fx = FX.render_track(events, total + 2, fx)
@@ -324,22 +326,32 @@ def build(topic, out, minutes=6, engine="edge"):
         mloops = int(math.ceil(total / 40.0))
         args = ["ffmpeg", "-v", "error", "-y", "-i", silent,
                 "-stream_loop", str(mloops - 1), "-i", music]
-        chains, labels, idx_in = ["[1:a]volume=0.26[m]"], ["[m]"], 2
+        # The music and the effects are one bed, and the bed GETS OUT OF THE
+        # WAY whenever the voice speaks. Mixing them at fixed levels is what
+        # buried the words: a bell and a chime live in the same frequencies
+        # as the consonants, so the louder the fun got, the less of the
+        # lesson came through.
         if got_voice:
             args += ["-i", voice]
-            chains.append("[%d:a]volume=1.0[v]" % idx_in)
-            labels.append("[v]")
-            idx_in += 1
-        if got_fx:
-            args += ["-i", fx]
-            chains.append("[%d:a]volume=0.62[x]" % idx_in)
-            labels.append("[x]")
-            idx_in += 1
-        if len(labels) > 1:
-            args += ["-filter_complex",
-                     ";".join(chains) + ";" + "".join(labels)
-                     + "amix=inputs=%d:normalize=0,alimiter=limit=0.95[a]"
-                     % len(labels),
+            chains = ["[1:a]volume=0.34[m]"]
+            if got_fx:
+                args += ["-i", fx]
+                chains.append("[3:a]volume=0.40[x]")
+                chains.append("[m][x]amix=inputs=2:normalize=0[bed]")
+            else:
+                chains.append("[m]anull[bed]")
+            chains.append("[2:a]volume=1.0,asplit=2[v1][v2]")
+            # the voice keys the ducking, and is then laid back on top
+            chains.append("[bed][v1]sidechaincompress=threshold=0.04:ratio=9:"
+                          "attack=12:release=320[duck]")
+            chains.append("[duck][v2]amix=inputs=2:normalize=0,"
+                          "alimiter=limit=0.95[a]")
+            args += ["-filter_complex", ";".join(chains),
+                     "-map", "0:v", "-map", "[a]"]
+        elif got_fx:
+            args += ["-i", fx, "-filter_complex",
+                     "[1:a]volume=0.5[m];[2:a]volume=0.6[x];"
+                     "[m][x]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]",
                      "-map", "0:v", "-map", "[a]"]
         else:
             args += ["-map", "0:v", "-map", "1:a"]
@@ -361,10 +373,19 @@ def _voice_track(items, out_path, engine):
                 if not S.speak(text, raw, engine):
                     continue
                 clean = os.path.join(tmp, "c%d.wav" % abs(hash(text)))
+                # No echo. An echo on speech smears the consonants into
+                # each other, and Fatema's report on the first published
+                # videos was exactly that - "kotha gulo bujha jai na, shob
+                # sa sa sis". A toddler needs the word, not the room.
+                #
+                # A gentle compressor instead, so every word is the same
+                # loudness and none of them disappears under the music.
                 S._run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af",
                         "silenceremove=start_periods=1:start_threshold=-45dB:"
-                        "start_duration=0.02,highpass=f=90,lowpass=f=7600,"
-                        "aecho=0.8:0.85:45:0.18,volume=1.2",
+                        "start_duration=0.02,"
+                        "highpass=f=110,lowpass=f=8000,"
+                        "acompressor=threshold=-20dB:ratio=3:attack=8:release=180,"
+                        "volume=1.5",
                         "-ar", str(S.SR), "-ac", "1", clean])
                 said[text] = clean
             ms = int(at * 1000)
