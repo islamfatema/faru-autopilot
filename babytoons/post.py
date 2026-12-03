@@ -142,24 +142,26 @@ def upload(path, title, description, tags):
         return json.loads(r.read()).get("id")
 
 
-def main():
-    sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--dry", action="store_true")
-    ap.add_argument("--topic")
-    ap.add_argument("--variant", type=int)
-    a = ap.parse_args()
+def published_today(led):
+    """How many went up since midnight UTC, from this machine's own ledger.
 
-    (topic, vi), led = next_job()
-    if a.topic:
-        topic = a.topic
-    if a.variant is not None:
-        vi = a.variant % len(VARIANTS)
+    The day's target is a number of videos, not a list of cron times. A newly
+    added schedule is skipped by GitHub for a day or more every single time
+    one is added to this repository - it happened to this workflow on its
+    first day, 07:00 and 11:00 both missed - and the miss is silent, because
+    the workflow simply does not start.
+    """
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    return sum(1 for v in led.get("videos", [])
+               if str(v.get("at", "")).startswith(today))
+
+
+def one(topic, vi, led, dry):
+    """Make one and put it up. Returns the video id, or None on a dry run."""
     v = VARIANTS[vi]
     print("making %s, variant %d (%s hosts, %s order, %d minutes)"
           % (topic, vi, v["host"], v["order"], v["minutes"]), flush=True)
 
-    # the variant reorders the lesson, so the same topic is a new video
     items = list(L.TOPICS[topic]["items"])
     if v["order"] == "reverse":
         items = items[::-1]
@@ -177,10 +179,10 @@ def main():
     title = "%s | LuluLand Baby" % TITLES[topic][n % len(TITLES[topic])]
     desc = DESC % {"title": title.split(" |")[0], "what": WHAT[topic]}
 
-    if a.dry:
+    if dry:
         print("DRY RUN - built only: %s" % out)
         print("  title: %s" % title)
-        return 0
+        return None
 
     vid = upload(out, title, desc, TAGS)
     print("UPLOADED https://youtu.be/%s" % vid, flush=True)
@@ -193,6 +195,43 @@ def main():
         os.remove(out)
     except OSError:
         pass
+    return vid
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--topic")
+    ap.add_argument("--variant", type=int)
+    ap.add_argument("--target", type=int, default=5,
+                    help="how many this channel owes for the day")
+    ap.add_argument("--cap", type=int, default=2,
+                    help="most this one run will make up")
+    a = ap.parse_args()
+
+    (topic, vi), led = next_job()
+    if a.topic:
+        topic = a.topic
+    if a.variant is not None:
+        vi = a.variant % len(VARIANTS)
+    done = published_today(led)
+    owed = max(0, a.target - done)
+    # The cap is what stops a day of missed slots putting five videos out in
+    # one hour, which is the worst possible shape for a channel this new.
+    take = min(owed, a.cap) if not (a.topic or a.variant is not None) else 1
+    print("%d of %d published today; this run makes %d"
+          % (done, a.target, take), flush=True)
+    if take < 1:
+        print("the day is full - nothing to do")
+        return 0
+
+    for k in range(take):
+        if k:
+            (topic, vi), led = next_job()
+        one(topic, vi, led, a.dry)
+        if a.dry:
+            break
     return 0
 
 
