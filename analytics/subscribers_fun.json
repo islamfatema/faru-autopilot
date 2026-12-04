@@ -1,43 +1,53 @@
 {
  "channel": "FaRu Fact",
  "key": "fun",
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "subscribers": 40,
  "last_7": {
-  "gained": 3,
-  "lost": 0,
-  "net": 3,
-  "views": 2336,
-  "watch_hours": 2.7
+  "gained": 2,
+  "lost": 1,
+  "net": 1,
+  "views": 3739,
+  "watch_hours": 4.7
  },
  "last_28": {
-  "gained": 11,
-  "lost": 1,
+  "gained": 12,
+  "lost": 2,
   "net": 10,
-  "views": 11717,
-  "watch_hours": 21.6
+  "views": 14004,
+  "watch_hours": 24.5
  },
  "monetisation": {
   "subscribers": 40,
   "subscriber_gap": 960,
-  "watch_hours_365": 11.0,
-  "watch_hour_gap": 3989.0,
-  "shorts_views_90": 24565,
-  "shorts_view_gap": 9975435,
+  "watch_hours_365": 11.9,
+  "watch_hour_gap": 3988.1,
+  "shorts_views_90": 25281,
+  "shorts_view_gap": 9974719,
   "days_to_1000_subs_at_this_rate": 2688,
-  "days_to_4000_hours_at_this_rate": 111692,
-  "longform_hours_28d": 1.0
+  "days_to_4000_hours_at_this_rate": 58772,
+  "longform_hours_28d": 1.9
  },
  "best_converters": [
   {
    "id": "iDm5FAY7QMc",
    "title": "Why Are Your Eyeballs Immune To Your Immune System? 👁️ #body #science #biology",
-   "views": 55,
+   "views": 84,
    "gained": 1,
    "lost": 0,
    "net": 1,
-   "per_1k": 18.18,
-   "avg_pct": 71.18
+   "per_1k": 11.9,
+   "avg_pct": 61.7
+  },
+  {
+   "id": "sarLk37n0KA",
+   "title": "Space Isn't Always Freezing Cold! ☀️ #facts #space #physics",
+   "views": 119,
+   "gained": 1,
+   "lost": 0,
+   "net": 1,
+   "per_1k": 8.4,
+   "avg_pct": 51.12
   },
   {
    "id": "NKWpo3sG4EQ",
@@ -98,16 +108,6 @@
    "net": 1,
    "per_1k": 0.88,
    "avg_pct": 51.96000000000001
-  },
-  {
-   "id": "H5wkIPZSiwU",
-   "title": "Why Airplane Black Boxes Are Actually Orange ✈️ #facts #aviation #engineering",
-   "views": 996,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 43.37
   }
  ],
  "subscriber_losing_videos": [],
@@ -121,6 +121,16 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 43.37
+  },
+  {
+   "id": "nbYhHUecJik",
+   "title": "Dogs Don't See Only Black & White! 🐕 #facts #animals #biology",
+   "views": 763,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 64.16
   },
   {
    "id": "agaIZ3YUq6c",
@@ -143,6 +153,16 @@
    "avg_pct": 29.220000000000002
   },
   {
+   "id": "srzZQJnC88w",
+   "title": "Sloths Can Hold Their Breath Longer Than Dolphins 🦥 #facts #shorts",
+   "views": 340,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 48.98
+  },
+  {
    "id": "Z4d1C4qW1Dk",
    "title": "Why Does Your Tongue Burn When You Drink Soda? 🥤 #food #senses #science",
    "views": 338,
@@ -155,7 +175,7 @@
   {
    "id": "zUEKXcYpnZc",
    "title": "Why Does Your Earwax Move Out By Itself? 👂 #facts #biology #body",
-   "views": 282,
+   "views": 283,
    "gained": 0,
    "lost": 0,
    "net": 0,
@@ -171,26 +191,6 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 42.57
-  },
-  {
-   "id": "lncHB594ENQ",
-   "title": "Is Your Toilet Bowl Water Clean?",
-   "views": 220,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 53.90999999999999
-  },
-  {
-   "id": "-5OnIbNGvS8",
-   "title": "Why Does Spicy Food Burn When You Poop? 🌶️ #food #science #biology",
-   "views": 195,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 40.7
   }
  ]
 }
