@@ -1,20 +1,20 @@
 # Monetisation eligibility - Rise With Fate
 
-Checked 2026-12-03 against the thresholds on YouTube's own eligibility pages.
+Checked 2026-12-04 against the thresholds on YouTube's own eligibility pages.
 
 ## Fan funding (expanded YPP)
 
-    no   subscribers                  188 / 500      
-    no   long-form watch hours       4.1 / 3000       (365 days, Shorts excluded)
-    no   or Shorts views             15483 / 3000000    (90 days, PUBLIC views)
+    no   subscribers                  189 / 500      
+    no   long-form watch hours       4.3 / 3000       (365 days, Shorts excluded)
+    no   or Shorts views             16706 / 3000000    (90 days, PUBLIC views)
          the threshold counts ENGAGED views, which measured about a quarter of that
-    MET  public uploads               430 / 3          (90 days)
+    MET  public uploads               433 / 3          (90 days)
 
 ## Ad revenue (full YPP)
 
-    no   subscribers                  188 / 1000     
-    no   long-form watch hours       4.1 / 4000       (365 days, Shorts excluded)
-    no   or Shorts views             15483 / 10000000   (90 days, PUBLIC views)
+    no   subscribers                  189 / 1000     
+    no   long-form watch hours       4.3 / 4000       (365 days, Shorts excluded)
+    no   or Shorts views             16706 / 10000000   (90 days, PUBLIC views)
          the threshold counts ENGAGED views, which measured about a quarter of that
 
 ## Settings, which are true or false today
