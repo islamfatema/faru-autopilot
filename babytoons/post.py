@@ -157,6 +157,46 @@ def published_today(led):
                if str(v.get("at", "")).startswith(today))
 
 
+SHORT_TITLES = {
+    "colours": "What colour is this? #shorts",
+    "numbers": "Can you count them? #shorts",
+    "animals": "What does it say? #shorts",
+    "shapes": "What shape is this? #shorts",
+}
+
+
+def one_short(topic, which, led, dry):
+    """A vertical Short, which is where a two-day-old channel is
+    actually seen. The long lessons are what the channel is for;
+    these are how anybody finds out it exists."""
+    print("short: %s item %d" % (topic, which), flush=True)
+    out = os.path.join(HERE, "_short.mp4")
+    path, item = L.build_short(topic, out, engine="edge", which=which)
+    title = SHORT_TITLES.get(topic, "Learn with LuluLand Baby #shorts")
+    desc = ("%s\n\n"
+            "Full lesson on the channel - colours, counting, shapes and "
+            "animal sounds for babies and toddlers.\n\n"
+            "Subscribe: https://www.youtube.com/@LuluLandBaby-af"
+            "?sub_confirmation=1\n\n"
+            "#shorts #baby #toddler #learning\n" % item[3])
+    if dry:
+        print("DRY RUN - built only: %s" % path)
+        return None
+    vid = upload(path, title, desc, TAGS)
+    print("UPLOADED SHORT https://youtu.be/%s" % vid, flush=True)
+    led.setdefault("videos", []).append(
+        {"id": vid, "topic": topic, "kind": "short", "which": which,
+         "title": title,
+         "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+    led["short_n"] = led.get("short_n", 0) + 1
+    save_ledger(led)
+    try:
+        os.remove(path)
+    except OSError:
+        pass
+    return vid
+
+
 def one(topic, vi, led, dry):
     """Make one and put it up. Returns the video id, or None on a dry run."""
     v = VARIANTS[vi]
@@ -254,6 +294,7 @@ def main():
     ap.add_argument("--variant", type=int)
     ap.add_argument("--target", type=int, default=5,
                     help="how many this channel owes for the day")
+    ap.add_argument("--no-shorts", action="store_true")
     ap.add_argument("--cap", type=int, default=2,
                     help="most this one run will make up")
     a = ap.parse_args()
@@ -280,6 +321,15 @@ def main():
         one(topic, vi, led, a.dry)
         if a.dry:
             break
+        # One Short after each lesson. On a channel this new the long video
+        # gets almost no impressions - YouTube has nothing to judge it on -
+        # while a Short is handed a seed audience because that costs YouTube
+        # nothing. The Short is the door; the lesson is the room.
+        if not a.no_shorts:
+            try:
+                one_short(topic, led.get("short_n", 0), led, a.dry)
+            except Exception as e:
+                print("  short failed: %s" % str(e)[:160], flush=True)
     return 0
 
 
