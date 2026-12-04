@@ -1,0 +1,52 @@
+name: LuluLand Baby - fix what is already up
+
+# Twelve videos went up before the thumbnails and the playlists existed. A
+# title and a thumbnail are the two things about a published video that can
+# still be changed, so this changes them.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "true to change them, false to only look"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  retrofit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core
+          pip install --quiet pillow numpy
+      - name: Fix them
+        env:
+          YT_REFRESH_TOKEN_BABY: ${{ secrets.YT_REFRESH_TOKEN_BABY }}
+        run: |
+          python babytoons/retrofit.py \
+            ${{ github.event.inputs.apply == 'true' && '--apply' || '--check' }}
+      - name: Remember the playlists
+        if: ${{ github.event.inputs.apply == 'true' }}
+        run: |
+          git config user.name  "faru-autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
+          git add babytoons/published.json || true
+          if git diff --cached --quiet; then
+            echo "nothing to record"
+          else
+            git commit -m "lululand: playlists [skip ci]"
+            for i in 1 2 3; do
+              git rebase --abort 2>/dev/null || true
+              git pull --rebase --autostash --quiet origin main && git push --quiet origin main && break
+              sleep 5
+            done
+          fi
