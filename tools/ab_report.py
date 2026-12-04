@@ -27,6 +27,16 @@ CHANNELS = (("history", "History That Explains the World"),
             ("fun", "FaRu Fact"))
 MIN_VIDEOS = 15
 MIN_VIEWS = 1500
+# The thing being counted is SUBSCRIBER EVENTS, and the gate was on views.
+# At half a subscriber per thousand, 1,500 views is under one event - so the
+# report declared "ASKING WINS" on three against three, and "ASKING COSTS"
+# on two against five. Those are coin flips with a verdict printed on them,
+# and acting on one is how a 3.9x prediction came back 0.9x once before.
+#
+# Ten events in each half is still thin, but it is the point where a 2x
+# difference stops being noise. At these rates that is roughly 20,000 views
+# an arm, which is months away - and saying so is the honest output.
+MIN_SUBS_PER_ARM = 10
 
 
 def arms(key):
@@ -101,12 +111,23 @@ def main():
                        % (label, n, views, subs,
                           1000.0 * subs / max(1, views), pct / n))
         a, b = buckets["ask"], buckets["quiet"]
-        ready = (min(a[0], b[0]) >= MIN_VIDEOS and min(a[1], b[1]) >= MIN_VIEWS)
+        ready = (min(a[0], b[0]) >= MIN_VIDEOS
+                 and min(a[1], b[1]) >= MIN_VIEWS
+                 and min(a[2], b[2]) >= MIN_SUBS_PER_ARM)
         out.append("")
         if not ready:
-            out.append("    Too early to read. Needs %d videos and %d views in "
-                       "each half; has %d/%d videos and %d/%d views."
-                       % (MIN_VIDEOS, MIN_VIEWS, a[0], b[0], a[1], b[1]))
+            out.append("    Too early to read. Needs %d videos, %d views and "
+                       "%d subscribers in each half; has %d/%d videos, "
+                       "%d/%d views and %d/%d subscribers."
+                       % (MIN_VIDEOS, MIN_VIEWS, MIN_SUBS_PER_ARM,
+                          a[0], b[0], a[1], b[1], a[2], b[2]))
+            if min(a[2], b[2]) < MIN_SUBS_PER_ARM:
+                out.append("    The subscribers are what is short. At this "
+                           "channel's rate that is about %s more views an arm."
+                           % "{:,}".format(int(
+                               (MIN_SUBS_PER_ARM - min(a[2], b[2]))
+                               / max(0.0001, (a[2] + b[2])
+                                     / max(1.0, a[1] + b[1])))))
         else:
             ra = 1000.0 * a[2] / max(1, a[1])
             rb = 1000.0 * b[2] / max(1, b[1])
