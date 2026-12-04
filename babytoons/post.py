@@ -299,23 +299,45 @@ def playlist_for(topic, tok, led):
 
 
 def add_to_playlist(vid, topic, led, tok=None):
+    """Put the video in its topic's playlist.
+
+    A playlist created a second ago is not ready to take items yet - YouTube
+    answers 409 Conflict, and three of the first twelve were lost that way.
+    It is a wait, not a failure, so it waits.
+    """
     try:
         tok = tok or access_token()
         pid = playlist_for(topic, tok, led)
-        body = json.dumps({"snippet": {
-            "playlistId": pid,
-            "resourceId": {"kind": "youtube#video", "videoId": vid}}}).encode()
-        req = urllib.request.Request(
-            "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet",
-            data=body, headers={"Authorization": "Bearer " + tok,
-                                "Content-Type": "application/json; charset=UTF-8"})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            r.read()
-        print("  added to the %s playlist" % topic, flush=True)
-        return True
     except Exception as e:
         print("  playlist step failed: %s" % str(e)[:140], flush=True)
         return False
+    body = json.dumps({"snippet": {
+        "playlistId": pid,
+        "resourceId": {"kind": "youtube#video", "videoId": vid}}}).encode()
+    for wait in (0, 4, 10, 20):
+        if wait:
+            time.sleep(wait)
+        try:
+            req = urllib.request.Request(
+                "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet",
+                data=body, headers={"Authorization": "Bearer " + tok,
+                                    "Content-Type": "application/json; charset=UTF-8"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                r.read()
+            print("  added to the %s playlist" % topic, flush=True)
+            return True
+        except urllib.error.HTTPError as e:
+            if e.code == 409:
+                print("  playlist not ready yet, waiting", flush=True)
+                continue
+            print("  playlist step failed: %s %s"
+                  % (e.code, e.read().decode("utf-8", "replace")[:120]), flush=True)
+            return False
+        except Exception as e:
+            print("  playlist step failed: %s" % str(e)[:140], flush=True)
+            return False
+    print("  playlist still not ready after four tries", flush=True)
+    return False
 
 
 def set_thumbnail(vid, path, tok=None):

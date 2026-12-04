@@ -136,7 +136,12 @@ def main():
             except Exception as e:
                 print("    thumbnail failed: %s" % str(e)[:120])
 
-        P.add_to_playlist(vid, topic, led, tok)
+        if vid not in led.setdefault("in_playlist", []):
+            if P.add_to_playlist(vid, topic, led, tok):
+                led["in_playlist"].append(vid)
+                P.save_ledger(led)
+        else:
+            print("    already in the %s playlist" % topic)
         time.sleep(1.0)
 
     if not a.apply:
