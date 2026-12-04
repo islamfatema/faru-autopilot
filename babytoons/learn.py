@@ -410,6 +410,69 @@ def _voice_track(items, out_path, engine):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+
+def build_short(topic, out, engine="edge", which=0):
+    """One lesson item as a vertical Short.
+
+    A channel two days old gets almost no impressions on a six-minute video -
+    YouTube has nothing to go on yet. Shorts are where it tests a new channel,
+    because the seed audience costs it nothing to hand out. So the long
+    lessons are what the channel is FOR, and the Shorts are how anybody finds
+    out it exists.
+
+    One item, one question, one answer, under a minute, 1080x1920.
+    """
+    T = TOPICS[topic]
+    item = T["items"][which % len(T["items"])]
+    saved_w, saved_h = D.W, D.H
+    tmp = tempfile.mkdtemp(prefix="short")
+    try:
+        ASK, REV, FUN = 2.2, 2.0, 3.6
+        vo = [(0.25, T["ask"]), (ASK + 0.55, item[0]),
+              (ASK + REV + 0.2, item[3])]
+        voice = os.path.join(tmp, "voice.wav")
+        got_voice = _voice_track(vo, voice, engine)
+        events = [(0.8, "boing"), (ASK + 0.2, "pop"), (ASK + 1.0, "ding"),
+                  (ASK + REV + 0.05, "sparkle"), (ASK + REV + 2.0, "giggle")]
+        fx = os.path.join(tmp, "fx.wav")
+        got_fx = FX.render_track(events, ASK + REV + FUN + 2, fx)
+        music = os.path.join(tmp, "m.wav")
+        SEN.tune(music, 40.0)
+
+        segment_frames(tmp, 0, item, ASK, REV, FUN, topic)
+        silent = os.path.join(tmp, "v.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS),
+                        "-i", os.path.join(tmp, "f%05d.png"),
+                        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "22",
+                        silent], check=True)
+        args = ["ffmpeg", "-v", "error", "-y", "-i", silent,
+                "-stream_loop", "1", "-i", music]
+        if got_voice:
+            args += ["-i", voice]
+            chains = ["[1:a]volume=0.34[m]"]
+            if got_fx:
+                args += ["-i", fx]
+                chains.append("[3:a]volume=0.40[x]")
+                chains.append("[m][x]amix=inputs=2:normalize=0[bed]")
+            else:
+                chains.append("[m]anull[bed]")
+            chains.append("[2:a]volume=1.0,asplit=2[v1][v2]")
+            chains.append("[bed][v1]sidechaincompress=threshold=0.04:ratio=9:"
+                          "attack=12:release=320[duck]")
+            chains.append("[duck][v2]amix=inputs=2:normalize=0,"
+                          "alimiter=limit=0.95[a]")
+            args += ["-filter_complex", ";".join(chains),
+                     "-map", "0:v", "-map", "[a]"]
+        else:
+            args += ["-map", "0:v", "-map", "1:a"]
+        args += ["-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+                 "-shortest", out]
+        subprocess.run(args, check=True)
+        return out, item
+    finally:
+        D.W, D.H = saved_w, saved_h
+        shutil.rmtree(tmp, ignore_errors=True)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--topic", default="colours", choices=sorted(TOPICS))
