@@ -34,6 +34,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 import learn as L  # noqa: E402
+import thumb as TH  # noqa: E402
 
 TOKEN_URL = "https://faru-pwa.vercel.app/api/yt-token"
 LEDGER = os.path.join(HERE, "published.json")
@@ -186,6 +187,19 @@ def one(topic, vi, led, dry):
 
     vid = upload(out, title, desc, TAGS)
     print("UPLOADED https://youtu.be/%s" % vid, flush=True)
+
+    # The thumbnail is most of the click on a channel browsed by parents.
+    # Left to itself YouTube grabs a frame, and on these videos the frame it
+    # grabs is the wobbling question-mark box, which says nothing about what
+    # the video teaches and looks identical for every topic.
+    try:
+        first = items[0]
+        tp = os.path.join(HERE, "_thumb.jpg")
+        TH.draw(topic, first[0], tp, shape_i=first[2], colour=first[1])
+        set_thumbnail(vid, tp)
+        os.remove(tp)
+    except Exception as e:
+        print("  thumbnail step failed: %s" % str(e)[:140], flush=True)
     led.setdefault("done", []).append([topic, vi])
     led.setdefault("videos", []).append(
         {"id": vid, "topic": topic, "variant": vi, "title": title,
@@ -196,6 +210,40 @@ def one(topic, vi, led, dry):
     except OSError:
         pass
     return vid
+
+
+def set_thumbnail(vid, path, tok=None):
+    """Attach the drawn thumbnail.
+
+    Needs a phone-verified channel; without one YouTube answers 403 and says
+    so. That is not a bug to work around, it is a two-minute thing Fatema
+    does once at youtube.com/verify, so the failure is reported plainly and
+    the upload is not treated as broken.
+    """
+    tok = tok or access_token()
+    blob = open(path, "rb").read()
+    req = urllib.request.Request(
+        "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+        "?videoId=" + vid + "&uploadType=media",
+        data=blob, method="POST",
+        headers={"Authorization": "Bearer " + tok,
+                 "Content-Type": "image/jpeg",
+                 "Content-Length": str(len(blob))})
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            r.read()
+        print("  thumbnail set", flush=True)
+        return True
+    except urllib.error.HTTPError as e:
+        msg = e.read().decode("utf-8", "replace")[:200]
+        if e.code == 403:
+            print("  THUMBNAIL REFUSED (403). This channel is not phone "
+                  "verified - youtube.com/verify, two minutes, once. Until "
+                  "then YouTube picks a frame, and on these videos that frame "
+                  "is the question-mark box.", flush=True)
+        else:
+            print("  thumbnail failed: %s %s" % (e.code, msg), flush=True)
+        return False
 
 
 def main():
