@@ -96,14 +96,21 @@ def save_ledger(d):
 
 
 def next_job():
-    """The next (topic, variant) nobody has published yet."""
+    """The next (topic, variant) nobody has published yet.
+
+    Ordered VARIANT-first, so the four subjects take turns: colours,
+    counting, animals, shapes, then colours again with a new host. Sorting
+    by topic instead put four animal videos next to each other on the
+    channel page and then four colour ones, which reads as a machine
+    stuck in a loop rather than a channel with range.
+    """
     d = ledger()
     done = set(tuple(x) for x in d.get("done", []))
-    combos = [(t, vi) for t in sorted(L.TOPICS) for vi in range(len(VARIANTS))]
+    topics = sorted(L.TOPICS)
+    combos = [(t, vi) for vi in range(len(VARIANTS)) for t in topics]
     for c in combos:
         if c not in done:
             return c, d
-    # everything has been made once - go round again, oldest first
     return combos[len(done) % len(combos)], d
 
 
@@ -240,6 +247,7 @@ def one(topic, vi, led, dry):
         os.remove(tp)
     except Exception as e:
         print("  thumbnail step failed: %s" % str(e)[:140], flush=True)
+    add_to_playlist(vid, topic, led)
     led.setdefault("done", []).append([topic, vi])
     led.setdefault("videos", []).append(
         {"id": vid, "topic": topic, "variant": vi, "title": title,
@@ -250,6 +258,64 @@ def one(topic, vi, led, dry):
     except OSError:
         pass
     return vid
+
+
+PLAYLIST_TITLES = {
+    "colours": "Learn Colours - LuluLand Baby",
+    "numbers": "Learn to Count - LuluLand Baby",
+    "animals": "Animal Sounds - LuluLand Baby",
+    "shapes": "Learn Shapes - LuluLand Baby",
+}
+
+
+def playlist_for(topic, tok, led):
+    """The topic's playlist, made once and remembered.
+
+    A playlist is what turns one video into a session: when it ends, the
+    next one in the list plays by itself. On a channel whose audience is a
+    parent who has put a phone down, that is the difference between four
+    minutes watched and forty.
+    """
+    pls = led.setdefault("playlists", {})
+    if topic in pls:
+        return pls[topic]
+    body = json.dumps({
+        "snippet": {"title": PLAYLIST_TITLES.get(topic, topic.title()),
+                    "description": "Every %s lesson from LuluLand Baby, in "
+                                   "order. Made for babies and toddlers."
+                                   % topic},
+        "status": {"privacyStatus": "public"},
+    }).encode()
+    req = urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/playlists?part=snippet,status",
+        data=body, headers={"Authorization": "Bearer " + tok,
+                            "Content-Type": "application/json; charset=UTF-8"})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        pid = json.load(r)["id"]
+    pls[topic] = pid
+    save_ledger(led)
+    print("  made the %s playlist" % topic, flush=True)
+    return pid
+
+
+def add_to_playlist(vid, topic, led, tok=None):
+    try:
+        tok = tok or access_token()
+        pid = playlist_for(topic, tok, led)
+        body = json.dumps({"snippet": {
+            "playlistId": pid,
+            "resourceId": {"kind": "youtube#video", "videoId": vid}}}).encode()
+        req = urllib.request.Request(
+            "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet",
+            data=body, headers={"Authorization": "Bearer " + tok,
+                                "Content-Type": "application/json; charset=UTF-8"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            r.read()
+        print("  added to the %s playlist" % topic, flush=True)
+        return True
+    except Exception as e:
+        print("  playlist step failed: %s" % str(e)[:140], flush=True)
+        return False
 
 
 def set_thumbnail(vid, path, tok=None):
