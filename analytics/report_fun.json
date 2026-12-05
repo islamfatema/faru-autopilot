@@ -1,83 +1,97 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-04T14:13:47.521533+00:00",
-  "subscribers": "40",
-  "total_views": "37320",
+  "generated": "2026-12-05T15:05:46.297945+00:00",
+  "subscribers": "42",
+  "total_views": "38248",
   "videos_analysed": 399,
-  "median_views_per_day": 0.94,
+  "median_views_per_day": 1.0,
   "top_10": [
     {
+      "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
+      "views": 641,
+      "vpd": 549.43,
+      "verdict": "WINNER",
+      "id": "k8-MFKTuStE"
+    },
+    {
+      "title": "T-Rex Lived Closer to Humans Than to Stegosaurus \ud83e\udd96 #history #science #dinosaurs",
+      "views": 220,
+      "vpd": 440.0,
+      "verdict": "TOO_NEW",
+      "id": "-sJRF5dZFiQ"
+    },
+    {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
-      "views": 803,
-      "vpd": 358.22,
+      "views": 802,
+      "vpd": 244.57,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
     },
     {
       "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
       "views": 844,
-      "vpd": 253.52,
+      "vpd": 193.47,
       "verdict": "WINNER",
       "id": "nbYhHUecJik"
     },
     {
+      "title": "Your Car Tires Lose Air Even Without Punctures! \ud83d\ude97 #facts #cars",
+      "views": 45,
+      "vpd": 90.0,
+      "verdict": "TOO_NEW",
+      "id": "QoD-mpcLPtE"
+    },
+    {
       "title": "Space Isn't Always Freezing Cold! \u2600\ufe0f #facts #space #physics",
       "views": 289,
-      "vpd": 113.52,
+      "vpd": 80.65,
       "verdict": "WINNER",
       "id": "sarLk37n0KA"
     },
     {
-      "title": "Cameras Are Older Than Photography! \ud83d\udcf8 #facts #history #technology",
-      "views": 262,
-      "vpd": 111.1,
-      "verdict": "WINNER",
-      "id": "YUjn-RJfbdc"
-    },
-    {
       "title": "Sloths Can Hold Their Breath Longer Than Dolphins \ud83e\udda5 #facts #shorts",
       "views": 354,
-      "vpd": 102.73,
+      "vpd": 79.03,
       "verdict": "WINNER",
       "id": "srzZQJnC88w"
     },
     {
-      "title": "Do your eyes see in color all over? #biology#science#vision",
-      "views": 164,
-      "vpd": 77.79,
+      "title": "Are cameras older than photography? #facts#history#technology",
+      "views": 263,
+      "vpd": 77.54,
       "verdict": "WINNER",
-      "id": "SdwpH8aaGDY"
+      "id": "YUjn-RJfbdc"
     },
     {
       "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
       "views": 996,
-      "vpd": 73.37,
+      "vpd": 68.18,
       "verdict": "WINNER",
       "id": "H5wkIPZSiwU"
     },
     {
       "title": "Why Crabs Only Walk Sideways! \ud83e\udd80 #facts #animals #biology",
       "views": 1140,
-      "vpd": 72.69,
+      "vpd": 68.18,
       "verdict": "WINNER",
       "id": "MjY9tGAYJxA"
-    },
-    {
-      "title": "Humans Didn't Always Have Different Blood Types! \ud83e\uddec #facts #biology #history",
-      "views": 189,
-      "vpd": 56.77,
-      "verdict": "WINNER",
-      "id": "ttP55KXPpFg"
-    },
-    {
-      "title": "Why Your Coffee Doesn't Wake You Up!",
-      "views": 124,
-      "vpd": 55.32,
-      "verdict": "WINNER",
-      "id": "GNzZMfv30ho"
     }
   ],
   "bottom_5": [
+    {
+      "title": "Why Does Your Saliva Protect Your Teeth So Much?",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "des93D7-7Bk"
+    },
+    {
+      "title": "14 Years in Your Pocket That Destroy Your Cervical Spine",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "xf_bJwPaqRI"
+    },
     {
       "title": "Can you tickle yourself? #mindbody#perception#selfawareness",
       "views": 0,
@@ -98,20 +112,6 @@
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
       "id": "IJxRfKki8Yc"
-    },
-    {
-      "title": "Are memories stored or rebuilt? #memory#brain#psychology",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "3NOTn2X7UZ8"
-    },
-    {
-      "title": "Everything You Believe About the Human Body Is Slightly Wrong",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "NdXZdxuLztE"
     }
   ],
   "winning_tags": [
@@ -134,6 +134,12 @@
       "rate": 1.0
     },
     {
+      "tag": "cooking",
+      "wins": 8,
+      "seen": 9,
+      "rate": 0.89
+    },
+    {
       "tag": "environment",
       "wins": 5,
       "seen": 6,
@@ -146,19 +152,13 @@
       "rate": 0.8
     },
     {
-      "tag": "cooking",
-      "wins": 7,
-      "seen": 9,
+      "tag": "home",
+      "wins": 14,
+      "seen": 18,
       "rate": 0.78
     },
     {
       "tag": "cosmos",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
-    },
-    {
-      "tag": "geography",
       "wins": 3,
       "seen": 4,
       "rate": 0.75
@@ -170,28 +170,28 @@
       "rate": 0.75
     },
     {
-      "tag": "kitchen",
-      "wins": 9,
-      "seen": 13,
-      "rate": 0.69
-    },
-    {
-      "tag": "home",
-      "wins": 14,
-      "seen": 21,
+      "tag": "nutrition",
+      "wins": 4,
+      "seen": 6,
       "rate": 0.67
     },
     {
-      "tag": "surprising",
+      "tag": "digestion",
       "wins": 4,
       "seen": 6,
+      "rate": 0.67
+    },
+    {
+      "tag": "economics",
+      "wins": 2,
+      "seen": 3,
       "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 153,
-    "AVERAGE": 101,
-    "UNDERPERFORMER": 139,
+    "WINNER": 154,
+    "AVERAGE": 99,
+    "UNDERPERFORMER": 140,
     "TOO_NEW": 6
   },
   "engagement_top_15": [
@@ -214,6 +214,16 @@
       "comment_rate": 113.21,
       "engagement": 566.04,
       "id": "2_4hIKt5WaQ"
+    },
+    {
+      "title": "Why Does Your Skin Shed Millions of Cells Daily?",
+      "views": 30,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 33.33,
+      "comment_rate": 33.33,
+      "engagement": 200.0,
+      "id": "HciHIenucuA"
     },
     {
       "title": "What Happens When You Don't Brush Your Teeth? \ud83e\uddb7 #body #health #hygiene",
@@ -256,6 +266,16 @@
       "id": "iwnaZ7cP8vc"
     },
     {
+      "title": "Soap Doesn't Actually Kill Germs! \ud83e\uddfc #facts #science #cleaning",
+      "views": 42,
+      "likes": 2,
+      "comments": 1,
+      "like_rate": 47.62,
+      "comment_rate": 23.81,
+      "engagement": 166.67,
+      "id": "wsGLa0UART8"
+    },
+    {
       "title": "Why Your Car Tires Don't Just Roll on Air! \ud83d\ude97 #cars #physics #science",
       "views": 30,
       "likes": 0,
@@ -284,16 +304,6 @@
       "comment_rate": 27.03,
       "engagement": 162.16,
       "id": "W1IcvUDpNE0"
-    },
-    {
-      "title": "Do chili peppers actually burn you? #facts#food#senses",
-      "views": 31,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 32.26,
-      "engagement": 161.29,
-      "id": "IPfliyXT5IQ"
     },
     {
       "title": "Is a watermelon a berry? #facts#shorts#food",
@@ -334,16 +344,6 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "9APZk4QmZ28"
-    },
-    {
-      "title": "Does your body burn more calories when cold? #facts#science#biology",
-      "views": 32,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 31.25,
-      "engagement": 156.25,
-      "id": "-Eo-0Rc3RCk"
     }
   ],
   "engagement_bottom_10": [
@@ -378,16 +378,6 @@
       "id": "enQ4w2E1Dio"
     },
     {
-      "title": "Can hot water freeze faster than cold water? #physics#science#experiment",
-      "views": 252,
-      "likes": 4,
-      "comments": 0,
-      "like_rate": 15.87,
-      "comment_rate": 0.0,
-      "engagement": 15.87,
-      "id": "_neGl3E7AgM"
-    },
-    {
       "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
       "views": 996,
       "likes": 9,
@@ -418,13 +408,23 @@
       "id": "agaIZ3YUq6c"
     },
     {
+      "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
+      "views": 641,
+      "likes": 2,
+      "comments": 1,
+      "like_rate": 3.12,
+      "comment_rate": 1.56,
+      "engagement": 10.92,
+      "id": "k8-MFKTuStE"
+    },
+    {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
-      "views": 803,
+      "views": 802,
       "likes": 3,
       "comments": 1,
       "like_rate": 3.74,
       "comment_rate": 1.25,
-      "engagement": 9.96,
+      "engagement": 9.98,
       "id": "4VT0qlBq1eY"
     },
     {
@@ -448,5 +448,5 @@
       "id": "KQ268yfUGrY"
     }
   ],
-  "median_engagement": 75.76
+  "median_engagement": 76.92
 }
