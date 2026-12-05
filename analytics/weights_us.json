@@ -1,6 +1,6 @@
 {
  "key": "us",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
   "emotion",
@@ -8,19 +8,22 @@
   "healing",
   "control",
   "fear",
+  "comfort",
   "courage",
-  "growth",
-  "awareness"
+  "biology"
  ],
- "avoid_tags": [],
+ "avoid_tags": [
+  "consistency"
+ ],
  "prefer_title_shapes": [
   "question"
  ],
- "prefer_length": [],
+ "prefer_length": [
+  "21-35s",
+  "<=20s"
+ ],
  "prefer_hours_utc": [
-  "11",
-  "07",
-  "04"
+  "11"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
