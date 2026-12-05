@@ -1,53 +1,43 @@
 {
  "channel": "FaRu Fact",
  "key": "fun",
- "generated": "2026-12-04",
- "subscribers": 40,
+ "generated": "2026-12-05",
+ "subscribers": 41,
  "last_7": {
-  "gained": 2,
+  "gained": 3,
   "lost": 1,
-  "net": 1,
-  "views": 3739,
-  "watch_hours": 4.7
+  "net": 2,
+  "views": 5274,
+  "watch_hours": 5.8
  },
  "last_28": {
-  "gained": 12,
+  "gained": 13,
   "lost": 2,
-  "net": 10,
-  "views": 14004,
-  "watch_hours": 24.5
+  "net": 11,
+  "views": 15818,
+  "watch_hours": 25.8
  },
  "monetisation": {
-  "subscribers": 40,
-  "subscriber_gap": 960,
+  "subscribers": 41,
+  "subscriber_gap": 959,
   "watch_hours_365": 11.9,
   "watch_hour_gap": 3988.1,
-  "shorts_views_90": 25281,
-  "shorts_view_gap": 9974719,
-  "days_to_1000_subs_at_this_rate": 2688,
-  "days_to_4000_hours_at_this_rate": 58772,
-  "longform_hours_28d": 1.9
+  "shorts_views_90": 26937,
+  "shorts_view_gap": 9973063,
+  "days_to_1000_subs_at_this_rate": 2441,
+  "days_to_4000_hours_at_this_rate": 62037,
+  "longform_hours_28d": 1.8
  },
  "best_converters": [
   {
    "id": "iDm5FAY7QMc",
    "title": "Why Are Your Eyeballs Immune To Your Immune System? 👁️ #body #science #biology",
-   "views": 84,
+   "views": 86,
    "gained": 1,
    "lost": 0,
    "net": 1,
-   "per_1k": 11.9,
+   "per_1k": 11.63,
    "avg_pct": 61.7
-  },
-  {
-   "id": "sarLk37n0KA",
-   "title": "Space Isn't Always Freezing Cold! ☀️ #facts #space #physics",
-   "views": 119,
-   "gained": 1,
-   "lost": 0,
-   "net": 1,
-   "per_1k": 8.4,
-   "avg_pct": 51.12
   },
   {
    "id": "NKWpo3sG4EQ",
@@ -58,6 +48,16 @@
    "net": 2,
    "per_1k": 8.1,
    "avg_pct": 61.03000000000001
+  },
+  {
+   "id": "sarLk37n0KA",
+   "title": "Space Isn't Always Freezing Cold! ☀️ #facts #space #physics",
+   "views": 278,
+   "gained": 2,
+   "lost": 0,
+   "net": 2,
+   "per_1k": 7.19,
+   "avg_pct": 44.75
   },
   {
    "id": "92e6sW8-Jg4",
@@ -125,12 +125,22 @@
   {
    "id": "nbYhHUecJik",
    "title": "Dogs Don't See Only Black & White! 🐕 #facts #animals #biology",
-   "views": 763,
+   "views": 845,
    "gained": 0,
    "lost": 0,
    "net": 0,
    "per_1k": 0.0,
-   "avg_pct": 64.16
+   "avg_pct": 63.129999999999995
+  },
+  {
+   "id": "4VT0qlBq1eY",
+   "title": "Why Your Tongue Doesn't Rest Where You Think!",
+   "views": 762,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 58.02
   },
   {
    "id": "agaIZ3YUq6c",
@@ -143,6 +153,16 @@
    "avg_pct": 55.87
   },
   {
+   "id": "srzZQJnC88w",
+   "title": "Sloths Can Hold Their Breath Longer Than Dolphins 🦥 #facts #shorts",
+   "views": 360,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 48.28
+  },
+  {
    "id": "QRgjihTchB8",
    "title": "Why Guinness Bubbles Actually Sink! 🍺 #facts #physics #science",
    "views": 353,
@@ -151,16 +171,6 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 29.220000000000002
-  },
-  {
-   "id": "srzZQJnC88w",
-   "title": "Sloths Can Hold Their Breath Longer Than Dolphins 🦥 #facts #shorts",
-   "views": 340,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 48.98
   },
   {
    "id": "Z4d1C4qW1Dk",
@@ -181,16 +191,6 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 34.47
-  },
-  {
-   "id": "e3bAu1LS4Gc",
-   "title": "How Much Air Stays Trapped In Your Lungs? 🫁 #biology #science #body",
-   "views": 245,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 42.57
   }
  ]
 }

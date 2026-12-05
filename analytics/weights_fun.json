@@ -1,18 +1,19 @@
 {
  "key": "fun",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
-  "animals",
   "biology",
+  "body",
   "brain"
  ],
  "avoid_tags": [],
- "prefer_title_shapes": [],
+ "prefer_title_shapes": [
+  "correction"
+ ],
  "prefer_length": [],
  "prefer_hours_utc": [
-  "21",
-  "22"
+  "21"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
