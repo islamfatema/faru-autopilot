@@ -1,32 +1,29 @@
 {
  "key": "history",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "business",
+  "christianity",
   "armor",
   "art",
-  "empire",
-  "ancient",
   "army",
-  "customs",
-  "engineering"
+  "exploration",
+  "ancient",
+  "culture"
  ],
  "avoid_tags": [
   "finance",
   "hyperinflation",
   "inflation",
-  "building",
-  "design"
+  "building"
  ],
- "prefer_title_shapes": [
-  "comparison"
- ],
+ "prefer_title_shapes": [],
  "prefer_length": [],
  "prefer_hours_utc": [
   "22",
-  "06",
-  "13"
+  "05",
+  "07"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
