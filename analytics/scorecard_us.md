@@ -1,10 +1,10 @@
 # Subscriber scorecard - Rise With Fate
 
-Measured 2026-12-05 from YouTube Analytics. Gained and lost are both real; net is what matters.
+Measured 2026-12-06 from YouTube Analytics. Gained and lost are both real; net is what matters.
 
-    CURRENT SUBSCRIBERS            190
-    GAINED - LAST 7 DAYS           7
-    LOST   - LAST 7 DAYS           2
+    CURRENT SUBSCRIBERS            191
+    GAINED - LAST 7 DAYS           5
+    LOST   - LAST 7 DAYS           0
     NET    - LAST 7 DAYS           +5
     GAINED - LAST 28 DAYS          14
     LOST   - LAST 28 DAYS          4
@@ -19,16 +19,16 @@ Measured 2026-12-05 from YouTube Analytics. Gained and lost are both real; net i
 
 ## Monetisation, by YouTube's own thresholds
 
-    subscribers             190 / 1,000        gap 810
+    subscribers             191 / 1,000        gap 809
     FAN FUNDING (the nearer gate - memberships, Super Thanks, Shopping; not ad revenue)
-    subscribers           190 / 500        gap 310
+    subscribers           191 / 500        gap 309
     watch hours           4.3 / 3000       gap 2995.7   long-form only
-    or Shorts views     17709 / 3000000    gap 2982291   (90 days, public count - the qualified one is roughly a quarter)
+    or Shorts views     17480 / 3000000    gap 2982520   (90 days, public count - the qualified one is roughly a quarter)
 
     AD REVENUE (the far gate; its bar rises 1 Feb 2027)
     watch hours (365d)        4.3 / 4,000      gap 3995.7   long-form only
-    of a 94.5 hour channel total - Shorts do not count toward this threshold
-    Shorts views (90d)        17709 / 10,000,000  gap 9982291
+    of a 95.3 hour channel total - Shorts do not count toward this threshold
+    Shorts views (90d)        17480 / 10,000,000  gap 9982520
 
-    at the last 28 days' rate: 2268 days to 1,000 subscribers, 86061 days to 4,000 hours
+    at the last 28 days' rate: 2265 days to 1,000 subscribers, 93233 days to 4,000 hours
 
