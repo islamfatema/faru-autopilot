@@ -1,18 +1,13 @@
 {
  "key": "us",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
-  "connection",
   "healing",
   "comfort",
-  "fear",
-  "awareness",
-  "mindfulness"
+  "awareness"
  ],
- "avoid_tags": [
-  "consistency"
- ],
+ "avoid_tags": [],
  "prefer_title_shapes": [
   "question"
  ],
