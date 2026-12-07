@@ -1,83 +1,97 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-06T15:05:55.383814+00:00",
-  "subscribers": "45",
-  "total_views": "40256",
+  "generated": "2026-12-07T18:15:54.051289+00:00",
+  "subscribers": "46",
+  "total_views": "41578",
   "videos_analysed": 399,
-  "median_views_per_day": 1.03,
+  "median_views_per_day": 1.13,
   "top_10": [
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
-      "views": 781,
-      "vpd": 618.61,
+      "views": 856,
+      "vpd": 357.29,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
-      "views": 923,
-      "vpd": 426.0,
+      "views": 922,
+      "vpd": 279.39,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Your Tongue Doesn't Clean Your Teeth! \ud83e\uddb7 #body #health #facts",
-      "views": 130,
-      "vpd": 260.0,
-      "verdict": "TOO_NEW",
+      "views": 419,
+      "vpd": 257.19,
+      "verdict": "WINNER",
       "id": "odiAddAeWEY"
     },
     {
-      "title": "Your Body Doesn't Absorb Water in Your Stomach! \ud83d\udca7 #body #science #biology",
-      "views": 103,
-      "vpd": 206.0,
-      "verdict": "TOO_NEW",
-      "id": "xGBq6TvOkuQ"
-    },
-    {
-      "title": "Your Body Odor Doesn't Come From Your Sweat! \ud83d\udc43 #facts #body #science",
-      "views": 121,
-      "vpd": 204.51,
+      "title": "Your Fingernails Don't Actually Grow From the Tip! \ud83d\udc85 #facts #biology #body",
+      "views": 137,
+      "vpd": 188.97,
       "verdict": "WINNER",
-      "id": "SxkMlS8OqZo"
+      "id": "kmqyJe7Z9-M"
     },
     {
       "title": "Were the pyramids built in a desert? #facts#history#ancient",
-      "views": 258,
-      "vpd": 204.36,
+      "views": 368,
+      "vpd": 153.6,
       "verdict": "WINNER",
       "id": "_xn2bQK9Tzw"
     },
     {
-      "title": "Your Hair Isn't Growing From the Top \ud83d\udc87\u200d\u2642\ufe0f #facts #biology #hair",
-      "views": 96,
-      "vpd": 192.0,
-      "verdict": "TOO_NEW",
-      "id": "lqXGIoPHv8s"
-    },
-    {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 187.42,
+      "vpd": 148.29,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
     },
     {
+      "title": "Your Hair Isn't Growing From the Top \ud83d\udc87\u200d\u2642\ufe0f #facts #biology #hair",
+      "views": 191,
+      "vpd": 135.62,
+      "verdict": "WINNER",
+      "id": "lqXGIoPHv8s"
+    },
+    {
       "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
       "views": 845,
-      "vpd": 157.58,
+      "vpd": 130.08,
       "verdict": "WINNER",
       "id": "nbYhHUecJik"
     },
     {
-      "title": "Your Body Isn't Warm Inside Your Hands! \ud83e\udd76 #body #science #senses",
-      "views": 59,
-      "vpd": 118.0,
-      "verdict": "TOO_NEW",
-      "id": "3muyNQ7XmLA"
+      "title": "Your Body Odor Doesn't Come From Your Sweat! \ud83d\udc43 #facts #body #science",
+      "views": 205,
+      "vpd": 118.84,
+      "verdict": "WINNER",
+      "id": "SxkMlS8OqZo"
+    },
+    {
+      "title": "Your Body Doesn't Absorb Water in Your Stomach! \ud83d\udca7 #body #science #biology",
+      "views": 171,
+      "vpd": 105.23,
+      "verdict": "WINNER",
+      "id": "xGBq6TvOkuQ"
     }
   ],
   "bottom_5": [
+    {
+      "title": "Is your adult body 70% water? #body#science#hydration",
+      "views": 1,
+      "vpd": 0.01,
+      "verdict": "UNDERPERFORMER",
+      "id": "YK6noHCZTvg"
+    },
+    {
+      "title": "Did Cleopatra live closer to iPhones than pyramids? #facts#history#ancient",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "S9cVbvdVpK4"
+    },
     {
       "title": "Why Does Your Saliva Protect Your Teeth So Much?",
       "views": 0,
@@ -98,29 +112,9 @@
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
       "id": "swEXJ9yfNxs"
-    },
-    {
-      "title": "The Everyday Objects That Were Invented by Accident",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "llxqfrqJT-Q"
-    },
-    {
-      "title": "Are you shorter right now than when you woke up? #humanbody#facts",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "IJxRfKki8Yc"
     }
   ],
   "winning_tags": [
-    {
-      "tag": "household",
-      "wins": 9,
-      "seen": 9,
-      "rate": 1.0
-    },
     {
       "tag": "cleaning",
       "wins": 4,
@@ -134,10 +128,16 @@
       "rate": 1.0
     },
     {
-      "tag": "cooking",
+      "tag": "household",
       "wins": 8,
       "seen": 9,
       "rate": 0.89
+    },
+    {
+      "tag": "hygiene",
+      "wins": 11,
+      "seen": 13,
+      "rate": 0.85
     },
     {
       "tag": "environment",
@@ -152,25 +152,13 @@
       "rate": 0.8
     },
     {
-      "tag": "home",
-      "wins": 14,
-      "seen": 18,
-      "rate": 0.78
-    },
-    {
-      "tag": "hygiene",
-      "wins": 9,
-      "seen": 12,
-      "rate": 0.75
-    },
-    {
       "tag": "ancient",
       "wins": 6,
       "seen": 8,
       "rate": 0.75
     },
     {
-      "tag": "cosmos",
+      "tag": "learning",
       "wins": 3,
       "seen": 4,
       "rate": 0.75
@@ -182,17 +170,29 @@
       "rate": 0.75
     },
     {
-      "tag": "energy",
-      "wins": 9,
-      "seen": 13,
-      "rate": 0.69
+      "tag": "home",
+      "wins": 13,
+      "seen": 18,
+      "rate": 0.72
+    },
+    {
+      "tag": "cooking",
+      "wins": 6,
+      "seen": 9,
+      "rate": 0.67
+    },
+    {
+      "tag": "nutrition",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 157,
+    "WINNER": 158,
     "AVERAGE": 93,
-    "UNDERPERFORMER": 142,
-    "TOO_NEW": 7
+    "UNDERPERFORMER": 144,
+    "TOO_NEW": 4
   },
   "engagement_top_15": [
     {
@@ -266,14 +266,14 @@
       "id": "iwnaZ7cP8vc"
     },
     {
-      "title": "Your Tongue Isn't Pushing Food Where You Think! \ud83d\udc45 #facts #biology #anatomy",
-      "views": 36,
+      "title": "Your Body Can't Tell Wetness From Cold! \ud83e\uddfc #facts #science #senses",
+      "views": 35,
       "likes": 1,
       "comments": 1,
-      "like_rate": 27.78,
-      "comment_rate": 27.78,
-      "engagement": 166.67,
-      "id": "fgLWL-XTkq4"
+      "like_rate": 28.57,
+      "comment_rate": 28.57,
+      "engagement": 171.43,
+      "id": "fiuj6vN92Mg"
     },
     {
       "title": "Why Your Car Tires Don't Just Roll on Air! \ud83d\ude97 #cars #physics #science",
@@ -306,36 +306,6 @@
       "id": "W1IcvUDpNE0"
     },
     {
-      "title": "A Bigger Brain Doesn't Mean You're Smarter \ud83e\udde0 #brain #intelligence #biology",
-      "views": 31,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 32.26,
-      "engagement": 161.29,
-      "id": "az4YYKtk9MY"
-    },
-    {
-      "title": "Is ice a mineral? #facts#geology#science",
-      "views": 31,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 32.26,
-      "engagement": 161.29,
-      "id": "3FsUyu-ZpwU"
-    },
-    {
-      "title": "White Chocolate Isn't Real Chocolate \ud83c\udf6b #facts #food",
-      "views": 31,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 32.26,
-      "engagement": 161.29,
-      "id": "p28Y8BudxRs"
-    },
-    {
       "title": "Is a watermelon a berry? #facts#shorts#food",
       "views": 31,
       "likes": 0,
@@ -344,18 +314,58 @@
       "comment_rate": 32.26,
       "engagement": 161.29,
       "id": "j_DrZpYIDfY"
+    },
+    {
+      "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
+      "views": 38,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 26.32,
+      "comment_rate": 26.32,
+      "engagement": 157.89,
+      "id": "jLaOwfga1rU"
+    },
+    {
+      "title": "How Much Bacteria Is Living Inside Your Mouth Right Now? \ud83e\udda0 #body #science #biology",
+      "views": 38,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 26.32,
+      "comment_rate": 26.32,
+      "engagement": 157.89,
+      "id": "Go19GMVIYkk"
+    },
+    {
+      "title": "Is white chocolate real chocolate? #facts#food",
+      "views": 32,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 31.25,
+      "engagement": 156.25,
+      "id": "p28Y8BudxRs"
     }
   ],
   "engagement_bottom_10": [
     {
-      "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
-      "views": 845,
+      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
+      "views": 856,
       "likes": 9,
       "comments": 1,
-      "like_rate": 10.65,
-      "comment_rate": 1.18,
-      "engagement": 16.57,
-      "id": "nbYhHUecJik"
+      "like_rate": 10.51,
+      "comment_rate": 1.17,
+      "engagement": 16.36,
+      "id": "-sJRF5dZFiQ"
+    },
+    {
+      "title": "Were the pyramids built in a desert? #facts#history#ancient",
+      "views": 368,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 2.72,
+      "comment_rate": 2.72,
+      "engagement": 16.3,
+      "id": "_xn2bQK9Tzw"
     },
     {
       "title": "Why Does Your Body Hair Stop Growing By Itself? \ud83d\udc87\u200d\u2642\ufe0f #facts #biology #hair",
@@ -379,12 +389,12 @@
     },
     {
       "title": "Why Crabs Only Walk Sideways! \ud83e\udd80 #facts #animals #biology",
-      "views": 1140,
+      "views": 1141,
       "likes": 10,
       "comments": 1,
-      "like_rate": 8.77,
+      "like_rate": 8.76,
       "comment_rate": 0.88,
-      "engagement": 13.16,
+      "engagement": 13.15,
       "id": "MjY9tGAYJxA"
     },
     {
@@ -429,24 +439,14 @@
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
-      "views": 923,
+      "views": 922,
       "likes": 2,
       "comments": 1,
       "like_rate": 2.17,
       "comment_rate": 1.08,
-      "engagement": 7.58,
+      "engagement": 7.59,
       "id": "k8-MFKTuStE"
-    },
-    {
-      "title": "Were Your Clothes First Worn for Warmth?",
-      "views": 41,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "nVHKbpsxikA"
     }
   ],
-  "median_engagement": 78.12
+  "median_engagement": 75.76
 }
