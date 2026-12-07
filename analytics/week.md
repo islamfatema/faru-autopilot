@@ -1,76 +1,76 @@
-# The week to 2026-12-06
+# The week to 2026-12-07
 
 Every number here is read from the YouTube Analytics API. Nothing is estimated.
 
 ## The target: 100 new subscribers a week, per channel
 
     channel        subs this week subs per 1k   views needed
-    History Tha     151         6        0.67        149,850
-    Rise With F     190         5        1.80         55,441
-    FaRu Fact        41         2        0.90        111,206
+    History Tha     153         6        0.66        151,035
+    Rise With F     191         5        1.72         58,048
+    FaRu Fact        45         2        0.83        121,185
 
-    all three need about 316,497 views a week; they made 12,314.
-    That is 26 times away.
+    all three need about 330,268 views a week; they made 11,907.
+    That is 28 times away.
 
 | channel | subs | published this week | views on them | watch hours |
 |---|---|---|---|---|
-| History That Explains the World | 151 | 62 | 4338 | 3.9 |
-| Rise With Fate | 190 | 60 | 3390 | 3.1 |
-| FaRu Fact | 41 | 60 | 4586 | 4.3 |
+| History That Explains the World | 153 | 63 | 4050 | 3.8 |
+| Rise With Fate | 191 | 60 | 3684 | 3.4 |
+| FaRu Fact | 45 | 60 | 4173 | 4.0 |
 
 ## History That Explains the World
 
-    CURRENT SUBSCRIBERS            151
+    CURRENT SUBSCRIBERS            153
     GAINED - LAST 7 DAYS           6
     LOST   - LAST 7 DAYS           0
     NET    - LAST 7 DAYS           +6
     GAINED - LAST 28 DAYS          15
     LOST   - LAST 28 DAYS          3
     NET    - LAST 28 DAYS          +12
-    subscribers             151 / 1,000        gap 849
-    subscribers           151 / 500        gap 349
-    watch hours          22.6 / 3000       gap 2977.4   long-form only
-    watch hours (365d)       22.6 / 4,000      gap 3977.4   long-form only
-    Shorts views (90d)        31924 / 10,000,000  gap 9968076
-    at the last 28 days' rate: 1981 days to 1,000 subscribers, 30935 days to 4,000 hours
+    subscribers             153 / 1,000        gap 847
+    subscribers           153 / 500        gap 347
+    watch hours          22.9 / 3000       gap 2977.1   long-form only
+    watch hours (365d)       22.9 / 4,000      gap 3977.1   long-form only
+    Shorts views (90d)        32627 / 10,000,000  gap 9967373
+    at the last 28 days' rate: 1976 days to 1,000 subscribers, 30933 days to 4,000 hours
 
-    best     599 views    7s watched  How Long Did It Take to Paint the Mona Lisa 🎨
-    worst      0 views    0s watched  Why the Romans Destroyed the Jewish Temple in 70 AD
+    best     309 views   11s watched  Ancient Romans Had No Fork on the Table 🏛️
+    worst      0 views    0s watched  Why Is It Called Bosnia and Herzegovina 🇧🇦
 
 ## Rise With Fate
 
-    CURRENT SUBSCRIBERS            190
-    GAINED - LAST 7 DAYS           7
-    LOST   - LAST 7 DAYS           2
+    CURRENT SUBSCRIBERS            191
+    GAINED - LAST 7 DAYS           5
+    LOST   - LAST 7 DAYS           0
     NET    - LAST 7 DAYS           +5
     GAINED - LAST 28 DAYS          14
     LOST   - LAST 28 DAYS          4
     NET    - LAST 28 DAYS          +10
-    subscribers             190 / 1,000        gap 810
-    subscribers           190 / 500        gap 310
+    subscribers             191 / 1,000        gap 809
+    subscribers           191 / 500        gap 309
     watch hours           4.3 / 3000       gap 2995.7   long-form only
     watch hours (365d)        4.3 / 4,000      gap 3995.7   long-form only
-    Shorts views (90d)        17709 / 10,000,000  gap 9982291
-    at the last 28 days' rate: 2268 days to 1,000 subscribers, 86061 days to 4,000 hours
+    Shorts views (90d)        17480 / 10,000,000  gap 9982520
+    at the last 28 days' rate: 2265 days to 1,000 subscribers, 93233 days to 4,000 hours
 
-    best     504 views   16s watched  Is It Too Late To Say Sorry? It's For You.
-    worst      0 views    0s watched  Your Loneliness Is Not An Empty Room
+    best     498 views   16s watched  Is It Too Late To Say Sorry? It's For You.
+    worst      0 views    0s watched  How To Stop Apologizing For Everything You Do
 
 ## FaRu Fact
 
-    CURRENT SUBSCRIBERS            41
+    CURRENT SUBSCRIBERS            45
     GAINED - LAST 7 DAYS           3
     LOST   - LAST 7 DAYS           1
     NET    - LAST 7 DAYS           +2
     GAINED - LAST 28 DAYS          13
     LOST   - LAST 28 DAYS          2
     NET    - LAST 28 DAYS          +11
-    subscribers              41 / 1,000        gap 959
-    subscribers            41 / 500        gap 459
+    subscribers              45 / 1,000        gap 955
+    subscribers            45 / 500        gap 455
     watch hours          11.9 / 3000       gap 2988.1   long-form only
     watch hours (365d)       11.9 / 4,000      gap 3988.1   long-form only
-    Shorts views (90d)        26937 / 10,000,000  gap 9973063
-    at the last 28 days' rate: 2441 days to 1,000 subscribers, 62037 days to 4,000 hours
+    Shorts views (90d)        26672 / 10,000,000  gap 9973328
+    at the last 28 days' rate: 2431 days to 1,000 subscribers, 62037 days to 4,000 hours
 
-    best     845 views   13s watched  Dogs Don't See Only Black & White! 🐕
-    worst      0 views    0s watched  T-Rex Lived Closer to Humans Than to Stegosaurus 🦖
+    best     844 views   13s watched  Dogs Don't See Only Black & White! 🐕
+    worst      0 views    0s watched  Did T-Rex live closer to humans than to Stegosaurus?

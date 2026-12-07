@@ -1,33 +1,33 @@
 # Is anything silently dead?
 
-Checked 2026-12-06. A green workflow run only means the script exited zero. These are the numbers that go quiet instead of loud.
+Checked 2026-12-07. A green workflow run only means the script exited zero. These are the numbers that go quiet instead of loud.
 
 ## History
 
-    data written           2026-12-05 (1 days ago)
-    last upload            2026-12-05 (1 days ago)
-    documentary topics     74 left of 126, 7 a week -> 10.6 weeks
+    data written           2026-12-06 (1 days ago)
+    last upload            2026-12-06 (1 days ago)
+    documentary topics     75 left of 127, 7 a week -> 10.7 weeks
     shorts a day           10
-    subscribe test         294 videos assigned
-    last 7 days            6789 views, 74 likes, 40 comments
+    subscribe test         304 videos assigned
+    last 7 days            5819 views, 54 likes, 42 comments
 
 ## Rise
 
-    data written           2026-12-05 (1 days ago)
-    last upload            2026-12-05 (1 days ago)
-    documentary topics     95 left of 140, 4 a week -> 23.8 weeks
+    data written           2026-12-06 (1 days ago)
+    last upload            2026-12-06 (1 days ago)
+    documentary topics     97 left of 142, 4 a week -> 24.2 weeks
     shorts a day           10
-    subscribe test         187 videos assigned
-    last 7 days            4246 views, 79 likes, 41 comments
+    subscribe test         197 videos assigned
+    last 7 days            4221 views, 75 likes, 42 comments
 
 ## FaRu Fact
 
-    data written           2026-12-05 (1 days ago)
-    last upload            2026-12-05 (1 days ago)
-    documentary topics     51 left of 94, 4 a week -> 12.8 weeks
+    data written           2026-12-06 (1 days ago)
+    last upload            2026-12-06 (1 days ago)
+    documentary topics     54 left of 97, 4 a week -> 13.5 weeks
     shorts a day           10
-    subscribe test         240 videos assigned
-    last 7 days            4903 views, 42 likes, 43 comments
+    subscribe test         250 videos assigned
+    last 7 days            4926 views, 31 likes, 43 comments
 
 ## Publishable scripts left, after the gate
 
