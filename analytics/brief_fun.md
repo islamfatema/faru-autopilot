@@ -1,11 +1,11 @@
 # What the numbers say about FaRu Fact
 
-Measured on 2026-12-06 from 117 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
+Measured on 2026-12-07 from 123 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
 
-    median views per Short      62
-    median percent viewed       48.1
-    median subscribers per 1k   1.2
-    median comments per 1k      17.47
+    median views per Short      64
+    median percent viewed       48.3
+    median subscribers per 1k   1.14
+    median comments per 1k      17.86
     median shares per 1k        0.02
 
 ## The one thing to fix now: weak hook
@@ -14,21 +14,31 @@ Open on the strangest thing in the video. The first caption is the claim itself 
 
 ## More of this - it is beating the channel median
 
-- hour_utc **21** (5 videos): views 133 vs 62 median
-- tag **food** (14 videos): views 82.0 vs 62 median
-- tag **brain** (13 videos): views 73 vs 62 median, subs/1k 2.69 vs 1.2
-- tag **body** (50 videos): views 72.5 vs 62 median, subs/1k 1.7 vs 1.2
-- tag **biology** (47 videos): views 70 vs 62 median, subs/1k 1.71 vs 1.2
-- title **correction** (20 videos): views 57.0 vs 62 median, subs/1k 4.21 vs 1.2
+- tag **animals** (6 videos): views 208.5 vs 64 median
+- hour_utc **11** (3 videos): views 166 vs 64 median
+- hour_utc **21** (5 videos): views 137 vs 64 median
+- title **has_number** (3 videos): views 84 vs 64 median
+- tag **body** (51 videos): views 72 vs 64 median, subs/1k 1.67 vs 1.14
+- tag **biology** (49 videos): views 70 vs 64 median, subs/1k 1.64 vs 1.14
+- title **correction** (20 videos): views 65.5 vs 64 median, subs/1k 4.21 vs 1.14
+
+## Stop making this - it has already been tested and lost
+
+- tag **diet** (3 videos): views 21 vs 64 median, 3 of 3 diagnosed as failures
+- hour_utc **18** (3 videos): views 32 vs 64 median, 2 of 3 diagnosed as failures
+
+## RECOVERY MODE
+
+Recent uploads are doing materially worse than this channel's own earlier normal. Do not produce more of the same shape. Write the next batch changing the weakest variable named above - a different subject family, a different opening, a different length - and keep the batch small enough to read the result within a week.
 
 ## What won, and what to build from it
 
-- **Why Your Tongue Doesn't Rest Where You Think!** - views 804 - above this channel's best fifth (148)
-- **Are cameras older than photography? #facts#history#technology** - views 263 - above this channel's best fifth (148)
-- **Space Isn't Always Freezing Cold! ☀️ #facts #space #physics** - views 291 - above this channel's best fifth (148); 3.4 subs/1k vs 1.2 median
-- **Dogs Don't See Only Black & White! 🐕 #facts #animals #biology** - views 844 - above this channel's best fifth (148); 63% viewed vs 48% median
-- **Humans Didn't Always Have Different Blood Types! 🧬 #facts #biology #hi** - views 189 - above this channel's best fifth (148)
-- **Sloths Can Hold Their Breath Longer Than Dolphins 🦥 #facts #shorts** - views 355 - above this channel's best fifth (148)
+- **Rubik's Cubes Have 43 Quintillion Combinations 🧩 #facts #math #puzzle** - views 925 - above this channel's best fifth (148)
+- **Does soap actually kill germs? #facts#science#cleaning** - 72% viewed vs 48% median
+- **Why Your Tongue Doesn't Rest Where You Think!** - views 803 - above this channel's best fifth (148)
+- **Are cameras older than photography? #facts#history#technology** - views 265 - above this channel's best fifth (148)
+- **Space Isn't Always Freezing Cold! ☀️ #facts #space #physics** - views 290 - above this channel's best fifth (148); 3.5 subs/1k vs 1.1 median
+- **Dogs Don't See Only Black & White! 🐕 #facts #animals #biology** - views 845 - above this channel's best fifth (148); 63% viewed vs 48% median
 
 Scale the principle, not the video: the same shape and length on a new subject in the same family, and a long-form on the subject that won.
 
@@ -44,12 +54,12 @@ Scale the principle, not the video: the same shape and length on a new subject i
 - **Why Airplane Black Boxes Are Actually Orange ✈️ #facts #aviation #engi** (996 views): views 996 - above this channel's best fifth (148)
   - a second Short in the same shape on a neighbouring subject to 'airplane black boxes' - what someone who watched this would want next, not this one reworded
   - queue a documentary about airplane black boxes - this Short is the cheapest test a twelve-minute idea can get, and it passed
-- **Dogs Don't See Only Black & White! 🐕 #facts #animals #biology** (844 views): views 844 - above this channel's best fifth (148); 63% viewed vs 48% median
+- **Rubik's Cubes Have 43 Quintillion Combinations 🧩 #facts #math #puzzle** (925 views): views 925 - above this channel's best fifth (148)
+  - a second Short in the same shape on a neighbouring subject to 'rubik cubes quintillion' - what someone who watched this would want next, not this one reworded
+  - queue a documentary about rubik cubes quintillion - this Short is the cheapest test a twelve-minute idea can get, and it passed
+- **Dogs Don't See Only Black & White! 🐕 #facts #animals #biology** (845 views): views 845 - above this channel's best fifth (148); 63% viewed vs 48% median
   - a second Short in the same shape on a neighbouring subject to 'dogs don see' - what someone who watched this would want next, not this one reworded
   - queue a documentary about dogs don see - this Short is the cheapest test a twelve-minute idea can get, and it passed
-- **Why Your Tongue Doesn't Rest Where You Think!** (804 views): views 804 - above this channel's best fifth (148)
+- **Why Your Tongue Doesn't Rest Where You Think!** (803 views): views 803 - above this channel's best fifth (148)
   - a second Short in the same shape on a neighbouring subject to 'tongue doesn rest' - what someone who watched this would want next, not this one reworded
   - queue a documentary about tongue doesn rest - this Short is the cheapest test a twelve-minute idea can get, and it passed
-- **Does Greasy Food Actually Cure Hangovers? 🥓** (406 views): views 406 - above this channel's best fifth (148)
-  - a second Short in the same shape on a neighbouring subject to 'greasy food cure' - what someone who watched this would want next, not this one reworded
-  - queue a documentary about greasy food cure - this Short is the cheapest test a twelve-minute idea can get, and it passed

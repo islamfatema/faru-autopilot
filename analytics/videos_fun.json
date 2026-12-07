@@ -1,7 +1,7 @@
 {
  "channel": "FaRu Fact",
- "subscribers": 45,
- "updated": "2026-12-06",
+ "subscribers": 46,
+ "updated": "2026-12-07",
  "videos": {
   "-5OnIbNGvS8": {
    "duration_s": 33,
@@ -229,6 +229,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 2,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 195
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 174,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 20
+     },
+     "views": 195,
+     "views_total": 195,
+     "watch_minutes": 10.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 40.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 2,
@@ -1911,6 +1938,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "YT_SEARCH": 3
+     },
+     "views": 3,
+     "views_total": 32,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -4106,7 +4157,35 @@
    "duration_s": 28,
    "kind": "short",
    "published": "2026-12-05T08:47:39Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 14,
+     "avg_pct": 50.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 8,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 4,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 745
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 715,
+      "YT_SEARCH": 30
+     },
+     "views": 745,
+     "views_total": 856,
+     "watch_minutes": 59.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "didyouknow",
@@ -7109,6 +7188,30 @@
      "views_total": 16,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 50,
+     "avg_pct": 106.5,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_SEARCH": 2
+     },
+     "views": 2,
+     "views_total": 16,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -7391,6 +7494,32 @@
      "views_total": 50,
      "watch_minutes": 3.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 21,
+     "avg_pct": 96.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 50
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 24,
+      "YT_SEARCH": 26
+     },
+     "views": 50,
+     "views_total": 50,
+     "watch_minutes": 3.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -7464,6 +7593,34 @@
       "YT_SEARCH": 3
      },
      "views": 60,
+     "views_total": 64,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 5,
+     "avg_pct": 14.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 63
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 60,
+      "SUBSCRIBER": 1,
+      "YT_SEARCH": 3
+     },
+     "views": 64,
      "views_total": 64,
      "watch_minutes": 2.0,
      "window_days": 28
@@ -7858,6 +8015,31 @@
      "views_total": 21,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 6,
+     "avg_pct": 29.6,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 21
+     },
+     "traffic": {
+      "SHORTS": 19,
+      "YT_SEARCH": 2
+     },
+     "views": 21,
+     "views_total": 21,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -7880,7 +8062,35 @@
    "duration_s": 38,
    "kind": "short",
    "published": "2026-12-05T03:34:03Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 7,
+     "avg_pct": 19.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 42
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 41,
+      "YT_SEARCH": 2
+     },
+     "views": 43,
+     "views_total": 80,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "didyouknow",
@@ -10122,6 +10332,30 @@
      "views_total": 298,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 33,
+     "avg_pct": 68.6,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_CHANNEL": 1
+     },
+     "views": 1,
+     "views_total": 298,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -10139,6 +10373,27 @@
     "shorts"
    ],
    "title": "Why Does Your Body Make Gallons of Snot? 🤧 #body #science #biology"
+  },
+  "10gEFg0ZWAw": {
+   "duration_s": 49,
+   "kind": "short",
+   "published": "2026-12-07T09:22:12Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "anatomy",
+    "biology",
+    "brain",
+    "didyouknow",
+    "eyes",
+    "facts",
+    "funfacts",
+    "humanbody",
+    "mindblowing",
+    "perception",
+    "science"
+   ],
+   "title": "Your Eyes See The World UPSIDE DOWN! 👁️ #facts #humanbody"
   },
   "17_53tNb3-c": {
    "duration_s": 45,
@@ -11058,6 +11313,30 @@
       "YT_SEARCH": 3
      },
      "views": 3,
+     "views_total": 35,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
      "views_total": 35,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -12176,6 +12455,30 @@
      "views_total": 106,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 106,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -13102,6 +13405,32 @@
      "views_total": 24,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 5,
+     "avg_pct": 25.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 24
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 17,
+      "YT_SEARCH": 7
+     },
+     "views": 24,
+     "views_total": 24,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -13928,6 +14257,35 @@
       "YT_SEARCH": 4
      },
      "views": 108,
+     "views_total": 109,
+     "watch_minutes": 3.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 35.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 108
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 103,
+      "YT_CHANNEL": 1,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 4
+     },
+     "views": 109,
      "views_total": 109,
      "watch_minutes": 3.0,
      "window_days": 28
@@ -18091,6 +18449,32 @@
      "views_total": 18,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 19.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 18
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 17,
+      "YT_OTHER_PAGE": 1
+     },
+     "views": 18,
+     "views_total": 18,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -18245,6 +18629,33 @@
       "YT_SEARCH": 10
      },
      "views": 53,
+     "views_total": 54,
+     "watch_minutes": 8.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 38,
+     "avg_pct": 93.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 54
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 42,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 11
+     },
+     "views": 54,
      "views_total": 54,
      "watch_minutes": 8.0,
      "window_days": 28
@@ -19972,7 +20383,33 @@
    "duration_s": 35,
    "kind": "short",
    "published": "2026-12-05T01:37:07Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 5,
+     "avg_pct": 16.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 35
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 35
+     },
+     "views": 35,
+     "views_total": 34,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "chemistry",
@@ -20444,6 +20881,31 @@
      "views_total": 5,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 1,
+     "avg_pct": 2.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 5
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "YT_SEARCH": 5
+     },
+     "views": 5,
+     "views_total": 5,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -20647,6 +21109,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 27
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 24,
+      "YT_SEARCH": 3
+     },
+     "views": 27,
+     "views_total": 27,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 58.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -25358,6 +25846,31 @@
      "views_total": 7,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 7
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 1,
+      "YT_SEARCH": 6
+     },
+     "views": 7,
+     "views_total": 8,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -25749,6 +26262,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 72
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 57,
+      "YT_SEARCH": 15
+     },
+     "views": 72,
+     "views_total": 72,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 55.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -27750,6 +28289,34 @@
      "views_total": 45,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 5,
+     "avg_pct": 25.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 44
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 39,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 5
+     },
+     "views": 45,
+     "views_total": 45,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -27823,6 +28390,34 @@
       "YT_SEARCH": 19
      },
      "views": 804,
+     "views_total": 802,
+     "watch_minutes": 33.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 57.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 3,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 801
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 781,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 20
+     },
+     "views": 803,
      "views_total": 802,
      "watch_minutes": 33.0,
      "window_days": 28
@@ -31917,6 +32512,32 @@
      "views_total": 70,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 61.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 70
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 52,
+      "YT_SEARCH": 18
+     },
+     "views": 70,
+     "views_total": 70,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -33322,6 +33943,30 @@
      "views_total": 22,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 22,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -33810,6 +34455,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 62
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 37,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 24
+     },
+     "views": 62,
+     "views_total": 62,
+     "watch_minutes": 6.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 19,
+     "avg_pct": 40.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -40163,6 +40835,33 @@
      "views_total": 108,
      "watch_minutes": 5.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 57.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 107
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 102,
+      "YT_SEARCH": 6
+     },
+     "views": 108,
+     "views_total": 108,
+     "watch_minutes": 5.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -41028,6 +41727,30 @@
       "YT_SEARCH": 8
      },
      "views": 8,
+     "views_total": 26,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 30.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 7
+     },
+     "traffic": {
+      "YT_SEARCH": 7
+     },
+     "views": 7,
      "views_total": 26,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -41958,6 +42681,33 @@
      "views_total": 2,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 15,
+     "avg_pct": 37.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 1,
+      "YT_OTHER_PAGE": 1
+     },
+     "views": 2,
+     "views_total": 2,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -42797,6 +43547,31 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 3,
+     "views_total": 10,
+     "watch_minutes": 7.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 467,
+     "avg_pct": 99.9,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -44275,6 +45050,31 @@
      "views_total": 28,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 33,
+     "avg_pct": 82.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 4
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "YT_SEARCH": 4
+     },
+     "views": 4,
+     "views_total": 28,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -45320,6 +46120,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 41
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 34,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 6
+     },
+     "views": 41,
+     "views_total": 41,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 36.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -47215,6 +48042,30 @@
      "views_total": 35,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_SEARCH": 2
+     },
+     "views": 2,
+     "views_total": 35,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -47586,6 +48437,33 @@
      "views_total": 98,
      "watch_minutes": 4.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 49.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 98
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 93,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 4
+     },
+     "views": 98,
+     "views_total": 98,
+     "watch_minutes": 4.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -47711,6 +48589,31 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 4
+     },
+     "traffic": {
+      "RELATED_VIDEO": 3,
+      "YT_SEARCH": 1
+     },
+     "views": 4,
+     "views_total": 4,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 6,
+     "avg_pct": 1.4,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -48282,6 +49185,34 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 162
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 128,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 34
+     },
+     "views": 162,
+     "views_total": 162,
+     "watch_minutes": 6.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 38.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -49226,6 +50157,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 32
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 27,
+      "YT_SEARCH": 5
+     },
+     "views": 32,
+     "views_total": 32,
+     "watch_minutes": 3.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 17,
+     "avg_pct": 37.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -54274,6 +55231,36 @@
      "views_total": 270,
      "watch_minutes": 92.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 58,
+     "avg_pct": 98.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 4,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 269
+     },
+     "traffic": {
+      "NOTIFICATION": 2,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 255,
+      "YT_CHANNEL": 0,
+      "YT_OTHER_PAGE": 5,
+      "YT_SEARCH": 7
+     },
+     "views": 269,
+     "views_total": 270,
+     "watch_minutes": 92.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -54455,6 +55442,33 @@
       "YT_SEARCH": 19
      },
      "views": 113,
+     "views_total": 115,
+     "watch_minutes": 5.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 53.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 115
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 91,
+      "YT_OTHER_PAGE": 3,
+      "YT_SEARCH": 21
+     },
+     "views": 115,
      "views_total": 115,
      "watch_minutes": 5.0,
      "window_days": 28
@@ -55635,6 +56649,30 @@
      "views_total": 1,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 2.2,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "RELATED_VIDEO": 1
+     },
+     "views": 1,
+     "views_total": 1,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -56207,6 +57245,31 @@
      "views_total": 2,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 4,
+     "avg_pct": 1.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "RELATED_VIDEO": 2
+     },
+     "views": 2,
+     "views_total": 2,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -56337,6 +57400,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 2,
+      "YT_OTHER_PAGE": 1
+     },
+     "views": 3,
+     "views_total": 3,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 33,
+     "avg_pct": 60.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -57309,6 +58398,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 36
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 35,
+      "YT_SEARCH": 1
+     },
+     "views": 36,
+     "views_total": 36,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 51.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -62165,6 +63280,32 @@
      "views_total": 63,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 20.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "SHORTS": 1,
+      "YT_CHANNEL": 0,
+      "YT_SEARCH": 2
+     },
+     "views": 3,
+     "views_total": 63,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -62187,7 +63328,33 @@
    "duration_s": 43,
    "kind": "short",
    "published": "2026-12-05T01:34:12Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 13,
+     "avg_pct": 31.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 29
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 29
+     },
+     "views": 29,
+     "views_total": 29,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "ancient",
@@ -62314,6 +63481,33 @@
      },
      "views": 40,
      "views_total": 40,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 34.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 40
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 33,
+      "YT_CHANNEL": 3,
+      "YT_SEARCH": 4
+     },
+     "views": 40,
+     "views_total": 41,
      "watch_minutes": 1.0,
      "window_days": 28
     }
@@ -64635,6 +65829,34 @@
      "views_total": 137,
      "watch_minutes": 6.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 51.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 3,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 136
+     },
+     "traffic": {
+      "HASHTAGS": 1,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 128,
+      "YT_SEARCH": 8
+     },
+     "views": 137,
+     "views_total": 137,
+     "watch_minutes": 6.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -66742,6 +67964,33 @@
       "YT_SEARCH": 24
      },
      "views": 56,
+     "views_total": 59,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 38.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 59
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 30,
+      "YT_OTHER_PAGE": 2,
+      "YT_SEARCH": 27
+     },
+     "views": 59,
      "views_total": 59,
      "watch_minutes": 2.0,
      "window_days": 28
@@ -69770,6 +71019,31 @@
      "views_total": 35,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 38,
+     "avg_pct": 98.4,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 7
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 1,
+      "YT_SEARCH": 6
+     },
+     "views": 7,
+     "views_total": 35,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -69807,7 +71081,7 @@
     "science",
     "senses"
    ],
-   "title": "Your Brain Doesn't Process Images Like a Camera 🧠 #vision #brain #science"
+   "title": "Does your brain process images like a camera? #vision#brain#science"
   },
   "DvoFWmHIcmE": {
    "duration_s": 23,
@@ -70931,6 +72205,31 @@
      "views": 50,
      "views_total": 143,
      "watch_minutes": 7.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 30,
+     "avg_pct": 67.9,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 60
+     },
+     "traffic": {
+      "EXT_URL": 1,
+      "YT_SEARCH": 59
+     },
+     "views": 60,
+     "views_total": 151,
+     "watch_minutes": 13.0,
      "window_days": 28
     }
    ],
@@ -73027,6 +74326,30 @@
      "views_total": 36,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "YT_SEARCH": 3
+     },
+     "views": 3,
+     "views_total": 36,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -74957,6 +76280,33 @@
      "views": 10,
      "views_total": 14,
      "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 22,
+     "avg_pct": 49.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 14
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 2,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 11
+     },
+     "views": 14,
+     "views_total": 16,
+     "watch_minutes": 2.0,
      "window_days": 28
     }
    ],
@@ -82696,6 +84046,32 @@
      "views_total": 18,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 6,
+     "avg_pct": 15.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 18
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 17,
+      "YT_OTHER_PAGE": 1
+     },
+     "views": 18,
+     "views_total": 18,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -83928,6 +85304,32 @@
      "views_total": 137,
      "watch_minutes": 9.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 55.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 137
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 60,
+      "YT_SEARCH": 77
+     },
+     "views": 137,
+     "views_total": 137,
+     "watch_minutes": 10.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -84347,6 +85749,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 40
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 33,
+      "YT_SEARCH": 7
+     },
+     "views": 40,
+     "views_total": 40,
+     "watch_minutes": 3.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 27,
+     "avg_pct": 142.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -85637,6 +87065,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 64
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 29,
+      "YT_SEARCH": 35
+     },
+     "views": 64,
+     "views_total": 64,
+     "watch_minutes": 3.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 46.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -88501,6 +89955,33 @@
      "views_total": 30,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 58.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 30
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 27,
+      "YT_OTHER_PAGE": 2,
+      "YT_SEARCH": 1
+     },
+     "views": 30,
+     "views_total": 30,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -91171,6 +92652,30 @@
      "views_total": 23,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 23,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -92457,6 +93962,32 @@
      "views_total": 148,
      "watch_minutes": 65.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 111,
+     "avg_pct": 248.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 148
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 140,
+      "YT_SEARCH": 8
+     },
+     "views": 148,
+     "views_total": 148,
+     "watch_minutes": 65.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -92528,6 +94059,33 @@
       "YT_SEARCH": 7
      },
      "views": 62,
+     "views_total": 63,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 38.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 62
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 56,
+      "YT_SEARCH": 7
+     },
+     "views": 63,
      "views_total": 63,
      "watch_minutes": 2.0,
      "window_days": 28
@@ -92604,6 +94162,34 @@
       "YT_SEARCH": 3
      },
      "views": 124,
+     "views_total": 125,
+     "watch_minutes": 6.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 56.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 124
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 121,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 3
+     },
+     "views": 125,
      "views_total": 125,
      "watch_minutes": 6.0,
      "window_days": 28
@@ -93620,6 +95206,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 0
+     },
+     "traffic": {
+      "YT_SEARCH": 0
+     },
+     "views": 0,
+     "views_total": 34,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -95396,6 +97006,30 @@
      "views_total": 38,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 38,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -95418,7 +97052,35 @@
    "duration_s": 37,
    "kind": "short",
    "published": "2026-12-04T14:19:36Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 10,
+     "avg_pct": 29.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 2,
+      "YT_SEARCH": 1
+     },
+     "views": 3,
+     "views_total": 3,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "banking",
@@ -95784,6 +97446,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 31
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 28,
+      "YT_SEARCH": 3
+     },
+     "views": 31,
+     "views_total": 31,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 55.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -96342,6 +98030,35 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 9,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 996
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "RELATED_VIDEO": 1,
+      "SHORTS": 980,
+      "YT_CHANNEL": 1,
+      "YT_OTHER_PAGE": 3,
+      "YT_SEARCH": 11
+     },
+     "views": 996,
+     "views_total": 996,
+     "watch_minutes": 85.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 43.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 9,
@@ -97795,6 +99512,33 @@
      "views": 29,
      "views_total": 30,
      "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 74.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 30
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 24,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 5
+     },
+     "views": 30,
+     "views_total": 30,
+     "watch_minutes": 1.0,
      "window_days": 28
     }
    ],
@@ -101708,6 +103452,32 @@
      "views_total": 24,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 58.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 24
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 19,
+      "YT_SEARCH": 5
+     },
+     "views": 24,
+     "views_total": 24,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -101781,6 +103551,32 @@
      "views": 28,
      "views_total": 41,
      "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 16,
+     "avg_pct": 39.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 41
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 38,
+      "YT_SEARCH": 3
+     },
+     "views": 41,
+     "views_total": 43,
+     "watch_minutes": 2.0,
      "window_days": 28
     }
    ],
@@ -105900,6 +107696,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 7
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 3,
+      "YT_SEARCH": 4
+     },
+     "views": 7,
+     "views_total": 7,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -110373,6 +112195,27 @@
    ],
    "title": "Can Your Brain Actually Feel Pain? #facts#biology#humanbody"
   },
+  "K0oQQc1Bh8k": {
+   "duration_s": 39,
+   "kind": "short",
+   "published": "2026-12-07T03:22:20Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "biology",
+    "body",
+    "didyouknow",
+    "facts",
+    "funfacts",
+    "health",
+    "hygiene",
+    "interesting",
+    "mindblowing",
+    "science",
+    "shorts"
+   ],
+   "title": "Your Sweat Has No Smell At All 👃 #facts #biology #science"
+  },
   "K5CpZcZNy_I": {
    "duration_s": 24,
    "kind": "short",
@@ -110686,6 +112529,31 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 13
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 13
+     },
+     "views": 13,
+     "views_total": 13,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 4,
+     "avg_pct": 9.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -112456,6 +114324,30 @@
      "views_total": 148,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 4,
+     "avg_pct": 16.7,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 148,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -112566,6 +114458,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 29
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 24,
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 4
+     },
+     "views": 29,
+     "views_total": 29,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 48.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -115435,6 +117354,31 @@
      "views_total": 919,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 43,
+     "avg_pct": 94.8,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 2,
+     "views_total": 919,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -116207,6 +118151,30 @@
      "views_total": 27,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 23,
+     "avg_pct": 48.4,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 10
+     },
+     "traffic": {
+      "YT_SEARCH": 10
+     },
+     "views": 10,
+     "views_total": 27,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -116953,6 +118921,30 @@
      "views_total": 13,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 13,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -117534,6 +119526,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 1,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -119271,6 +121287,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 69,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 3,
+     "avg_pct": 9.2,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -122839,6 +124879,31 @@
      "views_total": 4,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 25,
+     "avg_pct": 50.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "EXT_URL": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 2,
+     "views_total": 4,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -123854,6 +125919,32 @@
       "YT_SEARCH": 1
      },
      "views": 28,
+     "views_total": 29,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 41.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 29
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 27,
+      "YT_SEARCH": 2
+     },
+     "views": 29,
      "views_total": 29,
      "watch_minutes": 1.0,
      "window_days": 28
@@ -129048,6 +131139,35 @@
      "views_total": 1140,
      "watch_minutes": 96.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 52.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 10,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 1140
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 1118,
+      "YT_CHANNEL": 3,
+      "YT_OTHER_PAGE": 5,
+      "YT_SEARCH": 14
+     },
+     "views": 1140,
+     "views_total": 1141,
+     "watch_minutes": 96.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -131266,6 +133386,30 @@
      "views_total": 174,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 174,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -131729,6 +133873,32 @@
      "views_total": 86,
      "watch_minutes": 7.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 33.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 85
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 86
+     },
+     "views": 86,
+     "views_total": 86,
+     "watch_minutes": 7.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -131774,6 +133944,32 @@
      },
      "views": 1,
      "views_total": 10,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 17,
+     "avg_pct": 44.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 8
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 3,
+      "YT_SEARCH": 5
+     },
+     "views": 9,
+     "views_total": 8,
      "watch_minutes": 0.0,
      "window_days": 28
     }
@@ -132401,6 +134597,35 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 2,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 247
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 232,
+      "SUBSCRIBER": 1,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 14
+     },
+     "views": 247,
+     "views_total": 247,
+     "watch_minutes": 14.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 61.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -134788,6 +137013,32 @@
      "views_total": 13,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 29.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 13
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 12,
+      "YT_SEARCH": 1
+     },
+     "views": 13,
+     "views_total": 13,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -134804,7 +137055,7 @@
     "shorts",
     "trending"
    ],
-   "title": "Your Fingerprints Are Truly One-Of-A-Kind! 🖐️ #facts #humanbody #science"
+   "title": "Are fingerprints one-of-a-kind? #facts#humanbody#science"
   },
   "OBFkcj3oODw": {
    "duration_s": 40,
@@ -136002,6 +138253,27 @@
    ],
    "title": "The Moon Is Slowly Leaving Us 🌙 #facts #shorts #didyouknow"
   },
+  "OHp7ON5HQfM": {
+   "duration_s": 35,
+   "kind": "short",
+   "published": "2026-12-07T12:21:55Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "coffee",
+    "didyouknow",
+    "facts",
+    "food",
+    "funfacts",
+    "heat",
+    "interesting",
+    "mindblowing",
+    "physics",
+    "science",
+    "shorts"
+   ],
+   "title": "Your Morning Coffee Cup Is Working Against You! ☕ #food #science #physics"
+  },
   "OWD1jMjSHWk": {
    "duration_s": 55,
    "kind": "short",
@@ -137040,6 +139312,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 38
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 34,
+      "YT_SEARCH": 4
+     },
+     "views": 38,
+     "views_total": 38,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 6,
+     "avg_pct": 15.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -139486,6 +141784,32 @@
      "views_total": 21,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 4,
+     "avg_pct": 8.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 21
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 18,
+      "YT_SEARCH": 3
+     },
+     "views": 21,
+     "views_total": 20,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -140670,6 +142994,32 @@
      "views_total": 52,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 16,
+     "avg_pct": 44.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 52
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 46,
+      "YT_SEARCH": 6
+     },
+     "views": 55,
+     "views_total": 51,
+     "watch_minutes": 3.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -140687,6 +143037,27 @@
     "science"
    ],
    "title": "Does sugar make kids hyper? #facts#parenting#food"
+  },
+  "P_oBFC0J3lI": {
+   "duration_s": 38,
+   "kind": "short",
+   "published": "2026-12-07T09:29:04Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "coffee",
+    "didyouknow",
+    "everyday",
+    "facts",
+    "food",
+    "funfacts",
+    "heat",
+    "interesting",
+    "materials",
+    "mindblowing",
+    "physics"
+   ],
+   "title": "Your Coffee Cup Stays Hot Because of Air! ☕ #science #physics #food"
   },
   "PhJjEPhSRxA": {
    "duration_s": 44,
@@ -141268,6 +143639,30 @@
      "views_total": 1,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 38,
+     "avg_pct": 88.4,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_CHANNEL": 1
+     },
+     "views": 1,
+     "views_total": 1,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -141373,6 +143768,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 2,
+      "UNSUBSCRIBED": 131
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 133
+     },
+     "views": 133,
+     "views_total": 133,
+     "watch_minutes": 6.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 51.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -141571,6 +143992,33 @@
      },
      "views": 57,
      "views_total": 57,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 37.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 57
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 48,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 8
+     },
+     "views": 57,
+     "views_total": 58,
      "watch_minutes": 2.0,
      "window_days": 28
     }
@@ -142152,6 +144600,34 @@
      "views_total": 353,
      "watch_minutes": 22.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 29.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 2,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 353
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 337,
+      "SUBSCRIBER": 0,
+      "YT_OTHER_PAGE": 6,
+      "YT_SEARCH": 10
+     },
+     "views": 353,
+     "views_total": 353,
+     "watch_minutes": 22.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -142436,7 +144912,34 @@
    "duration_s": 37,
    "kind": "short",
    "published": "2026-12-05T03:39:55Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 18,
+     "avg_pct": 50.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 76
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 70,
+      "YT_SEARCH": 6
+     },
+     "views": 76,
+     "views_total": 74,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "cars",
@@ -144971,6 +147474,32 @@
      "views_total": 1,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 0
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 1
+     },
+     "views": 1,
+     "views_total": 1,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -146265,6 +148794,32 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 5
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 4
+     },
+     "views": 5,
+     "views_total": 251,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 36,
+     "avg_pct": 89.2,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -148082,6 +150637,30 @@
      "views_total": 23,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 21.4,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "EXT_URL": 1
+     },
+     "views": 1,
+     "views_total": 23,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -149056,6 +151635,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "EXT_URL": 1
+     },
+     "views": 1,
+     "views_total": 39,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 33,
+     "avg_pct": 86.3,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -151255,6 +153858,33 @@
      "views_total": 21,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 36,
+     "avg_pct": 72.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 21
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 18,
+      "YT_SEARCH": 3
+     },
+     "views": 21,
+     "views_total": 21,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -151326,6 +153956,33 @@
       "YT_SEARCH": 5
      },
      "views": 38,
+     "views_total": 43,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 29.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 43
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 35,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 8
+     },
+     "views": 43,
      "views_total": 43,
      "watch_minutes": 2.0,
      "window_days": 28
@@ -153706,7 +156363,33 @@
    "duration_s": 52,
    "kind": "short",
    "published": "2026-12-06T00:50:17Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 10,
+     "avg_pct": 20.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 23
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 23
+     },
+     "views": 23,
+     "views_total": 28,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "biology",
@@ -153721,7 +156404,7 @@
     "senses",
     "shorts"
    ],
-   "title": "You Cannot Hum With Your Nose Pinched Closed 🎵 #body #senses #facts"
+   "title": "Can you hum with your nose pinched closed? #body#senses#facts"
   },
   "SFnpRwEppdw": {
    "duration_s": 25,
@@ -153869,6 +156552,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 64
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 61,
+      "YT_OTHER_PAGE": 3,
+      "YT_SEARCH": 0
+     },
+     "views": 64,
+     "views_total": 64,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 32.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -155065,6 +157775,32 @@
      "views_total": 27,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 56.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 27
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 11,
+      "YT_SEARCH": 16
+     },
+     "views": 27,
+     "views_total": 27,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -155140,6 +157876,34 @@
       "YT_SEARCH": 8
      },
      "views": 163,
+     "views_total": 165,
+     "watch_minutes": 8.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 32.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 2,
+      "UNSUBSCRIBED": 163
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 155,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 9
+     },
+     "views": 166,
      "views_total": 165,
      "watch_minutes": 8.0,
      "window_days": 28
@@ -155326,6 +158090,33 @@
      "views_total": 55,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 56.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 55
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 47,
+      "YT_OTHER_PAGE": 2,
+      "YT_SEARCH": 6
+     },
+     "views": 55,
+     "views_total": 55,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -155348,7 +158139,35 @@
    "duration_s": 41,
    "kind": "short",
    "published": "2026-12-06T00:54:05Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 16,
+     "avg_pct": 39.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 108
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 98,
+      "YT_OTHER_PAGE": 3,
+      "YT_SEARCH": 7
+     },
+     "views": 108,
+     "views_total": 209,
+     "watch_minutes": 10.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "biology",
@@ -158509,6 +161328,32 @@
      "views_total": 53,
      "watch_minutes": 3.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 59.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 53
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 47,
+      "YT_SEARCH": 6
+     },
+     "views": 53,
+     "views_total": 53,
+     "watch_minutes": 3.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -160190,6 +163035,35 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 2,
+      "UNSUBSCRIBED": 216
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 211,
+      "YT_CHANNEL": 1,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 5
+     },
+     "views": 218,
+     "views_total": 218,
+     "watch_minutes": 17.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 20,
+     "avg_pct": 86.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -163557,6 +166431,34 @@
       "YT_SEARCH": 2
      },
      "views": 42,
+     "views_total": 43,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 41.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 42
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 41,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 2
+     },
+     "views": 43,
      "views_total": 43,
      "watch_minutes": 1.0,
      "window_days": 28
@@ -174612,6 +177514,31 @@
      "views_total": 8,
      "watch_minutes": 3.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 50,
+     "avg_pct": 11.3,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 4
+     },
+     "traffic": {
+      "RELATED_VIDEO": 3,
+      "SUBSCRIBER": 1
+     },
+     "views": 4,
+     "views_total": 8,
+     "watch_minutes": 3.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -174772,6 +177699,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 37
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 35,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 37,
+     "views_total": 37,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 48.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -178700,6 +181654,30 @@
      "views_total": 2,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 15,
+     "avg_pct": 3.7,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "RELATED_VIDEO": 2
+     },
+     "views": 2,
+     "views_total": 2,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -179278,6 +182256,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 91
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 88,
+      "YT_SEARCH": 3
+     },
+     "views": 91,
+     "views_total": 91,
+     "watch_minutes": 3.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 36.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -181091,6 +184095,31 @@
      "views_total": 299,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 31,
+     "avg_pct": 86.6,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 2,
+     "views_total": 299,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -182628,6 +185657,30 @@
      "views_total": 73,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "YT_SEARCH": 3
+     },
+     "views": 3,
+     "views_total": 74,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -182870,6 +185923,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 74
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 67,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 7
+     },
+     "views": 74,
+     "views_total": 74,
+     "watch_minutes": 5.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 14,
+     "avg_pct": 63.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -185278,6 +188358,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 21
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 20,
+      "YT_SEARCH": 1
+     },
+     "views": 21,
+     "views_total": 21,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 7,
+     "avg_pct": 17.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -191177,6 +194283,34 @@
      "views_total": 100,
      "watch_minutes": 6.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 25.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 100
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 86,
+      "YT_CHANNEL": 0,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 14
+     },
+     "views": 100,
+     "views_total": 100,
+     "watch_minutes": 6.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -192551,6 +195685,30 @@
      "views_total": 54,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 44,
+     "avg_pct": 5.5,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "RELATED_VIDEO": 2
+     },
+     "views": 2,
+     "views_total": 54,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -192646,6 +195804,34 @@
      },
      "views": 263,
      "views_total": 265,
+     "watch_minutes": 14.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 41.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 264
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 244,
+      "YT_OTHER_PAGE": 6,
+      "YT_SEARCH": 15
+     },
+     "views": 265,
+     "views_total": 266,
      "watch_minutes": 14.0,
      "window_days": 28
     }
@@ -195710,6 +198896,31 @@
      "views_total": 301,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 47,
+     "avg_pct": 111.2,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 4
+     },
+     "traffic": {
+      "YT_CHANNEL": 2,
+      "YT_SEARCH": 2
+     },
+     "views": 4,
+     "views_total": 301,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -195834,6 +199045,32 @@
      },
      "views": 63,
      "views_total": 66,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 55.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 66
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 57,
+      "YT_SEARCH": 9
+     },
+     "views": 66,
+     "views_total": 67,
      "watch_minutes": 2.0,
      "window_days": 28
     }
@@ -197487,6 +200724,30 @@
      "views_total": 8,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 8,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -198349,6 +201610,31 @@
      "views_total": 44,
      "watch_minutes": 3.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 23,
+     "avg_pct": 61.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 11
+     },
+     "traffic": {
+      "EXT_URL": 3,
+      "YT_SEARCH": 8
+     },
+     "views": 11,
+     "views_total": 44,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -199019,6 +202305,31 @@
      "views_total": 15,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 43,
+     "avg_pct": 92.8,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 2,
+     "views_total": 15,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -199308,6 +202619,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 87
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 6,
+      "YT_SEARCH": 81
+     },
+     "views": 87,
+     "views_total": 87,
+     "watch_minutes": 6.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 50.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -200004,6 +203341,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 3,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 338
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 289,
+      "SUBSCRIBER": 0,
+      "YT_SEARCH": 49
+     },
+     "views": 338,
+     "views_total": 338,
+     "watch_minutes": 27.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 17,
+     "avg_pct": 37.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 3,
@@ -200929,6 +204293,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_SEARCH": 2
+     },
+     "views": 2,
+     "views_total": 3,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 2.6,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -201936,6 +205324,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 11,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -203839,6 +207251,35 @@
      "views_total": 43,
      "watch_minutes": 3.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 34,
+     "avg_pct": 120.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 42
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 35,
+      "YT_CHANNEL": 4,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 3
+     },
+     "views": 43,
+     "views_total": 43,
+     "watch_minutes": 3.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -204002,6 +207443,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 2,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 104
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 100,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 3
+     },
+     "views": 104,
+     "views_total": 104,
+     "watch_minutes": 7.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 14,
+     "avg_pct": 65.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 2,
@@ -204718,6 +208186,33 @@
      "views_total": 146,
      "watch_minutes": 25.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 19,
+     "avg_pct": 35.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 146
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 121,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 24
+     },
+     "views": 146,
+     "views_total": 146,
+     "watch_minutes": 25.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -205356,7 +208851,7 @@
     "shorts",
     "social"
    ],
-   "title": "Tipping Is Much Younger Than You Think! 💸 #facts #money #history"
+   "title": "Is tipping younger than you think? #facts#money#history"
   },
   "_1Ou6F_LdpU": {
    "duration_s": 42,
@@ -206716,6 +210211,32 @@
      "views_total": 32,
      "watch_minutes": 9.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 25,
+     "avg_pct": 53.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 32
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 25,
+      "YT_SEARCH": 7
+     },
+     "views": 32,
+     "views_total": 32,
+     "watch_minutes": 9.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -206762,6 +210283,33 @@
      },
      "views": 17,
      "views_total": 35,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 18,
+     "avg_pct": 49.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 33
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 34,
+      "YT_OTHER_PAGE": 0
+     },
+     "views": 38,
+     "views_total": 34,
      "watch_minutes": 2.0,
      "window_days": 28
     }
@@ -209217,6 +212765,33 @@
      "views_total": 20,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 5,
+     "avg_pct": 11.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 20
+     },
+     "traffic": {
+      "EXT_URL": 1,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 18,
+      "YT_SEARCH": 1
+     },
+     "views": 20,
+     "views_total": 20,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -209782,6 +213357,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 10
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 8,
+      "YT_SEARCH": 2
+     },
+     "views": 10,
+     "views_total": 10,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 16,
+     "avg_pct": 30.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -212435,7 +216036,34 @@
    "duration_s": 23,
    "kind": "short",
    "published": "2026-12-05T08:45:10Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 14,
+     "avg_pct": 62.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 249
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 247,
+      "YT_SEARCH": 2
+     },
+     "views": 249,
+     "views_total": 368,
+     "watch_minutes": 17.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "ancient",
@@ -213198,6 +216826,30 @@
       "YT_SEARCH": 2
      },
      "views": 2,
+     "views_total": 10,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
      "views_total": 10,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -216004,7 +219656,35 @@
    "duration_s": 49,
    "kind": "short",
    "published": "2026-12-04T11:02:33Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 165,
+     "avg_pct": 338.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 14
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 13,
+      "YT_SEARCH": 2
+     },
+     "views": 15,
+     "views_total": 14,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "ancient",
@@ -217526,6 +221206,30 @@
      "views_total": 2,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 2,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -218164,6 +221868,33 @@
       "YT_SEARCH": 22
      },
      "views": 406,
+     "views_total": 409,
+     "watch_minutes": 27.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 55.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 409
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 380,
+      "YT_OTHER_PAGE": 4,
+      "YT_SEARCH": 25
+     },
+     "views": 409,
      "views_total": 409,
      "watch_minutes": 27.0,
      "window_days": 28
@@ -221152,6 +224883,193 @@
      "views_total": 19,
      "watch_minutes": 9.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 39,
+     "avg_pct": 9.2,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": 1,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "retention_curve": [
+      [
+       0.01,
+       1
+      ],
+      [
+       0.02,
+       0.727
+      ],
+      [
+       0.03,
+       0.545
+      ],
+      [
+       0.04,
+       0.455
+      ],
+      [
+       0.05,
+       0.273
+      ],
+      [
+       0.06,
+       0.273
+      ],
+      [
+       0.07,
+       0.182
+      ],
+      [
+       0.08,
+       0.182
+      ],
+      [
+       0.09,
+       0.182
+      ],
+      [
+       0.1,
+       0.182
+      ],
+      [
+       0.11,
+       0.182
+      ],
+      [
+       0.12,
+       0.182
+      ],
+      [
+       0.13,
+       0.182
+      ],
+      [
+       0.14,
+       0.182
+      ],
+      [
+       0.15,
+       0.182
+      ],
+      [
+       0.16,
+       0.182
+      ],
+      [
+       0.17,
+       0.182
+      ],
+      [
+       0.18,
+       0.182
+      ],
+      [
+       0.19,
+       0.182
+      ],
+      [
+       0.2,
+       0.182
+      ],
+      [
+       0.21,
+       0.182
+      ],
+      [
+       0.22,
+       0.182
+      ],
+      [
+       0.23,
+       0.091
+      ],
+      [
+       0.24,
+       0.091
+      ],
+      [
+       0.25,
+       0.091
+      ],
+      [
+       0.26,
+       0.091
+      ],
+      [
+       0.27,
+       0.091
+      ],
+      [
+       0.28,
+       0.091
+      ],
+      [
+       0.29,
+       0.091
+      ],
+      [
+       0.3,
+       0.091
+      ],
+      [
+       0.31,
+       0.182
+      ],
+      [
+       0.32,
+       0.273
+      ],
+      [
+       0.33,
+       0.273
+      ],
+      [
+       0.34,
+       0.182
+      ],
+      [
+       0.35,
+       0.091
+      ],
+      [
+       0.36,
+       0.273
+      ],
+      [
+       0.37,
+       0.273
+      ],
+      [
+       0.38,
+       0.273
+      ],
+      [
+       0.39,
+       0.182
+      ],
+      [
+       0.4,
+       0.091
+      ]
+     ],
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 19
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 1,
+      "RELATED_VIDEO": 18
+     },
+     "views": 19,
+     "views_total": 19,
+     "watch_minutes": 9.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -221170,7 +225088,33 @@
    "duration_s": 47,
    "kind": "short",
    "published": "2026-12-06T00:45:38Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 10
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 10
+     },
+     "views": 10,
+     "views_total": 21,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "balance",
@@ -221902,6 +225846,31 @@
      "views_total": 8,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 32,
+     "avg_pct": 69.8,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 7
+     },
+     "traffic": {
+      "EXT_URL": 1,
+      "YT_SEARCH": 6
+     },
+     "views": 7,
+     "views_total": 8,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -222347,6 +226316,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 73
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 65,
+      "YT_SEARCH": 8
+     },
+     "views": 73,
+     "views_total": 73,
+     "watch_minutes": 12.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 21,
+     "avg_pct": 53.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -223640,6 +227635,31 @@
      "views_total": 256,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 41,
+     "avg_pct": 92.9,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 2,
+     "views_total": 256,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -223662,7 +227682,35 @@
    "duration_s": 51,
    "kind": "short",
    "published": "2026-12-06T03:15:23Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 9,
+     "avg_pct": 18.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 29
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 26,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 29,
+     "views_total": 37,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "biology",
@@ -226236,6 +230284,33 @@
      },
      "views": 46,
      "views_total": 48,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 59.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 50
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 41,
+      "YT_OTHER_PAGE": 2,
+      "YT_SEARCH": 7
+     },
+     "views": 50,
+     "views_total": 50,
      "watch_minutes": 1.0,
      "window_days": 28
     }
@@ -230320,6 +234395,35 @@
      "views_total": 31,
      "watch_minutes": 4.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 19,
+     "avg_pct": 43.0,
+     "comments": 2,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 31
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 19,
+      "YT_CHANNEL": 1,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 10
+     },
+     "views": 31,
+     "views_total": 31,
+     "watch_minutes": 4.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -230537,6 +234641,35 @@
       "YT_SEARCH": 20
      },
      "views": 62,
+     "views_total": 63,
+     "watch_minutes": 4.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 14,
+     "avg_pct": 51.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 62
+     },
+     "traffic": {
+      "EXT_URL": 1,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 40,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 21
+     },
+     "views": 63,
      "views_total": 63,
      "watch_minutes": 4.0,
      "window_days": 28
@@ -232081,6 +236214,31 @@
      "views_total": 15,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 23,
+     "avg_pct": 60.9,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 15
+     },
+     "traffic": {
+      "SHORTS": 12,
+      "YT_SEARCH": 3
+     },
+     "views": 15,
+     "views_total": 16,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -232575,7 +236733,33 @@
    "duration_s": 39,
    "kind": "short",
    "published": "2026-12-05T03:36:59Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 10,
+     "avg_pct": 26.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 13
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 13
+     },
+     "views": 13,
+     "views_total": 15,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "didyouknow",
@@ -233488,6 +237672,30 @@
      "views_total": 47,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 47,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -234372,6 +238580,27 @@
    ],
    "title": "How long does sunlight take to reach Earth #facts#shorts#space"
   },
+  "cOcz96BNc80": {
+   "duration_s": 44,
+   "kind": "short",
+   "published": "2026-12-07T00:56:59Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "balance",
+    "biology",
+    "brain",
+    "coordination",
+    "didyouknow",
+    "facts",
+    "funfacts",
+    "humanbody",
+    "interesting",
+    "mindblowing",
+    "senses"
+   ],
+   "title": "You Balance With Your EYES, Not Just Your Ears! 👁️ #facts #biology #senses"
+  },
   "cmdqavyLUwg": {
    "duration_s": 38,
    "kind": "short",
@@ -234591,6 +238820,33 @@
      "views_total": 43,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 27,
+     "avg_pct": 73.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 43
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 33,
+      "YT_SEARCH": 10
+     },
+     "views": 43,
+     "views_total": 43,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -234664,6 +238920,34 @@
      "views": 50,
      "views_total": 79,
      "watch_minutes": 3.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 31.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 78
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 73,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 6
+     },
+     "views": 79,
+     "views_total": 80,
+     "watch_minutes": 4.0,
      "window_days": 28
     }
    ],
@@ -236418,6 +240702,31 @@
      "views_total": 0,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 0
+     },
+     "traffic": {
+      "EXT_URL": 0,
+      "NO_LINK_OTHER": 0
+     },
+     "views": 0,
+     "views_total": 0,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -238019,6 +242328,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 245
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 231,
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 13
+     },
+     "views": 245,
+     "views_total": 245,
+     "watch_minutes": 22.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 17,
+     "avg_pct": 42.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -240259,6 +244595,30 @@
      "views_total": 60,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 60,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -241599,6 +245959,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 2,
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 4,
+      "YT_OTHER_PAGE": 1
+     },
+     "views": 5,
+     "views_total": 5,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -243063,6 +247450,31 @@
       "YT_SEARCH": 9
      },
      "views": 10,
+     "views_total": 987,
+     "watch_minutes": 3.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 34,
+     "avg_pct": 81.6,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 9
+     },
+     "traffic": {
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 8
+     },
+     "views": 9,
      "views_total": 987,
      "watch_minutes": 3.0,
      "window_days": 28
@@ -247470,6 +251882,30 @@
      "views_total": 43,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 46,
+     "avg_pct": 118.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 7
+     },
+     "traffic": {
+      "YT_SEARCH": 7
+     },
+     "views": 7,
+     "views_total": 44,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -247759,6 +252195,32 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 19
+     },
+     "traffic": {
+      "SHORTS": 10,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 8
+     },
+     "views": 19,
+     "views_total": 19,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 5,
+     "avg_pct": 22.6,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -249591,6 +254053,32 @@
      "views_total": 165,
      "watch_minutes": 118.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 1774,
+     "avg_pct": 3621.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 1,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 11
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 5,
+      "YT_SEARCH": 6
+     },
+     "views": 11,
+     "views_total": 165,
+     "watch_minutes": 118.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -249753,6 +254241,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 45
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 37,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 7
+     },
+     "views": 45,
+     "views_total": 45,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 6,
+     "avg_pct": 14.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -250461,6 +254976,34 @@
      "views_total": 378,
      "watch_minutes": 53.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 18,
+     "avg_pct": 48.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 4,
+     "playlist_adds": 0,
+     "shares": 1,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 378
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 360,
+      "YT_OTHER_PAGE": 4,
+      "YT_SEARCH": 14
+     },
+     "views": 378,
+     "views_total": 378,
+     "watch_minutes": 53.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -250483,7 +255026,35 @@
    "duration_s": 26,
    "kind": "short",
    "published": "2026-12-05T08:42:58Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 3,
+     "views_total": 4,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "astronomy",
@@ -254671,6 +259242,48 @@
    ],
    "title": "Why Do You Need to Pee More in the Cold? ❄️ #body #science #biology"
   },
+  "fiuj6vN92Mg": {
+   "duration_s": 36,
+   "kind": "short",
+   "published": "2026-12-07T00:52:46Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "biology",
+    "body",
+    "didyouknow",
+    "facts",
+    "funfacts",
+    "interesting",
+    "mindblowing",
+    "science",
+    "senses",
+    "shorts",
+    "trending"
+   ],
+   "title": "Your Body Can't Tell Wetness From Cold! 🧼 #facts #science #senses"
+  },
+  "fmNiiE1d360": {
+   "duration_s": 46,
+   "kind": "short",
+   "published": "2026-12-07T03:19:16Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "biology",
+    "body",
+    "brain",
+    "didyouknow",
+    "facts",
+    "funfacts",
+    "memory",
+    "mindblowing",
+    "navigation",
+    "perception",
+    "psychology"
+   ],
+   "title": "Your Brain Has An Internal GPS, Not Just Maps! 🧠 #brain #navigation #senses"
+  },
   "g4bHXv8NVaY": {
    "duration_s": 40,
    "kind": "short",
@@ -255576,6 +260189,33 @@
      "views_total": 26,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 7,
+     "avg_pct": 42.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 26
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 19,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 7
+     },
+     "views": 26,
+     "views_total": 26,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -256458,6 +261098,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 20,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -259694,6 +264358,33 @@
      "views_total": 11,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 30,
+     "avg_pct": 73.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 11
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 9,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 11,
+     "views_total": 11,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -260050,6 +264741,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "RELATED_VIDEO": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 3,
+     "views_total": 3,
+     "watch_minutes": 14.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 223,
+     "avg_pct": 50.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -260814,6 +265531,31 @@
      "views_total": 14,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 36,
+     "avg_pct": 67.4,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 11
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "YT_SEARCH": 11
+     },
+     "views": 11,
+     "views_total": 14,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -261018,6 +265760,32 @@
      "views_total": 44,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 66.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 44
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 38,
+      "YT_SEARCH": 6
+     },
+     "views": 44,
+     "views_total": 44,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -261128,6 +265896,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 84
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 72,
+      "YT_CHANNEL": 2,
+      "YT_SEARCH": 10
+     },
+     "views": 84,
+     "views_total": 84,
+     "watch_minutes": 4.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 14,
+     "avg_pct": 61.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -264637,6 +269432,32 @@
      "views_total": 71,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 7,
+     "avg_pct": 35.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 71
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 67,
+      "YT_SEARCH": 4
+     },
+     "views": 71,
+     "views_total": 71,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -265303,6 +270124,34 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 52
+     },
+     "traffic": {
+      "EXT_URL": 1,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 48,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 3
+     },
+     "views": 52,
+     "views_total": 52,
+     "watch_minutes": 5.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 28.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -267547,6 +272396,34 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 86
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 76,
+      "YT_OTHER_PAGE": 4,
+      "YT_SEARCH": 6
+     },
+     "views": 86,
+     "views_total": 86,
+     "watch_minutes": 4.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 61.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -270399,6 +275276,30 @@
      "views_total": 120,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 30.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 120,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -272387,6 +277288,34 @@
      "views_total": 60,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 7,
+     "avg_pct": 31.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 59
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 58,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 60,
+     "views_total": 60,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -272578,6 +277507,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 32
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 31,
+      "YT_SEARCH": 2
+     },
+     "views": 33,
+     "views_total": 33,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 78.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -274601,6 +279557,33 @@
      "views_total": 37,
      "watch_minutes": 3.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 56.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 37
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 12,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 24
+     },
+     "views": 37,
+     "views_total": 37,
+     "watch_minutes": 3.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -275521,6 +280504,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 38
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 32,
+      "YT_OTHER_PAGE": 2,
+      "YT_SEARCH": 4
+     },
+     "views": 38,
+     "views_total": 38,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 15,
+     "avg_pct": 38.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -278071,7 +283081,33 @@
    "duration_s": 43,
    "kind": "short",
    "published": "2026-12-05T01:30:47Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 24,
+     "avg_pct": 57.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 4
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 4
+     },
+     "views": 4,
+     "views_total": 4,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "didyouknow",
@@ -278281,6 +283317,33 @@
      "views_total": 97,
      "watch_minutes": 4.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 48.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 96
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 81,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 14
+     },
+     "views": 96,
+     "views_total": 97,
+     "watch_minutes": 5.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -278303,7 +283366,35 @@
    "duration_s": 46,
    "kind": "short",
    "published": "2026-12-04T11:05:17Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 25,
+     "avg_pct": 56.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 2,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 924
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 900,
+      "YT_SEARCH": 25
+     },
+     "views": 925,
+     "views_total": 922,
+     "watch_minutes": 99.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "combinations",
@@ -278460,6 +283551,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 12
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 11,
+      "YT_OTHER_PAGE": 1
+     },
+     "views": 12,
+     "views_total": 12,
+     "watch_minutes": 5.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 76,
+     "avg_pct": 182.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -278636,6 +283753,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 11
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 11,
+      "YT_OTHER_PAGE": 0
+     },
+     "views": 11,
+     "views_total": 11,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 17.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -283855,6 +288998,27 @@
    ],
    "title": "Is your tongue the strongest muscle in the body #facts#anatomy#biology"
   },
+  "kmqyJe7Z9-M": {
+   "duration_s": 38,
+   "kind": "short",
+   "published": "2026-12-07T00:49:59Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "anatomy",
+    "biology",
+    "body",
+    "didyouknow",
+    "facts",
+    "funfacts",
+    "health",
+    "interesting",
+    "mindblowing",
+    "science",
+    "shorts"
+   ],
+   "title": "Your Fingernails Don't Actually Grow From the Tip! 💅 #facts #biology #body"
+  },
   "kqWEnVBj20k": {
    "duration_s": 38,
    "kind": "short",
@@ -285444,7 +290608,32 @@
    "duration_s": 431,
    "kind": "long",
    "published": "2026-12-05T00:15:44Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 157,
+     "avg_pct": 36.5,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "RELATED_VIDEO": 3
+     },
+     "views": 3,
+     "views_total": 5,
+     "watch_minutes": 7.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancient humans",
     "blood history",
@@ -285567,6 +290756,33 @@
      },
      "views": 71,
      "views_total": 71,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 40.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 71
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 68,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 71,
+     "views_total": 72,
      "watch_minutes": 2.0,
      "window_days": 28
     }
@@ -285943,6 +291159,33 @@
      "views_total": 220,
      "watch_minutes": 10.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 53.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 220
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 205,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 15
+     },
+     "views": 220,
+     "views_total": 220,
+     "watch_minutes": 10.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -286041,6 +291284,31 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 24
+     },
+     "traffic": {
+      "SHORTS": 23,
+      "YT_SEARCH": 1
+     },
+     "views": 24,
+     "views_total": 24,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 55.5,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -286461,6 +291729,192 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": 1,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "retention_curve": [
+      [
+       0.01,
+       1
+      ],
+      [
+       0.02,
+       0.929
+      ],
+      [
+       0.03,
+       0.929
+      ],
+      [
+       0.04,
+       0.929
+      ],
+      [
+       0.05,
+       0.929
+      ],
+      [
+       0.06,
+       0.929
+      ],
+      [
+       0.07,
+       0.929
+      ],
+      [
+       0.08,
+       0.857
+      ],
+      [
+       0.09,
+       0.786
+      ],
+      [
+       0.1,
+       0.643
+      ],
+      [
+       0.11,
+       0.643
+      ],
+      [
+       0.12,
+       0.643
+      ],
+      [
+       0.13,
+       0.643
+      ],
+      [
+       0.14,
+       0.643
+      ],
+      [
+       0.15,
+       0.643
+      ],
+      [
+       0.16,
+       0.643
+      ],
+      [
+       0.17,
+       0.643
+      ],
+      [
+       0.18,
+       0.643
+      ],
+      [
+       0.19,
+       0.571
+      ],
+      [
+       0.2,
+       0.571
+      ],
+      [
+       0.21,
+       0.5
+      ],
+      [
+       0.22,
+       0.5
+      ],
+      [
+       0.23,
+       0.5
+      ],
+      [
+       0.24,
+       0.5
+      ],
+      [
+       0.25,
+       0.571
+      ],
+      [
+       0.26,
+       0.571
+      ],
+      [
+       0.27,
+       0.429
+      ],
+      [
+       0.28,
+       0.429
+      ],
+      [
+       0.29,
+       0.429
+      ],
+      [
+       0.3,
+       0.429
+      ],
+      [
+       0.31,
+       0.429
+      ],
+      [
+       0.32,
+       0.429
+      ],
+      [
+       0.33,
+       0.429
+      ],
+      [
+       0.34,
+       0.429
+      ],
+      [
+       0.35,
+       0.357
+      ],
+      [
+       0.36,
+       0.357
+      ],
+      [
+       0.37,
+       0.357
+      ],
+      [
+       0.38,
+       0.357
+      ],
+      [
+       0.39,
+       0.357
+      ],
+      [
+       0.4,
+       0.357
+      ]
+     ],
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 17
+     },
+     "traffic": {
+      "RELATED_VIDEO": 17
+     },
+     "views": 17,
+     "views_total": 17,
+     "watch_minutes": 39.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 125,
+     "avg_pct": 32.9,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": 1,
      "impressions": null,
      "likes": 0,
@@ -288895,6 +294349,33 @@
      "views_total": 158,
      "watch_minutes": 6.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 43.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 158
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 153,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 4
+     },
+     "views": 158,
+     "views_total": 158,
+     "watch_minutes": 6.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -289489,6 +294970,32 @@
      "views_total": 20,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 23.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 2,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 20
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 14,
+      "YT_SEARCH": 6
+     },
+     "views": 20,
+     "views_total": 20,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -289506,6 +295013,27 @@
     "shorts"
    ],
    "title": "Can You Sneeze While You Are Asleep? 😴 #sleep #brain #body"
+  },
+  "nQmgDgaEzS8": {
+   "duration_s": 46,
+   "kind": "short",
+   "published": "2026-12-07T03:26:01Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "brain",
+    "didyouknow",
+    "electricity",
+    "facts",
+    "funfacts",
+    "humanbody",
+    "interesting",
+    "mind",
+    "mindblowing",
+    "science",
+    "shorts"
+   ],
+   "title": "Your Brain Powers a Lightbulb! 💡 #facts #humanbody"
   },
   "nUYaEa7AvRc": {
    "duration_s": 44,
@@ -291285,9 +296813,48 @@
      "views_total": 41,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 44.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 41
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 39,
+      "YT_SEARCH": 2
+     },
+     "views": 41,
+     "views_total": 41,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
-   "tags": [],
+   "tags": [
+    "amazingfacts",
+    "body",
+    "clothing",
+    "didyouknow",
+    "evolution",
+    "facts",
+    "fashion",
+    "funfacts",
+    "history",
+    "interesting",
+    "mindblowing",
+    "parasites"
+   ],
    "title": "Were Your Clothes First Worn for Warmth?"
   },
   "naB8Q7L-9AE": {
@@ -292305,6 +297872,30 @@
      "views_total": 33,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 7,
+     "avg_pct": 20.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 33,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -292434,6 +298025,34 @@
       "YT_SEARCH": 15
      },
      "views": 844,
+     "views_total": 845,
+     "watch_minutes": 61.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 62.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 9,
+     "playlist_adds": 2,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 2,
+      "UNSUBSCRIBED": 843
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 827,
+      "YT_OTHER_PAGE": 2,
+      "YT_SEARCH": 16
+     },
+     "views": 845,
      "views_total": 845,
      "watch_minutes": 61.0,
      "window_days": 28
@@ -292619,6 +298238,34 @@
      "views_total": 16,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 16,
+     "avg_pct": 28.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 16
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 7,
+      "SUBSCRIBER": 1,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 7
+     },
+     "views": 16,
+     "views_total": 16,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -292636,6 +298283,27 @@
     "shorts"
    ],
    "title": "Why Matches Catch Fire When Struck 🪵 #facts #history #science"
+  },
+  "noHoNdceMzA": {
+   "duration_s": 43,
+   "kind": "short",
+   "published": "2026-12-07T09:25:52Z",
+   "snapshots": [],
+   "tags": [
+    "amazingfacts",
+    "biology",
+    "body",
+    "didyouknow",
+    "facts",
+    "funfacts",
+    "health",
+    "humanbody",
+    "mindblowing",
+    "physiology",
+    "senses",
+    "shorts"
+   ],
+   "title": "You Feel Cold Because Your Body Protects Itself! 🥶 #body #biology #senses"
   },
   "o9cU2KD_NRg": {
    "duration_s": 17,
@@ -292828,6 +298496,33 @@
      },
      "views": 60,
      "views_total": 60,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 53.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 60
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 56,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 4
+     },
+     "views": 60,
+     "views_total": 61,
      "watch_minutes": 2.0,
      "window_days": 28
     }
@@ -293924,6 +299619,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 87,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -295281,6 +301000,31 @@
      "views_total": 404,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 19,
+     "avg_pct": 42.2,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "YT_CHANNEL": 2,
+      "YT_SEARCH": 1
+     },
+     "views": 3,
+     "views_total": 405,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -295478,6 +301222,31 @@
      "views_total": 3,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 32,
+     "avg_pct": 7.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "RELATED_VIDEO": 2,
+      "SUBSCRIBER": 1
+     },
+     "views": 3,
+     "views_total": 3,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -295500,7 +301269,35 @@
    "duration_s": 40,
    "kind": "short",
    "published": "2026-12-06T03:11:44Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 17,
+     "avg_pct": 44.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 81
+     },
+     "traffic": {
+      "NOTIFICATION": 2,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 77,
+      "YT_SEARCH": 2
+     },
+     "views": 81,
+     "views_total": 423,
+     "watch_minutes": 6.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "anatomy",
@@ -295730,6 +301527,35 @@
      "views_total": 31,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 19,
+     "avg_pct": 47.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 29
+     },
+     "traffic": {
+      "NOTIFICATION": 1,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 24,
+      "YT_OTHER_PAGE": 3,
+      "YT_SEARCH": 2
+     },
+     "views": 34,
+     "views_total": 32,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -295746,7 +301572,7 @@
     "mindblowing",
     "science"
    ],
-   "title": "White Chocolate Isn't Real Chocolate 🍫 #facts #food"
+   "title": "Is white chocolate real chocolate? #facts#food"
   },
   "pMhFXRK6w-Q": {
    "duration_s": 39,
@@ -297804,6 +303630,31 @@
      "views_total": 3,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 2.5,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "YT_SEARCH": 2
+     },
+     "views": 2,
+     "views_total": 3,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -298311,6 +304162,32 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "RELATED_VIDEO": 1,
+      "YT_SEARCH": 1
+     },
+     "views": 2,
+     "views_total": 2,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 23,
+     "avg_pct": 5.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -300876,6 +306753,30 @@
      "views_total": 20,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.7,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_SEARCH": 2
+     },
+     "views": 2,
+     "views_total": 20,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -301851,6 +307752,31 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 19
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 19
+     },
+     "views": 19,
+     "views_total": 19,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 41.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -303105,6 +309031,32 @@
       "SHORTS": 8
      },
      "views": 8,
+     "views_total": 9,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 9
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 8,
+      "YT_SEARCH": 1
+     },
+     "views": 9,
      "views_total": 9,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -306058,6 +312010,30 @@
      "views_total": 5,
      "watch_minutes": 4.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 44,
+     "avg_pct": 11.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 5
+     },
+     "traffic": {
+      "RELATED_VIDEO": 5
+     },
+     "views": 5,
+     "views_total": 5,
+     "watch_minutes": 4.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -306618,6 +312594,32 @@
      "views_total": 14,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 16,
+     "avg_pct": 40.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 14
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 13,
+      "YT_SEARCH": 1
+     },
+     "views": 14,
+     "views_total": 14,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -306782,6 +312784,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 5
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 2,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 5,
+     "views_total": 5,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 9,
+     "avg_pct": 19.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -308720,6 +314749,33 @@
      "views_total": 105,
      "watch_minutes": 4.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 51.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 105
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 100,
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 4
+     },
+     "views": 105,
+     "views_total": 105,
+     "watch_minutes": 4.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -308904,6 +314960,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 29
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 26,
+      "YT_SEARCH": 3
+     },
+     "views": 29,
+     "views_total": 29,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 4,
+     "avg_pct": 27.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -309391,6 +315473,33 @@
       "YT_SEARCH": 18
      },
      "views": 76,
+     "views_total": 77,
+     "watch_minutes": 4.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 56.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 77
+     },
+     "traffic": {
+      "EXT_URL": 7,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 52,
+      "YT_SEARCH": 18
+     },
+     "views": 77,
      "views_total": 77,
      "watch_minutes": 4.0,
      "window_days": 28
@@ -310531,6 +316640,30 @@
      "views_total": 9,
      "watch_minutes": 14.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 438,
+     "avg_pct": 100.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "YT_SEARCH": 3
+     },
+     "views": 3,
+     "views_total": 9,
+     "watch_minutes": 14.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -310634,6 +316767,34 @@
       "YT_SEARCH": 3
      },
      "views": 291,
+     "views_total": 290,
+     "watch_minutes": 17.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 44.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 3,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 2,
+      "UNSUBSCRIBED": 288
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 282,
+      "YT_OTHER_PAGE": 5,
+      "YT_SEARCH": 3
+     },
+     "views": 290,
      "views_total": 290,
      "watch_minutes": 17.0,
      "window_days": 28
@@ -312302,6 +318463,30 @@
      "views_total": 811,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 48,
+     "avg_pct": 100.2,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_CHANNEL": 2
+     },
+     "views": 2,
+     "views_total": 811,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -312425,6 +318610,32 @@
       "YT_SEARCH": 5
      },
      "views": 355,
+     "views_total": 354,
+     "watch_minutes": 10.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 48.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 3,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 354
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 349,
+      "YT_SEARCH": 5
+     },
+     "views": 354,
      "views_total": 354,
      "watch_minutes": 10.0,
      "window_days": 28
@@ -312913,6 +319124,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_SEARCH": 2
+     },
+     "views": 2,
+     "views_total": 2,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -315337,6 +321572,34 @@
      "views": 189,
      "views_total": 194,
      "watch_minutes": 9.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 48.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 3,
+      "UNSUBSCRIBED": 191
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 175,
+      "SUBSCRIBER": 2,
+      "YT_SEARCH": 17
+     },
+     "views": 194,
+     "views_total": 194,
+     "watch_minutes": 10.0,
      "window_days": 28
     }
    ],
@@ -321033,6 +327296,33 @@
      "views_total": 20,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 28.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 20
+     },
+     "traffic": {
+      "NOTIFICATION": 1,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 17,
+      "YT_SEARCH": 2
+     },
+     "views": 20,
+     "views_total": 20,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -321049,7 +327339,7 @@
     "science",
     "senses"
    ],
-   "title": "Your Brain Decides What Tastes Good! 🧠 #senses #food #perception"
+   "title": "Does your brain decide what tastes good? #senses#food#perception"
   },
   "uUiRYvkF410": {
    "duration_s": 49,
@@ -321606,6 +327896,35 @@
      "views_total": 1042,
      "watch_minutes": 170.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 16,
+     "avg_pct": 33.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 17,
+     "playlist_adds": 2,
+     "shares": 0,
+     "subs_gained": 1,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 0,
+      "UNSUBSCRIBED": 1042
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 1012,
+      "YT_CHANNEL": 2,
+      "YT_OTHER_PAGE": 3,
+      "YT_SEARCH": 25
+     },
+     "views": 1042,
+     "views_total": 1042,
+     "watch_minutes": 170.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -321866,6 +328185,32 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 8
+     },
+     "traffic": {
+      "RELATED_VIDEO": 3,
+      "SUBSCRIBER": 1,
+      "YT_SEARCH": 4
+     },
+     "views": 8,
+     "views_total": 8,
+     "watch_minutes": 7.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 146,
+     "avg_pct": 32.1,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -322658,6 +329003,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 10,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -323858,6 +330227,30 @@
      "views_total": 29,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 29,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -324707,6 +331100,30 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "YT_SEARCH": 2
+     },
+     "views": 2,
+     "views_total": 53,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 28.3,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -326379,6 +332796,32 @@
      "views_total": 93,
      "watch_minutes": 3.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 54.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 93
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 83,
+      "YT_SEARCH": 10
+     },
+     "views": 93,
+     "views_total": 93,
+     "watch_minutes": 3.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -327749,6 +334192,30 @@
      "views_total": 9,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 9,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -328659,6 +335126,33 @@
      "views_total": 42,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 11,
+     "avg_pct": 37.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 42
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 39,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 42,
+     "views_total": 42,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -329501,7 +335995,35 @@
    "duration_s": 38,
    "kind": "short",
    "published": "2026-12-04T11:08:22Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 4,
+     "avg_pct": 11.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 18
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 16,
+      "YT_SEARCH": 3
+     },
+     "views": 19,
+     "views_total": 19,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "books",
@@ -329721,6 +336243,34 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 36
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 28,
+      "SUBSCRIBER": 0,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 7
+     },
+     "views": 36,
+     "views_total": 36,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 49.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -330511,6 +337061,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 134
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 123,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 10
+     },
+     "views": 134,
+     "views_total": 134,
+     "watch_minutes": 17.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 28,
+     "avg_pct": 82.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 1,
@@ -331978,6 +338555,33 @@
      "views_total": 132,
      "watch_minutes": 8.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 12,
+     "avg_pct": 28.9,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 132
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 119,
+      "YT_OTHER_PAGE": 0,
+      "YT_SEARCH": 13
+     },
+     "views": 132,
+     "views_total": 132,
+     "watch_minutes": 8.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -332234,6 +338838,32 @@
      "views_total": 26,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 14,
+     "avg_pct": 42.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 26
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 20,
+      "YT_SEARCH": 6
+     },
+     "views": 26,
+     "views_total": 26,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -332282,6 +338912,32 @@
      "views_total": 65,
      "watch_minutes": 3.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 28,
+     "avg_pct": 72.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 2,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 65
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 63,
+      "YT_SEARCH": 2
+     },
+     "views": 67,
+     "views_total": 66,
+     "watch_minutes": 6.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -332298,7 +338954,7 @@
     "mindblowing",
     "science"
    ],
-   "title": "Soap Doesn't Actually Kill Germs! 🧼 #facts #science #cleaning"
+   "title": "Does soap actually kill germs? #facts#science#cleaning"
   },
   "x0RMRkLjmIA": {
    "duration_s": 47,
@@ -332444,6 +339100,33 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 2,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 10
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 10,
+      "YT_OTHER_PAGE": 1
+     },
+     "views": 11,
+     "views_total": 11,
+     "watch_minutes": 2.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 40,
+     "avg_pct": 85.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 2,
@@ -332720,6 +339403,32 @@
      "views_total": 26,
      "watch_minutes": 1.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 42.4,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 26
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 17,
+      "YT_SEARCH": 9
+     },
+     "views": 26,
+     "views_total": 26,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -332742,7 +339451,35 @@
    "duration_s": 42,
    "kind": "short",
    "published": "2026-12-06T03:18:48Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 105,
+     "avg_pct": 250.7,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 79
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 71,
+      "YT_OTHER_PAGE": 6,
+      "YT_SEARCH": 2
+     },
+     "views": 79,
+     "views_total": 171,
+     "watch_minutes": 33.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "amazingfacts",
     "anatomy",
@@ -336093,6 +342830,30 @@
      "views_total": 14,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 5
+     },
+     "traffic": {
+      "YT_SEARCH": 5
+     },
+     "views": 5,
+     "views_total": 14,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -336648,6 +343409,32 @@
      "comments": 1,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 108
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 89,
+      "YT_SEARCH": 19
+     },
+     "views": 108,
+     "views_total": 108,
+     "watch_minutes": 6.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 18,
+     "avg_pct": 72.8,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
@@ -340133,6 +346920,31 @@
      "views_total": 87,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": -1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "YT_SEARCH": 3
+     },
+     "views": 3,
+     "views_total": 87,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -340181,6 +346993,33 @@
      "views_total": 18,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 13,
+     "avg_pct": 37.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 18
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 15,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 18,
+     "views_total": 18,
+     "watch_minutes": 1.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -340197,7 +347036,7 @@
     "senses",
     "shorts"
    ],
-   "title": "Your Cold Steals Your Food's Flavor, Not Your Taste! 👃 #senses #body #food"
+   "title": "Does a cold steal your food flavor? #senses#body#food"
   },
   "ypjY1xt_cMg": {
    "duration_s": 45,
@@ -340851,6 +347690,32 @@
      "views_total": 12,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 8,
+     "avg_pct": 20.5,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 12
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 10,
+      "YT_SEARCH": 2
+     },
+     "views": 12,
+     "views_total": 12,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -340867,7 +347732,7 @@
     "mindblowing",
     "neuroscience"
    ],
-   "title": "Your Brain Makes New Cells Even As An Adult! 🧠 #facts #biology #brain"
+   "title": "Does your brain make new cells as an adult? #facts#biology#brain"
   },
   "zC_GZflyHGQ": {
    "duration_s": 52,
@@ -344155,6 +351020,30 @@
      "views_total": 50,
      "watch_minutes": 0.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 50,
+     "watch_minutes": 0.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -347335,6 +354224,32 @@
      "views_total": 18,
      "watch_minutes": 2.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 16,
+     "avg_pct": 33.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 18
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 15,
+      "YT_SEARCH": 3
+     },
+     "views": 18,
+     "views_total": 18,
+     "watch_minutes": 2.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -347565,6 +354480,32 @@
      "views_total": 283,
      "watch_minutes": 19.0,
      "window_days": 28
+    },
+    {
+     "avd_s": 14,
+     "avg_pct": 34.5,
+     "comments": 2,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 3,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 283
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 271,
+      "YT_SEARCH": 12
+     },
+     "views": 283,
+     "views_total": 283,
+     "watch_minutes": 19.0,
+     "window_days": 28
     }
    ],
    "tags": [
@@ -347719,6 +354660,33 @@
       "YT_SEARCH": 6
      },
      "views": 140,
+     "views_total": 143,
+     "watch_minutes": 6.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 7,
+     "avg_pct": 49.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 143
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 131,
+      "YT_OTHER_PAGE": 3,
+      "YT_SEARCH": 9
+     },
+     "views": 143,
      "views_total": 143,
      "watch_minutes": 6.0,
      "window_days": 28
@@ -348592,6 +355560,34 @@
       "YT_SEARCH": 2
      },
      "views": 131,
+     "views_total": 132,
+     "watch_minutes": 5.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 10,
+     "avg_pct": 45.6,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-07",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 1,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "SUBSCRIBED": 1,
+      "UNSUBSCRIBED": 131
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 128,
+      "YT_OTHER_PAGE": 2,
+      "YT_SEARCH": 2
+     },
+     "views": 132,
      "views_total": 132,
      "watch_minutes": 5.0,
      "window_days": 28
@@ -349892,6 +356888,31 @@
      "comments": 0,
      "ctr": null,
      "date": "2026-12-06",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 2
+     },
+     "views": 3,
+     "views_total": 276,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 22,
+     "avg_pct": 47.4,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-07",
      "first3_ratio": null,
      "impressions": null,
      "likes": 0,
