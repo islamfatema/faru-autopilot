@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-07T18:15:54.051289+00:00",
+  "generated": "2026-12-08T17:34:14.587781+00:00",
   "subscribers": "46",
-  "total_views": "41578",
+  "total_views": "41811",
   "videos_analysed": 399,
-  "median_views_per_day": 1.13,
+  "median_views_per_day": 1.21,
   "top_10": [
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
-      "views": 856,
-      "vpd": 357.29,
+      "views": 853,
+      "vpd": 253.37,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 922,
-      "vpd": 279.39,
+      "vpd": 215.88,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Your Tongue Doesn't Clean Your Teeth! \ud83e\uddb7 #body #health #facts",
-      "views": 419,
-      "vpd": 257.19,
+      "views": 452,
+      "vpd": 173.85,
       "verdict": "WINNER",
       "id": "odiAddAeWEY"
     },
     {
-      "title": "Your Fingernails Don't Actually Grow From the Tip! \ud83d\udc85 #facts #biology #body",
-      "views": 137,
-      "vpd": 188.97,
-      "verdict": "WINNER",
-      "id": "kmqyJe7Z9-M"
-    },
-    {
-      "title": "Were the pyramids built in a desert? #facts#history#ancient",
-      "views": 368,
-      "vpd": 153.6,
-      "verdict": "WINNER",
-      "id": "_xn2bQK9Tzw"
-    },
-    {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 148.29,
+      "vpd": 125.64,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
     },
     {
-      "title": "Your Hair Isn't Growing From the Top \ud83d\udc87\u200d\u2642\ufe0f #facts #biology #hair",
-      "views": 191,
-      "vpd": 135.62,
-      "verdict": "WINNER",
-      "id": "lqXGIoPHv8s"
-    },
-    {
       "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
       "views": 845,
-      "vpd": 130.08,
+      "vpd": 113.17,
       "verdict": "WINNER",
       "id": "nbYhHUecJik"
     },
     {
+      "title": "Were the pyramids built in a desert? #facts#history#ancient",
+      "views": 367,
+      "vpd": 109.01,
+      "verdict": "WINNER",
+      "id": "_xn2bQK9Tzw"
+    },
+    {
+      "title": "Your Fingernails Don't Actually Grow From the Tip! \ud83d\udc85 #facts #biology #body",
+      "views": 167,
+      "vpd": 98.48,
+      "verdict": "WINNER",
+      "id": "kmqyJe7Z9-M"
+    },
+    {
+      "title": "Your Hair Isn't Growing From the Top \ud83d\udc87\u200d\u2642\ufe0f #facts #biology #hair",
+      "views": 206,
+      "vpd": 86.58,
+      "verdict": "WINNER",
+      "id": "lqXGIoPHv8s"
+    },
+    {
       "title": "Your Body Odor Doesn't Come From Your Sweat! \ud83d\udc43 #facts #body #science",
-      "views": 205,
-      "vpd": 118.84,
+      "views": 214,
+      "vpd": 79.38,
       "verdict": "WINNER",
       "id": "SxkMlS8OqZo"
     },
     {
-      "title": "Your Body Doesn't Absorb Water in Your Stomach! \ud83d\udca7 #body #science #biology",
-      "views": 171,
-      "vpd": 105.23,
+      "title": "Blinking Isn't Just For Your Eyes! \ud83e\udde0 #facts #biology #brain",
+      "views": 42,
+      "vpd": 69.04,
       "verdict": "WINNER",
-      "id": "xGBq6TvOkuQ"
+      "id": "7iIN0JOVB_g"
     }
   ],
   "bottom_5": [
@@ -122,28 +122,10 @@
       "rate": 1.0
     },
     {
-      "tag": "microbes",
-      "wins": 3,
-      "seen": 3,
-      "rate": 1.0
-    },
-    {
-      "tag": "household",
-      "wins": 8,
-      "seen": 9,
-      "rate": 0.89
-    },
-    {
       "tag": "hygiene",
       "wins": 11,
       "seen": 13,
       "rate": 0.85
-    },
-    {
-      "tag": "environment",
-      "wins": 5,
-      "seen": 6,
-      "rate": 0.83
     },
     {
       "tag": "geography",
@@ -152,13 +134,31 @@
       "rate": 0.8
     },
     {
+      "tag": "nutrition",
+      "wins": 4,
+      "seen": 5,
+      "rate": 0.8
+    },
+    {
+      "tag": "household",
+      "wins": 7,
+      "seen": 9,
+      "rate": 0.78
+    },
+    {
       "tag": "ancient",
       "wins": 6,
       "seen": 8,
       "rate": 0.75
     },
     {
-      "tag": "learning",
+      "tag": "heat",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
+    },
+    {
+      "tag": "environment",
       "wins": 3,
       "seen": 4,
       "rate": 0.75
@@ -171,9 +171,9 @@
     },
     {
       "tag": "home",
-      "wins": 13,
-      "seen": 18,
-      "rate": 0.72
+      "wins": 12,
+      "seen": 17,
+      "rate": 0.71
     },
     {
       "tag": "cooking",
@@ -182,17 +182,17 @@
       "rate": 0.67
     },
     {
-      "tag": "nutrition",
+      "tag": "hair",
       "wins": 4,
       "seen": 6,
       "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 158,
+    "WINNER": 165,
     "AVERAGE": 93,
-    "UNDERPERFORMER": 144,
-    "TOO_NEW": 4
+    "UNDERPERFORMER": 141,
+    "TOO_NEW": 0
   },
   "engagement_top_15": [
     {
@@ -256,6 +256,16 @@
       "id": "TCV0RXzZjz4"
     },
     {
+      "title": "You Feel Cold Because Your Body Protects Itself! \ud83e\udd76 #body #biology #senses",
+      "views": 33,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 30.3,
+      "comment_rate": 30.3,
+      "engagement": 181.82,
+      "id": "noHoNdceMzA"
+    },
+    {
       "title": "Is Your Window Glass Melting Slowly?",
       "views": 33,
       "likes": 1,
@@ -266,16 +276,6 @@
       "id": "iwnaZ7cP8vc"
     },
     {
-      "title": "Your Body Can't Tell Wetness From Cold! \ud83e\uddfc #facts #science #senses",
-      "views": 35,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 28.57,
-      "comment_rate": 28.57,
-      "engagement": 171.43,
-      "id": "fiuj6vN92Mg"
-    },
-    {
       "title": "Why Your Car Tires Don't Just Roll on Air! \ud83d\ude97 #cars #physics #science",
       "views": 30,
       "likes": 0,
@@ -284,16 +284,6 @@
       "comment_rate": 33.33,
       "engagement": 166.67,
       "id": "FkgUuqDvsKM"
-    },
-    {
-      "title": "Does the Sun control your tides? #facts#science#ocean",
-      "views": 30,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 33.33,
-      "engagement": 166.67,
-      "id": "VH-LKtElc4A"
     },
     {
       "title": "Why Do You Feel Heavy After Eating Pasta?",
@@ -344,27 +334,47 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "p28Y8BudxRs"
+    },
+    {
+      "title": "Why Does Your Phone Die Fast At 20 Percent? \ud83d\udcf1 #tech #phone #science",
+      "views": 32,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 31.25,
+      "engagement": 156.25,
+      "id": "9APZk4QmZ28"
     }
   ],
   "engagement_bottom_10": [
     {
-      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
-      "views": 856,
+      "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
+      "views": 845,
       "likes": 9,
       "comments": 1,
-      "like_rate": 10.51,
+      "like_rate": 10.65,
+      "comment_rate": 1.18,
+      "engagement": 16.57,
+      "id": "nbYhHUecJik"
+    },
+    {
+      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
+      "views": 853,
+      "likes": 9,
+      "comments": 1,
+      "like_rate": 10.55,
       "comment_rate": 1.17,
-      "engagement": 16.36,
+      "engagement": 16.41,
       "id": "-sJRF5dZFiQ"
     },
     {
       "title": "Were the pyramids built in a desert? #facts#history#ancient",
-      "views": 368,
+      "views": 367,
       "likes": 1,
       "comments": 1,
       "like_rate": 2.72,
       "comment_rate": 2.72,
-      "engagement": 16.3,
+      "engagement": 16.35,
       "id": "_xn2bQK9Tzw"
     },
     {
@@ -416,16 +426,6 @@
       "comment_rate": 1.25,
       "engagement": 9.98,
       "id": "4VT0qlBq1eY"
-    },
-    {
-      "title": "Why Helium Makes Your Voice Sound High \ud83c\udf88 #facts #shorts #science",
-      "views": 811,
-      "likes": 3,
-      "comments": 1,
-      "like_rate": 3.7,
-      "comment_rate": 1.23,
-      "engagement": 9.86,
-      "id": "sloL_Gyw8Wg"
     },
     {
       "title": "Do you already have a six pack? #body#fitness#anatomy",
