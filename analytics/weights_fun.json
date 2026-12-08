@@ -1,11 +1,9 @@
 {
  "key": "fun",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
-  "animals",
-  "body",
-  "biology"
+  "animals"
  ],
  "avoid_tags": [
   "diet"
@@ -16,9 +14,9 @@
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
-  "11",
-  "21"
+  "08",
+  "11"
  ],
- "recovery_mode": true,
+ "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
 }
