@@ -1,11 +1,14 @@
 {
  "key": "us",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
-  "healing",
+  "connection",
   "comfort",
-  "awareness"
+  "awareness",
+  "mindset",
+  "mindfulness",
+  "inspiration"
  ],
  "avoid_tags": [],
  "prefer_title_shapes": [
@@ -16,7 +19,8 @@
  ],
  "prefer_hours_utc": [
   "11",
-  "08"
+  "20",
+  "01"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
