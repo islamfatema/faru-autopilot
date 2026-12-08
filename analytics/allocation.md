@@ -3,46 +3,46 @@
 Views each video had at 4-7 days old, so a video published yesterday is not compared with one published a fortnight ago.
 
     channel      slots   28d med     28d n   14d med     14d n
-    History         10        80       161       116        91
-    Rise            10        46       110        57        83
-    FaRu Fact       10        45       134        41        87
+    History         10        82       167       120        97
+    Rise            10        52       119        68        92
+    FaRu Fact       10        42       142        39        95
 
 ## What each channel does best at, by uploads a day
 
-    Published since 2026-11-09, so every day compared is the same machine.
+    Published since 2026-11-10, so every day compared is the same machine.
 
     channel     a day          days  median   that day
-    History     4                 3      84        336
+    History     4                 2     166        666
                 5                10      30        148
                 6                 2      22        135
                 9                 3     121       1089
-                10                6     100       1005
-      -> best at 9 a day, 1089 views for the day. It has 10, and the difference is inside the noise. HOLD.
+                10                7     118       1180
+      -> best at 10 a day, 1180 views for the day. It has 10, and the difference is inside the noise. HOLD.
 
-    Rise        1                 4      25         25
+    Rise        1                 3      27         27
                 2                 9      26         51
                 3                 2       6         18
                 4                 1     183        732
                 8                 1     146       1168
-                10                7      54        535
-      -> best at 10 a day, 535 views for the day. It has 10, and the difference is inside the noise. HOLD.
+                10                8      57        570
+      -> best at 10 a day, 570 views for the day. It has 10, and the difference is inside the noise. HOLD.
 
-    FaRu Fact   2                 5      19         38
+    FaRu Fact   2                 4      19         38
                 3                 3      69        207
                 4                 5      64        256
                 5                 2     101        505
                 8                 1     125       1000
                 9                 3      38        342
-                10                5      42        415
-      -> best at 10 a day, 415 views for the day. It has 10, and the difference is inside the noise. HOLD.
+                10                6      40        400
+      -> best at 10 a day, 400 views for the day. It has 10, and the difference is inside the noise. HOLD.
 
 ## What today's counts should produce
 
-    History     10 a day -> about 1005 views a day
-    Rise        10 a day -> about 535 views a day
-    FaRu Fact   10 a day -> about 415 views a day
+    History     10 a day -> about 1180 views a day
+    Rise        10 a day -> about 570 views a day
+    FaRu Fact   10 a day -> about 400 views a day
 
-    all three: about 1955 views a day
+    all three: about 2150 views a day
 
 ## Verdict
 
