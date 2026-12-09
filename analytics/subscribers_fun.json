@@ -1,42 +1,52 @@
 {
  "channel": "FaRu Fact",
  "key": "fun",
- "generated": "2026-12-08",
- "subscribers": 46,
+ "generated": "2026-12-09",
+ "subscribers": 45,
  "last_7": {
-  "gained": 7,
-  "lost": 3,
-  "net": 4,
-  "views": 7283,
-  "watch_hours": 9.4
+  "gained": 9,
+  "lost": 2,
+  "net": 7,
+  "views": 6885,
+  "watch_hours": 9.0
  },
  "last_28": {
-  "gained": 17,
+  "gained": 19,
   "lost": 4,
-  "net": 13,
-  "views": 18451,
-  "watch_hours": 29.6
+  "net": 15,
+  "views": 20215,
+  "watch_hours": 31.0
  },
  "monetisation": {
-  "subscribers": 46,
-  "subscriber_gap": 954,
+  "subscribers": 45,
+  "subscriber_gap": 955,
   "watch_hours_365": 12.1,
   "watch_hour_gap": 3987.9,
-  "shorts_views_90": 28030,
-  "shorts_view_gap": 9971970,
-  "days_to_1000_subs_at_this_rate": 2055,
+  "shorts_views_90": 29853,
+  "shorts_view_gap": 9970147,
+  "days_to_1000_subs_at_this_rate": 1783,
   "days_to_4000_hours_at_this_rate": 62034,
   "longform_hours_28d": 1.8
  },
  "best_converters": [
   {
-   "id": "iDm5FAY7QMc",
-   "title": "Why Are Your Eyeballs Immune To Your Immune System? 👁️ #body #science #biology",
-   "views": 86,
+   "id": "0R83Rg-Lt_M",
+   "title": "Do running shoes wear out from the inside? #facts#sports#physics",
+   "views": 81,
    "gained": 1,
    "lost": 0,
    "net": 1,
-   "per_1k": 11.63,
+   "per_1k": 12.35,
+   "avg_pct": 25.33
+  },
+  {
+   "id": "iDm5FAY7QMc",
+   "title": "Why Are Your Eyeballs Immune To Your Immune System? 👁️ #body #science #biology",
+   "views": 87,
+   "gained": 1,
+   "lost": 0,
+   "net": 1,
+   "per_1k": 11.49,
    "avg_pct": 61.7
   },
   {
@@ -62,12 +72,12 @@
   {
    "id": "-sJRF5dZFiQ",
    "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
-   "views": 745,
-   "gained": 4,
+   "views": 860,
+   "gained": 5,
    "lost": 0,
-   "net": 4,
-   "per_1k": 5.37,
-   "avg_pct": 50.13999999999999
+   "net": 5,
+   "per_1k": 5.81,
+   "avg_pct": 49.69
   },
   {
    "id": "sarLk37n0KA",
@@ -90,24 +100,14 @@
    "avg_pct": 48.1
   },
   {
-   "id": "uUiRYvkF410",
-   "title": "Does Browning Meat Really Seal In The Juices? 🥩 #food #cooking #science",
-   "views": 1042,
+   "id": "odiAddAeWEY",
+   "title": "Your Tongue Doesn't Clean Your Teeth! 🦷 #body #health #facts",
+   "views": 459,
    "gained": 1,
    "lost": 0,
    "net": 1,
-   "per_1k": 0.96,
-   "avg_pct": 32.95
-  },
-  {
-   "id": "MjY9tGAYJxA",
-   "title": "Why Crabs Only Walk Sideways! 🦀 #facts #animals #biology",
-   "views": 1140,
-   "gained": 1,
-   "lost": 0,
-   "net": 1,
-   "per_1k": 0.88,
-   "avg_pct": 51.96000000000001
+   "per_1k": 2.18,
+   "avg_pct": 29.580000000000002
   }
  ],
  "subscriber_losing_videos": [],
@@ -163,6 +163,16 @@
    "avg_pct": 55.53
   },
   {
+   "id": "_xn2bQK9Tzw",
+   "title": "Were the pyramids built in a desert? #facts#history#ancient",
+   "views": 371,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 65.92
+  },
+  {
    "id": "srzZQJnC88w",
    "title": "Sloths Can Hold Their Breath Longer Than Dolphins 🦥 #facts #shorts",
    "views": 354,
@@ -181,16 +191,6 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 29.220000000000002
-  },
-  {
-   "id": "Z4d1C4qW1Dk",
-   "title": "Why Does Your Tongue Burn When You Drink Soda? 🥤 #food #senses #science",
-   "views": 338,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 37.87
   }
  ]
 }

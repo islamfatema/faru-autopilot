@@ -1,6 +1,6 @@
 {
  "key": "fun",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
   "animals"
@@ -9,13 +9,12 @@
   "diet"
  ],
  "prefer_title_shapes": [
-  "has_number",
   "correction"
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
   "08",
-  "11"
+  "21"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
