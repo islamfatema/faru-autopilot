@@ -1,23 +1,22 @@
 {
  "key": "history",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "christianity",
   "armor",
+  "dining",
   "business",
-  "army",
   "empire",
   "ancient",
-  "engineering",
-  "emperors"
+  "culture",
+  "cities"
  ],
  "avoid_tags": [
   "finance",
   "hyperinflation",
   "inflation",
-  "economics",
-  "building"
+  "economics"
  ],
  "prefer_title_shapes": [
   "correction"
@@ -25,8 +24,9 @@
  "prefer_length": [],
  "prefer_hours_utc": [
   "22",
+  "07",
   "13"
  ],
- "recovery_mode": true,
+ "recovery_mode": false,
  "biggest_problem": "WEAK_SUBSCRIBE"
 }
