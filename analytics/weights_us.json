@@ -1,22 +1,22 @@
 {
  "key": "us",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
+  "biology",
   "connection",
+  "emotion",
+  "healing",
   "comfort",
-  "awareness",
-  "mindset",
-  "mindfulness",
-  "inspiration"
+  "body",
+  "emotions",
+  "growth"
  ],
  "avoid_tags": [],
  "prefer_title_shapes": [
   "question"
  ],
- "prefer_length": [
-  "<=20s"
- ],
+ "prefer_length": [],
  "prefer_hours_utc": [
   "11",
   "20",
