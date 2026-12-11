@@ -1,76 +1,76 @@
-# The week to 2026-12-09
+# The week to 2026-12-11
 
 Every number here is read from the YouTube Analytics API. Nothing is estimated.
 
 ## The target: 100 new subscribers a week, per channel
 
     channel        subs this week subs per 1k   views needed
-    History Tha     154         5        0.66        150,723
-    Rise With F     192         6        1.75         57,036
-    FaRu Fact        46         4        0.93        107,416
+    History Tha     156         5        0.65        153,631
+    Rise With F     193         5        1.70         58,705
+    FaRu Fact        45         7        0.90        111,268
 
-    all three need about 315,175 views a week; they made 10,736.
-    That is 29 times away.
+    all three need about 323,604 views a week; they made 10,546.
+    That is 31 times away.
 
 | channel | subs | published this week | views on them | watch hours |
 |---|---|---|---|---|
-| History That Explains the World | 154 | 63 | 4219 | 3.8 |
-| Rise With Fate | 192 | 60 | 3529 | 3.5 |
-| FaRu Fact | 46 | 60 | 2988 | 4.4 |
+| History That Explains the World | 156 | 51 | 3809 | 4.0 |
+| Rise With Fate | 193 | 50 | 3352 | 3.2 |
+| FaRu Fact | 45 | 50 | 3385 | 4.6 |
 
 ## History That Explains the World
 
-    CURRENT SUBSCRIBERS            154
+    CURRENT SUBSCRIBERS            156
     GAINED - LAST 7 DAYS           5
     LOST   - LAST 7 DAYS           0
     NET    - LAST 7 DAYS           +5
-    GAINED - LAST 28 DAYS          15
-    LOST   - LAST 28 DAYS          2
-    NET    - LAST 28 DAYS          +13
-    subscribers             154 / 1,000        gap 846
-    subscribers           154 / 500        gap 346
-    watch hours          23.1 / 3000       gap 2976.9   long-form only
-    watch hours (365d)       23.1 / 4,000      gap 3976.9   long-form only
-    Shorts views (90d)        34858 / 10,000,000  gap 9965142
-    at the last 28 days' rate: 1822 days to 1,000 subscribers, 28552 days to 4,000 hours
+    GAINED - LAST 28 DAYS          16
+    LOST   - LAST 28 DAYS          1
+    NET    - LAST 28 DAYS          +15
+    subscribers             156 / 1,000        gap 844
+    subscribers           156 / 500        gap 344
+    watch hours          23.6 / 3000       gap 2976.4   long-form only
+    watch hours (365d)       23.6 / 4,000      gap 3976.4   long-form only
+    Shorts views (90d)        37154 / 10,000,000  gap 9962846
+    at the last 28 days' rate: 1575 days to 1,000 subscribers, 26509 days to 4,000 hours
 
-    best     494 views   13s watched  Why Escalators Have Side Brushes 🪜
-    worst      0 views    0s watched  Why Movie Tickets Have Stub Lines 🎟️
+    best     706 views   14s watched  Why Escalators Have Side Brushes 🪜
+    worst      0 views    0s watched  Roman Legionaries Refused to Use Bows in Battle 🏹
 
 ## Rise With Fate
 
-    CURRENT SUBSCRIBERS            192
+    CURRENT SUBSCRIBERS            193
     GAINED - LAST 7 DAYS           7
-    LOST   - LAST 7 DAYS           1
-    NET    - LAST 7 DAYS           +6
-    GAINED - LAST 28 DAYS          18
-    LOST   - LAST 28 DAYS          5
-    NET    - LAST 28 DAYS          +13
-    subscribers             192 / 1,000        gap 808
-    subscribers           192 / 500        gap 308
+    LOST   - LAST 7 DAYS           2
+    NET    - LAST 7 DAYS           +5
+    GAINED - LAST 28 DAYS          20
+    LOST   - LAST 28 DAYS          6
+    NET    - LAST 28 DAYS          +14
+    subscribers             193 / 1,000        gap 807
+    subscribers           193 / 500        gap 307
     watch hours           4.3 / 3000       gap 2995.7   long-form only
     watch hours (365d)        4.3 / 4,000      gap 3995.7   long-form only
-    Shorts views (90d)        19363 / 10,000,000  gap 9980637
-    at the last 28 days' rate: 1740 days to 1,000 subscribers, 101709 days to 4,000 hours
+    Shorts views (90d)        20998 / 10,000,000  gap 9979002
+    at the last 28 days' rate: 1614 days to 1,000 subscribers, 101709 days to 4,000 hours
 
-    best     359 views   14s watched  You Think You Are Anti-Social When You Are Drained 🔋
-    worst      0 views    0s watched  Your Skin Has No Wetness Sensors 💧
+    best     396 views   11s watched  Missing Someone Isn't Love Returning
+    worst      0 views    0s watched  Forgetting In A Room Isn't Failure
 
 ## FaRu Fact
 
-    CURRENT SUBSCRIBERS            46
-    GAINED - LAST 7 DAYS           7
-    LOST   - LAST 7 DAYS           3
-    NET    - LAST 7 DAYS           +4
-    GAINED - LAST 28 DAYS          17
+    CURRENT SUBSCRIBERS            45
+    GAINED - LAST 7 DAYS           9
+    LOST   - LAST 7 DAYS           2
+    NET    - LAST 7 DAYS           +7
+    GAINED - LAST 28 DAYS          19
     LOST   - LAST 28 DAYS          4
-    NET    - LAST 28 DAYS          +13
-    subscribers              46 / 1,000        gap 954
-    subscribers            46 / 500        gap 454
+    NET    - LAST 28 DAYS          +15
+    subscribers              45 / 1,000        gap 955
+    subscribers            45 / 500        gap 455
     watch hours          12.1 / 3000       gap 2987.9   long-form only
     watch hours (365d)       12.1 / 4,000      gap 3987.9   long-form only
-    Shorts views (90d)        28030 / 10,000,000  gap 9971970
-    at the last 28 days' rate: 2055 days to 1,000 subscribers, 62034 days to 4,000 hours
+    Shorts views (90d)        29853 / 10,000,000  gap 9970147
+    at the last 28 days' rate: 1783 days to 1,000 subscribers, 62034 days to 4,000 hours
 
-    best     923 views   26s watched  Rubik's Cubes Have 43 Quintillion Combinations 🧩
-    worst      0 views    0s watched  Do your eyes see the world upside down?
+    best     860 views   13s watched  Did T-Rex live closer to humans than to Stegosaurus?
+    worst      0 views    0s watched  Your House Smells Different When It Rains! 🌧️
