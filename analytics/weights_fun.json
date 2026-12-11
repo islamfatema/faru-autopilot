@@ -1,19 +1,24 @@
 {
  "key": "fun",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
-  "animals"
+  "animals",
+  "anatomy"
  ],
  "avoid_tags": [
-  "diet"
+  "diet",
+  "everyday"
  ],
  "prefer_title_shapes": [
   "correction"
  ],
- "prefer_length": [],
+ "prefer_length": [
+  "36-60s"
+ ],
  "prefer_hours_utc": [
   "08",
+  "11",
   "21"
  ],
  "recovery_mode": false,
