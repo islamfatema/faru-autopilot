@@ -67,16 +67,64 @@ def norm(t):
     return " ".join(re.sub(r"[^a-z0-9 ]+", " ", t).split())
 
 
-def groups(key):
-    """{normalised title: [(views, video_id, title, privacy_unknown)]} for every
+def from_channel(token):
+    """Every public upload, read from the channel itself.
+
+    The analytics file only exists for the three channels the collector
+    knows about, so a newer channel could not be deduplicated at all - and
+    LuluLand Baby, four days old, had forty-two duplicate uploads sitting
+    public because of it. Reading the channel works for any channel,
+    including one added tomorrow.
+    """
+    def get(path):
+        req = urllib.request.Request(
+            "%s/%s" % (API, path), headers={"Authorization": "Bearer " + token})
+        with _open(req) as r:
+            return json.loads(r.read())
+    ch = get("channels?part=contentDetails&mine=true")
+    up = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, page = [], None
+    while True:
+        u = "playlistItems?part=contentDetails&maxResults=50&playlistId=" + up
+        if page:
+            u += "&pageToken=" + page
+        j = get(u)
+        ids += [i["contentDetails"]["videoId"] for i in j.get("items", [])]
+        page = j.get("nextPageToken")
+        if not page:
+            break
+    out = {}
+    for i in range(0, len(ids), 50):
+        j = get("videos?part=snippet,statistics,status&id=" + ",".join(ids[i:i + 50]))
+        for v in j.get("items", []):
+            if v.get("status", {}).get("privacyStatus") != "public":
+                continue
+            out[v["id"]] = {
+                "title": v["snippet"]["title"],
+                "published": v["snippet"]["publishedAt"],
+                "views": int(v.get("statistics", {}).get("viewCount") or 0)}
+    return out
+
+
+def groups(key, token=None):
+    """{normalised title: [(views, video_id, title, published)]} for every
     title this channel uploaded more than once, newest copy last."""
     p = os.path.join(ROOT, "analytics", "videos_%s.json" % key)
-    vids = json.load(io.open(p, encoding="utf-8"))["videos"]
+    if os.path.exists(p):
+        vids = json.load(io.open(p, encoding="utf-8"))["videos"]
+        rows = [((v.get("snapshots") or [{}])[-1].get("views") or 0, vid,
+                 v["title"], v["published"][:10]) for vid, v in vids.items()]
+    else:
+        if not token:
+            raise SystemExit("no analytics file for %r and no token to read "
+                             "the channel with" % key)
+        print("no analytics file for %r - reading the channel instead" % key,
+              flush=True)
+        rows = [(v["views"], vid, v["title"], v["published"][:10])
+                for vid, v in from_channel(token).items()]
     by = {}
-    for vid, v in vids.items():
-        last = (v.get("snapshots") or [{}])[-1]
-        by.setdefault(norm(v["title"]), []).append(
-            (last.get("views") or 0, vid, v["title"], v["published"][:10]))
+    for views, vid, title, pub in rows:
+        by.setdefault(norm(title), []).append((views, vid, title, pub))
     return {k: sorted(g, reverse=True) for k, g in by.items() if len(g) > 1}
 
 
@@ -97,7 +145,10 @@ def main():
     ap.add_argument("--apply", action="store_true")
     a = ap.parse_args()
 
-    dup = groups(a.key)
+    # The token is needed before the grouping now: a channel with no
+    # analytics file is read from YouTube directly.
+    token = access_token()
+    dup = groups(a.key, token)
     if not dup:
         print("%s: no duplicate titles" % a.key)
         return 0

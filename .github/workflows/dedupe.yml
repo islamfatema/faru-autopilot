@@ -37,7 +37,11 @@ jobs:
       # racing pushes to the same branch rebase over each other.
       max-parallel: 1
       matrix:
-        channel: [history, fun, us]
+        # LuluLand Baby is in the list now. It was not, so its
+        # forty-two duplicate uploads sat public for four days -
+        # a new channel is exactly where a duplicate loop does
+        # the most damage, because it is all there is to see.
+        channel: [history, fun, us, baby]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,7 +55,9 @@ jobs:
                 && secrets.YT_REFRESH_TOKEN_MANAGE_HISTORY
                 || (matrix.channel == 'us'
                     && secrets.YT_REFRESH_TOKEN_MANAGE_US
-                    || secrets.YT_REFRESH_TOKEN_MANAGE) }}
+                    || (matrix.channel == 'baby'
+                        && secrets.YT_REFRESH_TOKEN_BABY
+                        || secrets.YT_REFRESH_TOKEN_MANAGE)) }}
         run: |
           APPLY="--apply"
           if [ "${{ github.event.inputs.apply }}" = "false" ]; then APPLY=""; fi
