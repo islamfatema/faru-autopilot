@@ -1049,6 +1049,47 @@ def ask_on_upload(vid, phrases):
 _CAPTIONED = []
 
 
+
+# The name on a Short's cover, and the token the cover upload uses.
+SHORT_BRAND = "HISTORY THAT EXPLAINS THE WORLD"
+TOKEN_ENV = "YT_REFRESH_TOKEN_HISTORY"
+def set_short_cover(vid, title, first_frame=None):
+    """Give the Short a cover for the channel grid.
+
+    The feed shows a Short's first frame, which is fine. The GRID - what
+    somebody sees when they arrive at the channel - shows a frame YouTube
+    picks, and on these videos it picks the middle: covers reading "in the
+    nineteenth century." in lower case, and one with two captions ghosted
+    over each other from a crossfade. Thirty of those in a grid reads as a
+    fault, not a library.
+
+    A failure here is never allowed to fail the upload: the video is up and
+    a plain cover is a smaller problem than a crashed run.
+    """
+    try:
+        sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+        import short_cover
+        cov = os.path.join(WORK, "cover.jpg")
+        short_cover.build(title, cov, brand=SHORT_BRAND, image=first_frame)
+        tok = yt_access_token(os.environ.get("YT_REFRESH_TOKEN_CAPTIONS")
+                              or os.environ.get(TOKEN_ENV) or "")
+        blob = open(cov, "rb").read()
+        req = urllib.request.Request(
+            "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+            "?videoId=" + vid + "&uploadType=media",
+            data=blob, method="POST",
+            headers={"Authorization": "Bearer " + tok,
+                     "Content-Type": "image/jpeg",
+                     "Content-Length": str(len(blob))})
+        with _open(req, 180) as r:
+            r.read()
+        print("  cover set", flush=True)
+        return True
+    except Exception as e:
+        print("  cover not set (%s)" % str(e)[:110], flush=True)
+        return False
+
+
 def upload_captions(vid):
     """Attach the real subtitles. Needs a token carrying force-ssl.
 
@@ -1892,6 +1933,7 @@ def main():
                 print("DRY_RUN - built only:", mp4, flush=True); continue
             vid = yt_upload(mp4, meta)
             upload_captions(vid)
+            set_short_cover(vid, meta.get("title", ""))
             # Which half of the subscribe-placement test this one was in. The
             # rotation index is not recoverable from the video afterwards, so
             # if it is not written down here the test cannot be read at all.
