@@ -22,6 +22,7 @@ import io
 import json
 import os
 import random
+import re
 import subprocess
 import sys
 import time
@@ -95,6 +96,57 @@ def save_ledger(d):
         json.dumps(d, ensure_ascii=False, indent=1))
 
 
+def done_from_channel(tok):
+    """Which (topic, variant) pairs are already on the channel, read from
+    the channel itself.
+
+    The ledger is a JSON file committed back by the posting job, and of the
+    first fifty runs only twenty-six managed to push it - the rest lost the
+    race against the other channels' commits. A run that starts from a stale
+    ledger thinks nothing has been made, so it makes the FIRST combo again:
+    twenty-one copies of the same animals video, and twenty Shorts all
+    called "What does it say?".
+
+    So the ledger stops being the source of truth. Every video carries its
+    combo in the last line of its description - [lululand:animals:0] - and
+    this reads them back. A git push that fails now costs nothing.
+    """
+    out = set()
+    try:
+        ch = json.loads(_api("channels?part=contentDetails&mine=true", tok))
+        up = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        ids, page = [], None
+        while True:
+            u = "playlistItems?part=contentDetails&maxResults=50&playlistId=" + up
+            if page:
+                u += "&pageToken=" + page
+            j = json.loads(_api(u, tok))
+            ids += [i["contentDetails"]["videoId"] for i in j.get("items", [])]
+            page = j.get("nextPageToken")
+            if not page:
+                break
+        for i in range(0, len(ids), 50):
+            j = json.loads(_api("videos?part=snippet&id=" + ",".join(ids[i:i + 50]), tok))
+            for v in j.get("items", []):
+                m = re.search(r"\[lululand:([a-z]+):(\d+)\]",
+                              v["snippet"].get("description") or "")
+                if m:
+                    out.add((m.group(1), int(m.group(2))))
+    except Exception as e:
+        print("could not read the channel (%s) - falling back to the ledger"
+              % str(e)[:90], flush=True)
+        return None
+    return out
+
+
+def _api(path, tok):
+    req = urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/" + path,
+        headers={"Authorization": "Bearer " + tok})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        return r.read().decode("utf-8")
+
+
 def next_job():
     """The next (topic, variant) nobody has published yet.
 
@@ -106,6 +158,15 @@ def next_job():
     """
     d = ledger()
     done = set(tuple(x) for x in d.get("done", []))
+    # The channel is authoritative; the ledger only fills in when it cannot
+    # be read. The other way round is what produced twenty-one copies.
+    try:
+        live = done_from_channel(access_token())
+    except Exception:
+        live = None
+    if live is not None:
+        done |= live
+        print("on the channel already: %d combos" % len(live), flush=True)
     topics = sorted(L.TOPICS)
     combos = [(t, vi) for vi in range(len(VARIANTS)) for t in topics]
     for c in combos:
@@ -164,12 +225,24 @@ def published_today(led):
                if str(v.get("at", "")).startswith(today))
 
 
+# One title per ITEM, not one per topic. Twenty Shorts went up all called
+# "What does it say? #shorts" - identical titles on a channel page read as
+# a broken upload loop, and nothing in them says what the video is about.
 SHORT_TITLES = {
-    "colours": "What colour is this? #shorts",
-    "numbers": "Can you count them? #shorts",
-    "animals": "What does it say? #shorts",
-    "shapes": "What shape is this? #shorts",
+    "colours": "What colour is %s? | Learn Colors for Babies #shorts",
+    "numbers": "Can you count to %s? | Counting for Toddlers #shorts",
+    "animals": "What sound does the %s make? | Animal Sounds #shorts",
+    "shapes": "What shape is a %s? | Learn Shapes for Babies #shorts",
 }
+
+
+def short_title(topic, item):
+    """The title names the thing in the video."""
+    word = (item[0] if item else "").title()
+    tmpl = SHORT_TITLES.get(topic)
+    if not tmpl or not word:
+        return "Learn with LuluLand Baby #shorts"
+    return (tmpl % word)[:95]
 
 
 def one_short(topic, which, led, dry):
@@ -179,7 +252,7 @@ def one_short(topic, which, led, dry):
     print("short: %s item %d" % (topic, which), flush=True)
     out = os.path.join(HERE, "_short.mp4")
     path, item = L.build_short(topic, out, engine="edge", which=which)
-    title = SHORT_TITLES.get(topic, "Learn with LuluLand Baby #shorts")
+    title = short_title(topic, item)
     desc = ("%s\n\n"
             "Full lesson on the channel - colours, counting, shapes and "
             "animal sounds for babies and toddlers.\n\n"
@@ -225,7 +298,8 @@ def one(topic, vi, led, dry):
 
     n = len([x for x in led.get("done", []) if x and x[0] == topic])
     title = "%s | LuluLand Baby" % TITLES[topic][n % len(TITLES[topic])]
-    desc = DESC % {"title": title.split(" |")[0], "what": WHAT[topic]}
+    desc = (DESC % {"title": title.split(" |")[0], "what": WHAT[topic]}
+            + "\n[lululand:%s:%d]\n" % (topic, vi))
 
     if dry:
         print("DRY RUN - built only: %s" % out)
