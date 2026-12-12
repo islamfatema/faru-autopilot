@@ -1,22 +1,32 @@
 {
  "channel": "Rise With Fate",
- "start": "2026-11-13",
- "end": "2026-12-10",
+ "start": "2026-11-14",
+ "end": "2026-12-11",
  "channel_totals": {
-  "views": 15189,
-  "estimatedMinutesWatched": 1166,
-  "averageViewDuration": 16,
-  "averageViewPercentage": 64.78,
-  "subscribersGained": 20,
-  "subscribersLost": 6,
-  "likes": 287,
-  "comments": 155,
-  "shares": 17
+  "views": 15981,
+  "estimatedMinutesWatched": 1125,
+  "averageViewDuration": 15,
+  "averageViewPercentage": 58.97,
+  "subscribersGained": 18,
+  "subscribersLost": 5,
+  "likes": 290,
+  "comments": 162,
+  "shares": 14
  },
  "impressions": 0,
  "ctr": 0,
- "subs_per_1k": 1.32,
+ "subs_per_1k": 1.13,
  "videos": [
+  {
+   "id": "DPP02L4fGL0",
+   "title": "Is Mouth Breathing Keeping You Anxious? #health #mindset #focus",
+   "views": 933,
+   "pct_viewed": 97.09,
+   "avg_duration": 24,
+   "subs_gained": 0,
+   "subs_per_1k": 0.0,
+   "minutes_watched": 76
+  },
   {
    "id": "n_I0xmmIFV8",
    "title": "Is It Too Late To Say Sorry? It's For You. #peace #growth #release",
@@ -26,16 +36,6 @@
    "subs_gained": 1,
    "subs_per_1k": 2.0,
    "minutes_watched": 43
-  },
-  {
-   "id": "mURVqZKp3hg",
-   "title": "Holding In Tears Increases Your Stress \ud83c\udf27\ufe0f #health #mindfulness #courage",
-   "views": 494,
-   "pct_viewed": 161.01,
-   "avg_duration": 43,
-   "subs_gained": 3,
-   "subs_per_1k": 6.07,
-   "minutes_watched": 123
   },
   {
    "id": "uVX-1Iv5C1c",
@@ -76,6 +76,16 @@
    "subs_gained": 0,
    "subs_per_1k": 0.0,
    "minutes_watched": 28
+  },
+  {
+   "id": "mURVqZKp3hg",
+   "title": "Holding In Tears Increases Your Stress \ud83c\udf27\ufe0f #health #mindfulness #courage",
+   "views": 334,
+   "pct_viewed": 51.2,
+   "avg_duration": 13,
+   "subs_gained": 0,
+   "subs_per_1k": 0.0,
+   "minutes_watched": 29
   },
   {
    "id": "IKfYL4GBTY8",
@@ -126,16 +136,6 @@
    "subs_gained": 0,
    "subs_per_1k": 0.0,
    "minutes_watched": 12
-  },
-  {
-   "id": "5mvnSgE7Dv0",
-   "title": "Why Do I Keep Dropping The Ball? You Fear The Catch. #courage #success #mindset",
-   "views": 228,
-   "pct_viewed": 59.31999999999999,
-   "avg_duration": 14,
-   "subs_gained": 0,
-   "subs_per_1k": 0.0,
-   "minutes_watched": 16
   }
  ]
 }
