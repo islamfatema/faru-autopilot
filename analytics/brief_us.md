@@ -1,12 +1,12 @@
 # What the numbers say about Rise With Fate
 
-Measured on 2026-12-11 from 153 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
+Measured on 2026-12-12 from 161 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
 
-    median views per Short      71
-    median percent viewed       56.0
-    median subscribers per 1k   1.7
-    median comments per 1k      14.38
-    median shares per 1k        1.06
+    median views per Short      67
+    median percent viewed       55.6
+    median subscribers per 1k   1.58
+    median comments per 1k      14.93
+    median shares per 1k        1.01
 
 ## The one thing to fix now: weak hook
 
@@ -14,43 +14,47 @@ Open on the strangest thing in the video. The first caption is the claim itself 
 
 ## More of this - it is beating the channel median
 
-- hour_utc **11** (4 videos): views 175.5 vs 71 median, subs/1k 4.22 vs 1.7
-- tag **connection** (13 videos): views 157 vs 71 median
-- tag **emotion** (6 videos): views 116.5 vs 71 median
-- tag **healing** (14 videos): views 115.5 vs 71 median
-- tag **comfort** (3 videos): views 105 vs 71 median
-- tag **biology** (7 videos): views 104 vs 71 median
-- title **question** (45 videos): views 96 vs 71 median
-- hour_utc **01** (13 videos): views 80 vs 71 median, subs/1k 4.98 vs 1.7
+- hour_utc **11** (4 videos): views 175.5 vs 67 median, subs/1k 4.22 vs 1.58
+- tag **connection** (14 videos): views 134.5 vs 67 median
+- tag **comfort** (3 videos): views 105 vs 67 median
+- tag **biology** (7 videos): views 104 vs 67 median
+- tag **healing** (16 videos): views 104.0 vs 67 median
+- tag **communication** (5 videos): views 85 vs 67 median, subs/1k 2.35 vs 1.58
+- hour_utc **10** (6 videos): views 77.5 vs 67 median, subs/1k 2.87 vs 1.58
 
 ## Stop making this - it has already been tested and lost
 
-- length **36-60s** (4 videos): views 24.0 vs 71 median, 2 of 4 diagnosed as failures
-- hour_utc **16** (3 videos): views 32 vs 71 median, 2 of 3 diagnosed as failures
-- hour_utc **14** (3 videos): views 37 vs 71 median, 2 of 3 diagnosed as failures
-- hour_utc **17** (4 videos): views 39.0 vs 71 median, 2 of 4 diagnosed as failures
-- tag **consistency** (4 videos): views 41.0 vs 71 median, 2 of 4 diagnosed as failures
+- length **36-60s** (4 videos): views 24.0 vs 67 median, 2 of 4 diagnosed as failures
+- hour_utc **16** (3 videos): views 32 vs 67 median, 2 of 3 diagnosed as failures
+- tag **creativity** (3 videos): views 33 vs 67 median, 2 of 3 diagnosed as failures
+- title **comparison** (3 videos): views 33 vs 67 median, 3 of 3 diagnosed as failures
+- hour_utc **14** (3 videos): views 37 vs 67 median, 2 of 3 diagnosed as failures
+- hour_utc **17** (4 videos): views 39.0 vs 67 median, 2 of 4 diagnosed as failures
+
+## RECOVERY MODE
+
+Recent uploads are doing materially worse than this channel's own earlier normal. Do not produce more of the same shape. Write the next batch changing the weakest variable named above - a different subject family, a different opening, a different length - and keep the batch small enough to read the result within a week.
 
 ## What won, and what to build from it
 
+- **Is Mouth Breathing Keeping You Anxious? #health #mindset #focus** - views 933 - above this channel's best fifth (148); 97% viewed vs 56% median
+- **What Do People Who Are Blind See? It's Not Darkness. #perception #trut** - 132% viewed vs 56% median
 - **Your Brain Ignores Your Nose Completely 👃 #biology #truth #shorts** - 73% viewed vs 56% median
-- **How To Stop Scrolling When You Are Bored** - views 190 - above this channel's best fifth (148)
-- **Your Emotional Reaction Is Protection #mindset #courage #selfcontrol** - views 183 - above this channel's best fifth (148); 5.5 subs/1k vs 1.7 median
+- **How To Stop Scrolling When You Are Bored** - views 185 - above this channel's best fifth (148)
+- **Your Emotional Reaction Is Protection #mindset #courage #selfcontrol** - views 183 - above this channel's best fifth (148); 5.5 subs/1k vs 1.6 median
 - **Your Rumination Is Stuck On Unsolvable Pasts.** - 82% viewed vs 56% median
-- **Your Self-Sabotage Is Just Your Brain Protecting You** - 71% viewed vs 56% median
-- **Why Your Foot Falls Asleep So Fast 💤 #biology #truth #shorts** - views 187 - above this channel's best fifth (148)
 
 Scale the principle, not the video: the same shape and length on a new subject in the same family, and a long-form on the subject that won.
 
 
 ## Build from these - they already beat this channel
 
+- **Is Mouth Breathing Keeping You Anxious? #health #mindset #focus** (933 views): views 933 - above this channel's best fifth (148); 97% viewed vs 56% median
+  - a second Short in the same shape on a neighbouring subject to 'mouth breathing keeping' - what someone who watched this would want next, not this one reworded
+  - queue a documentary about mouth breathing keeping - this Short is the cheapest test a twelve-minute idea can get, and it passed
 - **Is It Too Late To Say Sorry? It's For You. #peace #growth #release** (500 views): views 500 - above this channel's best fifth (148); 70% viewed vs 56% median
   - a second Short in the same shape on a neighbouring subject to 'too late say' - what someone who watched this would want next, not this one reworded
   - queue a documentary about too late say - this Short is the cheapest test a twelve-minute idea can get, and it passed
-- **Holding In Tears Increases Your Stress 🌧️ #health #mindfulness #courag** (494 views): views 494 - above this channel's best fifth (148); 6.1 subs/1k vs 1.7 median; 161% viewed vs 56% median
-  - a second Short in the same shape on a neighbouring subject to 'holding tears increases' - what someone who watched this would want next, not this one reworded
-  - queue a documentary about holding tears increases - this Short is the cheapest test a twelve-minute idea can get, and it passed
 - **How To Stop Catastrophizing? It's Your Protection. #mindset #clarity #** (468 views): views 468 - above this channel's best fifth (148)
   - a second Short in the same shape on a neighbouring subject to 'stop catastrophizing protection' - what someone who watched this would want next, not this one reworded
   - queue a documentary about stop catastrophizing protection - this Short is the cheapest test a twelve-minute idea can get, and it passed
