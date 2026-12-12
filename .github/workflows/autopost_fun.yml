@@ -74,7 +74,12 @@ on:
       count:
         description: "How many fact Shorts to make/upload"
         required: false
-        default: "2"
+        # No default. A default here is a value, and a value makes
+        # `github.event.inputs.count || ...` truthy on EVERY manual
+        # run - so the day-full guard was bypassed every time and the
+        # run published past the ten the quota allows. Leave it empty
+        # and a manual run follows the catch-up like a scheduled one;
+        # type a number only when you mean to override it.
       dry_run:
         description: "Build only, do not upload"
         required: false
