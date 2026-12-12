@@ -19,6 +19,15 @@ Usage: python docgen2.py <storyboard.json>   ->  _work2/final_doc.mp4
 import io, os, sys, json, subprocess, asyncio, time, random, math, textwrap
 import urllib.request, urllib.parse, shutil
 
+# The channel this file belongs to. It was "HISTORY THAT EXPLAINS THE
+# WORLD" in all three copies, because these folders were copied from
+# History's and the string was never changed - so every long-form video
+# Rise With Fate and FaRu Fact have ever published carries another
+# channel's name across the bottom of its thumbnail and on its title
+# card. Fatema found it in a screenshot of her own channel.
+BRAND = "RISE WITH FATE"
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "..", "assets")
 WORK = os.path.join(HERE, "_work2"); os.makedirs(WORK, exist_ok=True)
@@ -738,7 +747,7 @@ def main():
     # percent viewed, which is people leaving during an intro that has not yet
     # told them anything.
     COLD_OPEN_SHOTS = 2
-    title_card = build_title(doc["title"], doc.get("subtitle", "HISTORY THAT EXPLAINS THE WORLD"))
+    title_card = build_title(doc["title"], doc.get("subtitle", BRAND))
     clips = []
     for i, s in enumerate(shots):
         t = s["type"]; d = s["_dur"]

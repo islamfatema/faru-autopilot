@@ -5,6 +5,15 @@ import sys, os, json, urllib.request, urllib.parse, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np
 
+# The channel this file belongs to. It was "HISTORY THAT EXPLAINS THE
+# WORLD" in all three copies, because these folders were copied from
+# History's and the string was never changed - so every long-form video
+# Rise With Fate and FaRu Fact have ever published carries another
+# channel's name across the bottom of its thumbnail and on its title
+# card. Fatema found it in a screenshot of her own channel.
+BRAND = "RISE WITH FATE"
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "..", "assets")
 FONT = os.path.join(ASSETS, "Anton-Regular.ttf")
@@ -110,7 +119,7 @@ def build(img_prompt, line1, line2, out, badge=None, real=None):
     d = ImageDraw.Draw(base)
     # brand bar
     d.rectangle([0, H-56, W, H], fill=(200,162,75))
-    d.text((W//2, H-28), "HISTORY THAT EXPLAINS THE WORLD",
+    d.text((W//2, H-28), BRAND,
            font=ImageFont.truetype(FONT, 30), fill=(14,22,36), anchor="mm")
     # big words
     gradient_text(base, W//2, H-235, line1.upper(), 118)
