@@ -1,12 +1,12 @@
 # What the numbers say about History That Explains the World
 
-Measured on 2026-12-12 from 184 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
+Measured on 2026-12-12 from 189 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
 
-    median views per Short      107
-    median percent viewed       53.3
-    median subscribers per 1k   0.54
-    median comments per 1k      10.22
-    median shares per 1k        0.4
+    median views per Short      106.5
+    median percent viewed       53.45
+    median subscribers per 1k   0.53
+    median comments per 1k      10.08
+    median shares per 1k        0.38
 
 ## The one thing to fix now: weak subscribe
 
@@ -14,34 +14,34 @@ Every script ends by naming the next episode in the series and what it is about.
 
 ## More of this - it is beating the channel median
 
-- tag **christianity** (4 videos): views 324.0 vs 100.5 median
-- tag **armor** (3 videos): views 292 vs 100.5 median
-- hour_utc **22** (7 videos): views 225 vs 100.5 median, subs/1k 1.48 vs 0.52
-- tag **fitness** (4 videos): views 223.5 vs 100.5 median, subs/1k 1.57 vs 0.52
-- tag **army** (6 videos): views 212.0 vs 100.5 median
-- title **correction** (15 videos): views 169 vs 100.5 median, subs/1k 1.05 vs 0.52
-- title **comparison** (11 videos): views 163 vs 100.5 median
-- tag **ancient** (75 videos): views 156 vs 100.5 median, subs/1k 1.04 vs 0.52
+- tag **christianity** (4 videos): views 324.0 vs 101 median
+- tag **armor** (3 videos): views 292 vs 101 median
+- hour_utc **22** (7 videos): views 225 vs 101 median, subs/1k 1.48 vs 0.51
+- tag **fitness** (4 videos): views 224.5 vs 101 median, subs/1k 1.56 vs 0.51
+- title **correction** (15 videos): views 169 vs 101 median, subs/1k 1.05 vs 0.51
+- title **comparison** (11 videos): views 163 vs 101 median
+- tag **ancient** (77 videos): views 156 vs 101 median, subs/1k 1.01 vs 0.51
+- tag **empire** (19 videos): views 153 vs 101 median
 
 ## Stop making this - it has already been tested and lost
 
-- length **long >10m** (4 videos): views 24.5 vs 100.5 median, 3 of 4 diagnosed as failures
-- tag **finance** (4 videos): views 24.5 vs 100.5 median, 3 of 4 diagnosed as failures
-- tag **hyperinflation** (4 videos): views 24.5 vs 100.5 median, 3 of 4 diagnosed as failures
-- tag **inflation** (4 videos): views 24.5 vs 100.5 median, 3 of 4 diagnosed as failures
-- hour_utc **20** (5 videos): views 27 vs 100.5 median, 3 of 5 diagnosed as failures
-- tag **europe** (3 videos): views 30 vs 100.5 median, 3 of 3 diagnosed as failures
-- length **36-60s** (10 videos): views 30.5 vs 100.5 median, 5 of 10 diagnosed as failures
-- tag **economics** (6 videos): views 32.0 vs 100.5 median, 4 of 6 diagnosed as failures
+- length **long >10m** (4 videos): views 24.5 vs 101 median, 3 of 4 diagnosed as failures
+- tag **finance** (4 videos): views 24.5 vs 101 median, 3 of 4 diagnosed as failures
+- tag **hyperinflation** (4 videos): views 24.5 vs 101 median, 3 of 4 diagnosed as failures
+- tag **inflation** (4 videos): views 24.5 vs 101 median, 3 of 4 diagnosed as failures
+- hour_utc **20** (5 videos): views 27 vs 101 median, 4 of 5 diagnosed as failures
+- tag **europe** (3 videos): views 30 vs 101 median, 3 of 3 diagnosed as failures
+- tag **economics** (6 videos): views 32.0 vs 101 median, 4 of 6 diagnosed as failures
+- hour_utc **18** (4 videos): views 47.5 vs 101 median, 2 of 4 diagnosed as failures
 
 ## What won, and what to build from it
 
-- **Ancient Romans Used Dumbbells Before Modern Gyms 🏋️ #history #rome #fi** - 6.3 subs/1k vs 0.5 median; 84% viewed vs 53% median
-- **Roman Soldiers Trained With 6 Pound Wooden Swords ⚔️ #history #rome #f** - views 310 - above this channel's best fifth (237); 70% viewed vs 53% median
+- **Ancient Romans Kept Poisonous Snakes Inside Their Gardens 🐍 #history #** - 175% viewed vs 53% median
+- **Ancient Romans Drank Wine Infused With Sea Water 🍷 #history #rome #foo** - 68% viewed vs 53% median
+- **Ancient Romans Used Dumbbells Before Modern Gyms 🏋️ #history #rome #fi** - 6.2 subs/1k vs 0.5 median; 82% viewed vs 53% median
+- **Roman Soldiers Trained With 6 Pound Wooden Swords ⚔️ #history #rome #f** - views 336 - above this channel's best fifth (237); 68% viewed vs 53% median
 - **The Literal Bug That Changed Tech History 🪲 #history #technology #shor** - 107% viewed vs 53% median
 - **Ancient Romans Used Iron Padlocks as Finger Rings 🔒 #history #rome #fa** - 5.1 subs/1k vs 0.5 median; 97% viewed vs 53% median
-- **Ancient Romans Wore Fake Hair Made From Enemy Captives 💇 #history #rom** - views 451 - above this channel's best fifth (237)
-- **Ancient Romans Wore Iron Keys on Their Fingers 💍 #history #rome #fashi** - 6.3 subs/1k vs 0.5 median; 73% viewed vs 53% median
 
 Scale the principle, not the video: the same shape and length on a new subject in the same family, and a long-form on the subject that won.
 

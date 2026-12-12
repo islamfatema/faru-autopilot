@@ -5,16 +5,16 @@ Checked 2026-12-12 against the thresholds on YouTube's own eligibility pages.
 ## Fan funding (expanded YPP)
 
     no   subscribers                  156 / 500      
-    no   long-form watch hours      24.0 / 3000       (365 days, Shorts excluded)
-    no   or Shorts views             39356 / 3000000    (90 days, PUBLIC views)
+    no   long-form watch hours      23.8 / 3000       (365 days, Shorts excluded)
+    no   or Shorts views             39600 / 3000000    (90 days, PUBLIC views)
          the threshold counts ENGAGED views, which measured about a quarter of that
-    MET  public uploads               605 / 3          (90 days)
+    MET  public uploads               617 / 3          (90 days)
 
 ## Ad revenue (full YPP)
 
     no   subscribers                  156 / 1000     
-    no   long-form watch hours      24.0 / 4000       (365 days, Shorts excluded)
-    no   or Shorts views             39356 / 10000000   (90 days, PUBLIC views)
+    no   long-form watch hours      23.8 / 4000       (365 days, Shorts excluded)
+    no   or Shorts views             39600 / 10000000   (90 days, PUBLIC views)
          the threshold counts ENGAGED views, which measured about a quarter of that
 
 ## Settings, which are true or false today

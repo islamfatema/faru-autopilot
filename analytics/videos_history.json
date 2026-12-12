@@ -3370,8 +3370,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 188,
-     "avg_pct": 47.6,
+     "avd_s": 186,
+     "avg_pct": 47.0,
      "comments": 0,
      "ctr": null,
      "date": "2026-12-12",
@@ -3383,16 +3383,16 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 12
+      "UNSUBSCRIBED": 13
      },
      "traffic": {
       "NO_LINK_OTHER": 1,
       "RELATED_VIDEO": 1,
-      "YT_SEARCH": 10
+      "YT_SEARCH": 11
      },
-     "views": 12,
-     "views_total": 13,
-     "watch_minutes": 25.0,
+     "views": 13,
+     "views_total": 15,
+     "watch_minutes": 28.0,
      "window_days": 28
     }
    ],
@@ -6503,7 +6503,7 @@
       "YT_OTHER_PAGE": 1,
       "YT_SEARCH": 4
      },
-     "views": 38,
+     "views": 36,
      "views_total": 36,
      "watch_minutes": 6.0,
      "window_days": 28
@@ -11746,8 +11746,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 11,
-     "avg_pct": 54.4,
+     "avd_s": 12,
+     "avg_pct": 55.4,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -11760,17 +11760,18 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 79
+      "UNSUBSCRIBED": 82
      },
      "traffic": {
+      "EXT_URL": 2,
       "NO_LINK_OTHER": 0,
       "SHORTS": 66,
       "YT_OTHER_PAGE": 3,
-      "YT_SEARCH": 11
+      "YT_SEARCH": 12
      },
-     "views": 80,
+     "views": 83,
      "views_total": 84,
-     "watch_minutes": 3.0,
+     "watch_minutes": 4.0,
      "window_days": 28
     }
    ],
@@ -13259,7 +13260,33 @@
    "duration_s": 42,
    "kind": "short",
    "published": "2026-12-11T00:59:32Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 17,
+     "avg_pct": 41.3,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 12
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 12
+     },
+     "views": 12,
+     "views_total": 13,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancienthistory",
     "clothing",
@@ -14648,7 +14675,7 @@
       "YT_CHANNEL": 1,
       "YT_SEARCH": 1
      },
-     "views": 31,
+     "views": 29,
      "views_total": 29,
      "watch_minutes": 1.0,
      "window_days": 28
@@ -14756,7 +14783,7 @@
       "YT_OTHER_PAGE": 1,
       "YT_SEARCH": 2
      },
-     "views": 186,
+     "views": 178,
      "views_total": 178,
      "watch_minutes": 12.0,
      "window_days": 28
@@ -28434,13 +28461,13 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 99
+      "UNSUBSCRIBED": 98
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 83,
       "YT_OTHER_PAGE": 2,
-      "YT_SEARCH": 14
+      "YT_SEARCH": 13
      },
      "views": 99,
      "views_total": 98,
@@ -29939,29 +29966,29 @@
     },
     {
      "avd_s": 14,
-     "avg_pct": 61.6,
+     "avg_pct": 62.5,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
      "first3_ratio": null,
      "impressions": null,
-     "likes": 3,
+     "likes": 4,
      "playlist_adds": 0,
      "shares": 0,
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 216
+      "UNSUBSCRIBED": 242
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 208,
+      "SHORTS": 234,
       "YT_OTHER_PAGE": 2,
       "YT_SEARCH": 6
      },
-     "views": 216,
-     "views_total": 244,
-     "watch_minutes": 16.0,
+     "views": 247,
+     "views_total": 245,
+     "watch_minutes": 19.0,
      "window_days": 28
     }
    ],
@@ -31710,15 +31737,15 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 133
+      "UNSUBSCRIBED": 134
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 126,
       "YT_OTHER_PAGE": 0,
-      "YT_SEARCH": 7
+      "YT_SEARCH": 8
      },
-     "views": 133,
+     "views": 134,
      "views_total": 132,
      "watch_minutes": 20.0,
      "window_days": 28
@@ -56120,8 +56147,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 16,
-     "avg_pct": 69.7,
+     "avd_s": 15,
+     "avg_pct": 67.6,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -56133,15 +56160,15 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 310
+      "UNSUBSCRIBED": 333
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 299,
-      "YT_OTHER_PAGE": 4,
-      "YT_SEARCH": 7
+      "SHORTS": 318,
+      "YT_OTHER_PAGE": 3,
+      "YT_SEARCH": 12
      },
-     "views": 310,
+     "views": 336,
      "views_total": 335,
      "watch_minutes": 22.0,
      "window_days": 28
@@ -59097,12 +59124,12 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 1
+      "UNSUBSCRIBED": 2
      },
      "traffic": {
-      "YT_SEARCH": 1
+      "YT_SEARCH": 2
      },
-     "views": 1,
+     "views": 2,
      "views_total": 12,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -63805,15 +63832,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 157
+      "UNSUBSCRIBED": 158
      },
      "traffic": {
       "EXT_URL": 2,
       "NO_LINK_OTHER": 0,
       "SHORTS": 147,
-      "YT_SEARCH": 9
+      "YT_SEARCH": 10
      },
-     "views": 158,
+     "views": 159,
      "views_total": 159,
      "watch_minutes": 10.0,
      "window_days": 28
@@ -64657,7 +64684,33 @@
    "duration_s": 41,
    "kind": "short",
    "published": "2026-12-11T01:04:14Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 7,
+     "avg_pct": 19.1,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 19
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 19
+     },
+     "views": 19,
+     "views_total": 30,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancienthistory",
     "audio",
@@ -69876,7 +69929,7 @@
    "snapshots": [
     {
      "avd_s": 14,
-     "avg_pct": 63.8,
+     "avg_pct": 64.0,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -69888,16 +69941,16 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 1015
+      "UNSUBSCRIBED": 1019
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 987,
+      "SHORTS": 990,
       "YT_OTHER_PAGE": 20,
-      "YT_SEARCH": 8
+      "YT_SEARCH": 9
      },
-     "views": 1015,
-     "views_total": 1003,
+     "views": 1019,
+     "views_total": 1004,
      "watch_minutes": 81.0,
      "window_days": 28
     }
@@ -88881,29 +88934,30 @@
    "published": "2026-12-10T06:10:57Z",
    "snapshots": [
     {
-     "avd_s": 7,
-     "avg_pct": 16.0,
+     "avd_s": 19,
+     "avg_pct": 44.5,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
      "first3_ratio": null,
      "impressions": null,
-     "likes": 1,
+     "likes": 6,
      "playlist_adds": 1,
      "shares": 0,
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 2,
-      "UNSUBSCRIBED": 19
+      "UNSUBSCRIBED": 331
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 21
+      "SHORTS": 328,
+      "YT_SEARCH": 5
      },
-     "views": 21,
-     "views_total": 446,
-     "watch_minutes": 1.0,
+     "views": 333,
+     "views_total": 474,
+     "watch_minutes": 56.0,
      "window_days": 28
     }
    ],
@@ -94727,14 +94781,14 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 57
+      "UNSUBSCRIBED": 58
      },
      "traffic": {
       "SHORTS": 53,
       "YT_OTHER_PAGE": 1,
-      "YT_SEARCH": 4
+      "YT_SEARCH": 5
      },
-     "views": 58,
+     "views": 59,
      "views_total": 59,
      "watch_minutes": 2.0,
      "window_days": 28
@@ -99488,6 +99542,27 @@
    ],
    "title": "Vikings Never Wore Horned Helmets 🪖 #history #shorts"
   },
+  "9ghk7z7HHiE": {
+   "duration_s": 43,
+   "kind": "short",
+   "published": "2026-12-12T01:06:17Z",
+   "snapshots": [],
+   "tags": [
+    "ancienthistory",
+    "didyouknow",
+    "education",
+    "england",
+    "facts",
+    "food",
+    "history",
+    "historyfacts",
+    "invention",
+    "learn",
+    "nobility",
+    "origin"
+   ],
+   "title": "The Sandwich Was Invented By a Gambler 🥪 #history #food #invention"
+  },
   "9i8njxKzemI": {
    "duration_s": 28,
    "kind": "short",
@@ -102639,7 +102714,8 @@
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 3
+      "SHORTS": 3,
+      "YT_SEARCH": 0
      },
      "views": 3,
      "views_total": 3,
@@ -111816,27 +111892,28 @@
      "window_days": 28
     },
     {
-     "avd_s": 19,
-     "avg_pct": 63.5,
+     "avd_s": 20,
+     "avg_pct": 68.8,
      "comments": 0,
      "ctr": null,
      "date": "2026-12-12",
      "first3_ratio": null,
      "impressions": null,
-     "likes": 0,
+     "likes": 1,
      "playlist_adds": 0,
      "shares": 0,
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 7
+      "UNSUBSCRIBED": 8
      },
      "traffic": {
-      "YT_SEARCH": 7
+      "NO_LINK_OTHER": 0,
+      "YT_SEARCH": 8
      },
-     "views": 7,
+     "views": 8,
      "views_total": 173,
-     "watch_minutes": 1.0,
+     "watch_minutes": 2.0,
      "window_days": 28
     }
    ],
@@ -114218,8 +114295,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 17,
-     "avg_pct": 39.0,
+     "avd_s": 24,
+     "avg_pct": 54.1,
      "comments": 0,
      "ctr": null,
      "date": "2026-12-12",
@@ -114231,14 +114308,14 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 3
+      "UNSUBSCRIBED": 5
      },
      "traffic": {
-      "YT_SEARCH": 3
+      "YT_SEARCH": 5
      },
-     "views": 3,
+     "views": 5,
      "views_total": 24,
-     "watch_minutes": 0.0,
+     "watch_minutes": 1.0,
      "window_days": 28
     }
    ],
@@ -115338,8 +115415,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 19,
-     "avg_pct": 84.2,
+     "avd_s": 18,
+     "avg_pct": 82.4,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -115356,12 +115433,12 @@
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 150,
+      "SHORTS": 149,
       "YT_OTHER_PAGE": 2,
-      "YT_SEARCH": 7
+      "YT_SEARCH": 8
      },
-     "views": 159,
-     "views_total": 160,
+     "views": 160,
+     "views_total": 162,
      "watch_minutes": 12.0,
      "window_days": 28
     }
@@ -123361,7 +123438,7 @@
       "YT_SEARCH": 15
      },
      "views": 76,
-     "views_total": 76,
+     "views_total": 77,
      "watch_minutes": 3.0,
      "window_days": 28
     }
@@ -128865,8 +128942,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 14,
-     "avg_pct": 53.0,
+     "avd_s": 13,
+     "avg_pct": 50.8,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -128878,16 +128955,16 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 67
+      "UNSUBSCRIBED": 65
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 61,
+      "SHORTS": 58,
       "YT_OTHER_PAGE": 2,
-      "YT_SEARCH": 4
+      "YT_SEARCH": 5
      },
-     "views": 67,
-     "views_total": 67,
+     "views": 69,
+     "views_total": 66,
      "watch_minutes": 4.0,
      "window_days": 28
     }
@@ -131346,6 +131423,27 @@
     "weimar"
    ],
    "title": "The Day the Money Stopped Working (Weimar, 1923)"
+  },
+  "CtTKXnpVZ4s": {
+   "duration_s": 50,
+   "kind": "short",
+   "published": "2026-12-12T06:58:06Z",
+   "snapshots": [],
+   "tags": [
+    "1800s",
+    "ancienthistory",
+    "didyouknow",
+    "education",
+    "facts",
+    "history",
+    "historyfacts",
+    "industrial",
+    "language",
+    "learn",
+    "medicine",
+    "phrases"
+   ],
+   "title": "Why We Say 'Mad as a Hatter' 🎩 #history #shorts"
   },
   "CtlymvoQyvs": {
    "duration_s": 23,
@@ -138165,8 +138263,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 34,
-     "avg_pct": 99.5,
+     "avd_s": 20,
+     "avg_pct": 59.5,
      "comments": 0,
      "ctr": null,
      "date": "2026-12-12",
@@ -138178,12 +138276,12 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 2
+      "UNSUBSCRIBED": 3
      },
      "traffic": {
-      "YT_SEARCH": 2
+      "YT_SEARCH": 3
      },
-     "views": 2,
+     "views": 3,
      "views_total": 45,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -139443,7 +139541,34 @@
    "duration_s": 48,
    "kind": "short",
    "published": "2026-12-11T03:21:37Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 4,
+     "avg_pct": 9.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 1,
+      "YT_SEARCH": 0
+     },
+     "views": 1,
+     "views_total": 14,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "america",
     "ancienthistory",
@@ -140666,6 +140791,30 @@
      },
      "views": 1,
      "views_total": 26,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 27,
      "watch_minutes": 0.0,
      "window_days": 28
     }
@@ -156659,15 +156808,15 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 48
+      "UNSUBSCRIBED": 47
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 46,
+      "SHORTS": 45,
       "YT_OTHER_PAGE": 1,
       "YT_SEARCH": 1
      },
-     "views": 48,
+     "views": 49,
      "views_total": 48,
      "watch_minutes": 3.0,
      "window_days": 28
@@ -162322,6 +162471,48 @@
    ],
    "title": "Why Your Keyboard Starts With QWERTY ⌨️ #history #shorts"
   },
+  "Eynaso1iXtc": {
+   "duration_s": 48,
+   "kind": "short",
+   "published": "2026-12-12T08:07:08Z",
+   "snapshots": [],
+   "tags": [
+    "ancienthistory",
+    "crafts",
+    "design",
+    "didyouknow",
+    "documentary",
+    "education",
+    "everyday",
+    "facts",
+    "history",
+    "historyfacts",
+    "learn",
+    "manufacturing"
+   ],
+   "title": "Why Scissors Have Handles of Different Sizes ✂️ #history #shorts"
+  },
+  "F5fENQWcfPk": {
+   "duration_s": 47,
+   "kind": "short",
+   "published": "2026-12-12T01:11:23Z",
+   "snapshots": [],
+   "tags": [
+    "ancienthistory",
+    "color",
+    "didyouknow",
+    "documentary",
+    "education",
+    "emergency",
+    "facts",
+    "firefighting",
+    "history",
+    "historyfacts",
+    "learn",
+    "safety"
+   ],
+   "title": "Why Firefighters Wear Red Helmets and Coats 🚒 #history #shorts #safety"
+  },
   "FAhtw5D3aic": {
    "duration_s": 464,
    "kind": "long",
@@ -162708,7 +162899,7 @@
       "YT_SEARCH": 2
      },
      "views": 6,
-     "views_total": 6,
+     "views_total": 7,
      "watch_minutes": 3.0,
      "window_days": 28
     }
@@ -163653,16 +163844,16 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 35
+      "UNSUBSCRIBED": 36
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 34,
       "YT_OTHER_PAGE": 0,
-      "YT_SEARCH": 2
+      "YT_SEARCH": 3
      },
      "views": 37,
-     "views_total": 37,
+     "views_total": 38,
      "watch_minutes": 2.0,
      "window_days": 28
     }
@@ -163682,6 +163873,27 @@
     "retail"
    ],
    "title": "Why Stores Have Fixed Price Tags 🏷️ #history #shopping #shorts"
+  },
+  "FZLqzQhCV_U": {
+   "duration_s": 42,
+   "kind": "short",
+   "published": "2026-12-12T06:54:07Z",
+   "snapshots": [],
+   "tags": [
+    "ancienthistory",
+    "bluetooth",
+    "didyouknow",
+    "documentary",
+    "education",
+    "facts",
+    "history",
+    "historyfacts",
+    "invention",
+    "learn",
+    "scandinavia",
+    "shorts"
+   ],
+   "title": "Why Wireless Tech Is Called Bluetooth 📱 #history #shorts #tech"
   },
   "FhQMX0BAlSg": {
    "duration_s": 41,
@@ -173462,7 +173674,33 @@
    "duration_s": 50,
    "kind": "short",
    "published": "2026-12-11T05:33:42Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 2
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 2
+     },
+     "views": 2,
+     "views_total": 10,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancienthistory",
     "cars",
@@ -175341,6 +175579,30 @@
      },
      "views": 1,
      "views_total": 61,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    },
+    {
+     "avd_s": 0,
+     "avg_pct": 0.6,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "YT_SEARCH": 1
+     },
+     "views": 1,
+     "views_total": 64,
      "watch_minutes": 0.0,
      "window_days": 28
     }
@@ -181128,7 +181390,7 @@
       "RELATED_VIDEO": 5,
       "SUBSCRIBER": 13
      },
-     "views": 24,
+     "views": 23,
      "views_total": 23,
      "watch_minutes": 11.0,
      "window_days": 28
@@ -181834,7 +182096,7 @@
     },
     {
      "avd_s": 11,
-     "avg_pct": 50.1,
+     "avg_pct": 51.5,
      "comments": 2,
      "ctr": null,
      "date": "2026-12-12",
@@ -181846,15 +182108,15 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 117
+      "UNSUBSCRIBED": 115
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 111,
+      "SHORTS": 107,
       "YT_OTHER_PAGE": 1,
-      "YT_SEARCH": 5
+      "YT_SEARCH": 7
      },
-     "views": 117,
+     "views": 119,
      "views_total": 115,
      "watch_minutes": 6.0,
      "window_days": 28
@@ -188603,14 +188865,14 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 4
+      "UNSUBSCRIBED": 5
      },
      "traffic": {
       "NO_LINK_OTHER": 1,
       "RELATED_VIDEO": 2,
-      "YT_SEARCH": 1
+      "YT_SEARCH": 2
      },
-     "views": 4,
+     "views": 5,
      "views_total": 5,
      "watch_minutes": 7.0,
      "window_days": 28
@@ -191437,14 +191699,14 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 59
+      "UNSUBSCRIBED": 58
      },
      "traffic": {
-      "SHORTS": 55,
+      "SHORTS": 54,
       "YT_SEARCH": 4
      },
      "views": 59,
-     "views_total": 58,
+     "views_total": 57,
      "watch_minutes": 3.0,
      "window_days": 28
     }
@@ -194874,7 +195136,7 @@
       "YT_SEARCH": 1
      },
      "views": 39,
-     "views_total": 39,
+     "views_total": 40,
      "watch_minutes": 2.0,
      "window_days": 28
     }
@@ -202447,7 +202709,7 @@
       "YT_SEARCH": 28
      },
      "views": 300,
-     "views_total": 300,
+     "views_total": 302,
      "watch_minutes": 16.0,
      "window_days": 28
     }
@@ -202472,7 +202734,33 @@
    "duration_s": 45,
    "kind": "short",
    "published": "2026-12-11T05:30:17Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 3
+     },
+     "views": 3,
+     "views_total": 8,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancienthistory",
     "design",
@@ -210311,6 +210599,27 @@
     "technology"
    ],
    "title": "Why Cars Still Have a Glove Compartment 🚗 #history #cars #invention #shorts"
+  },
+  "LmfUCbXBcX8": {
+   "duration_s": 49,
+   "kind": "short",
+   "published": "2026-12-12T03:21:52Z",
+   "snapshots": [],
+   "tags": [
+    "1800s",
+    "ancienthistory",
+    "didyouknow",
+    "documentary",
+    "education",
+    "facts",
+    "fashion",
+    "history",
+    "historyfacts",
+    "industrialrevolution",
+    "invention",
+    "learn"
+   ],
+   "title": "The Zipper Was Invented for Boots 👢 #history #shorts #invention"
   },
   "LoFuiVHDsrI": {
    "duration_s": 46,
@@ -221278,6 +221587,27 @@
    ],
    "title": "Why Every Product Has a Barcode 🏷️ #history #technology #shorts"
   },
+  "NeGblwGV0RY": {
+   "duration_s": 46,
+   "kind": "short",
+   "published": "2026-12-12T07:02:17Z",
+   "snapshots": [],
+   "tags": [
+    "ancienthistory",
+    "didyouknow",
+    "documentary",
+    "education",
+    "facts",
+    "historical",
+    "history",
+    "historyfacts",
+    "learn",
+    "shorts",
+    "sports",
+    "tennis"
+   ],
+   "title": "Why Professional Tennis Balls Are Yellow 🎾 #history #shorts"
+  },
   "NhrOrvGxRIA": {
    "duration_s": 22,
    "kind": "short",
@@ -221989,7 +222319,33 @@
    "duration_s": 47,
    "kind": "short",
    "published": "2026-12-11T06:56:54Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 1
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 1
+     },
+     "views": 1,
+     "views_total": 25,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancienthistory",
     "clothing",
@@ -225904,15 +226260,15 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 32
+      "UNSUBSCRIBED": 33
      },
      "traffic": {
       "EXT_URL": 1,
       "NO_LINK_OTHER": 0,
       "SHORTS": 14,
-      "YT_SEARCH": 17
+      "YT_SEARCH": 18
      },
-     "views": 32,
+     "views": 33,
      "views_total": 69,
      "watch_minutes": 8.0,
      "window_days": 28
@@ -232705,6 +233061,27 @@
     "science"
    ],
    "title": "Why the Bottom of Cargo Ships is Red 🚢 #history #ships #engineering"
+  },
+  "PWk9hk1P5BA": {
+   "duration_s": 28,
+   "kind": "short",
+   "published": "2026-12-12T13:35:54Z",
+   "snapshots": [],
+   "tags": [
+    "ancient",
+    "ancienthistory",
+    "cities",
+    "communication",
+    "didyouknow",
+    "education",
+    "facts",
+    "history",
+    "historyfacts",
+    "learn",
+    "rome",
+    "shorts"
+   ],
+   "title": "Rome Had a 50 Mile a Day Postal Service in 20 BC 📜 #history #rome #tech"
   },
   "Pe9MD8y2NVY": {
    "duration_s": 43,
@@ -242674,16 +243051,16 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 2,
-      "UNSUBSCRIBED": 144
+      "UNSUBSCRIBED": 145
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 138,
       "YT_CHANNEL": 1,
       "YT_OTHER_PAGE": 2,
-      "YT_SEARCH": 5
+      "YT_SEARCH": 6
      },
-     "views": 146,
+     "views": 147,
      "views_total": 147,
      "watch_minutes": 10.0,
      "window_days": 28
@@ -250669,7 +251046,7 @@
       "YT_OTHER_PAGE": 0,
       "YT_SEARCH": 3
      },
-     "views": 165,
+     "views": 164,
      "views_total": 164,
      "watch_minutes": 18.0,
      "window_days": 28
@@ -261462,16 +261839,16 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 100
+      "UNSUBSCRIBED": 101
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 87,
       "YT_CHANNEL": 1,
       "YT_OTHER_PAGE": 0,
-      "YT_SEARCH": 12
+      "YT_SEARCH": 13
      },
-     "views": 100,
+     "views": 101,
      "views_total": 101,
      "watch_minutes": 5.0,
      "window_days": 28
@@ -263148,15 +263525,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 2,
-      "UNSUBSCRIBED": 309
+      "UNSUBSCRIBED": 310
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 295,
       "YT_OTHER_PAGE": 6,
-      "YT_SEARCH": 10
+      "YT_SEARCH": 11
      },
-     "views": 311,
+     "views": 312,
      "views_total": 312,
      "watch_minutes": 21.0,
      "window_days": 28
@@ -264084,15 +264461,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 3,
-      "UNSUBSCRIBED": 371
+      "UNSUBSCRIBED": 372
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 362,
       "YT_OTHER_PAGE": 3,
-      "YT_SEARCH": 9
+      "YT_SEARCH": 10
      },
-     "views": 374,
+     "views": 375,
      "views_total": 376,
      "watch_minutes": 21.0,
      "window_days": 28
@@ -269310,7 +269687,7 @@
       "YT_CHANNEL": 0,
       "YT_SEARCH": 3
      },
-     "views": 20,
+     "views": 19,
      "views_total": 19,
      "watch_minutes": 1.0,
      "window_days": 28
@@ -275756,8 +276133,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 10,
-     "avg_pct": 48.2,
+     "avd_s": 11,
+     "avg_pct": 50.0,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -275770,14 +276147,14 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 212
+      "UNSUBSCRIBED": 213
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 145,
-      "YT_SEARCH": 68
+      "YT_SEARCH": 69
      },
-     "views": 213,
+     "views": 214,
      "views_total": 214,
      "watch_minutes": 14.0,
      "window_days": 28
@@ -275958,15 +276335,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 2,
-      "UNSUBSCRIBED": 231
+      "UNSUBSCRIBED": 233
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 208,
       "YT_OTHER_PAGE": 0,
-      "YT_SEARCH": 25
+      "YT_SEARCH": 27
      },
-     "views": 233,
+     "views": 235,
      "views_total": 235,
      "watch_minutes": 10.0,
      "window_days": 28
@@ -299197,7 +299574,33 @@
    "duration_s": 24,
    "kind": "short",
    "published": "2026-12-11T03:15:33Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 21,
+     "avg_pct": 90.8,
+     "comments": 0,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 63
+     },
+     "traffic": {
+      "SHORTS": 63,
+      "YT_SEARCH": 0
+     },
+     "views": 63,
+     "views_total": 206,
+     "watch_minutes": 7.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancienthistory",
     "didyouknow",
@@ -314426,13 +314829,13 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 3
+      "UNSUBSCRIBED": 9
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 4
+      "SHORTS": 10
      },
-     "views": 4,
+     "views": 10,
      "views_total": 10,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -316796,8 +317199,8 @@
    "published": "2026-12-10T05:01:01Z",
    "snapshots": [
     {
-     "avd_s": 5,
-     "avg_pct": 10.0,
+     "avd_s": 16,
+     "avg_pct": 32.8,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -316810,13 +317213,13 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 2
+      "UNSUBSCRIBED": 9
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 3
+      "SHORTS": 10
      },
-     "views": 3,
+     "views": 10,
      "views_total": 10,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -326862,8 +327265,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 7,
-     "avg_pct": 35.2,
+     "avd_s": 8,
+     "avg_pct": 40.7,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -326875,14 +327278,14 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 72
+      "UNSUBSCRIBED": 74
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 70,
-      "YT_SEARCH": 2
+      "YT_SEARCH": 4
      },
-     "views": 72,
+     "views": 74,
      "views_total": 74,
      "watch_minutes": 3.0,
      "window_days": 28
@@ -330026,7 +330429,7 @@
       "YT_SEARCH": 8
      },
      "views": 90,
-     "views_total": 90,
+     "views_total": 91,
      "watch_minutes": 3.0,
      "window_days": 28
     }
@@ -332977,6 +333380,27 @@
    ],
    "title": "Roman Soldiers Did Not Wear Red Uniforms 🛡️ #history #rome #military"
   },
+  "eBkI7-780_w": {
+   "duration_s": 43,
+   "kind": "short",
+   "published": "2026-12-12T03:17:09Z",
+   "snapshots": [],
+   "tags": [
+    "ancienthistory",
+    "customs",
+    "didyouknow",
+    "documentary",
+    "education",
+    "english",
+    "facts",
+    "history",
+    "historyfacts",
+    "language",
+    "learn",
+    "medieval"
+   ],
+   "title": "Why We Call It a Piggy Bank 🐷 #history #shorts #language"
+  },
   "eEsM5pORAkc": {
    "duration_s": 25,
    "kind": "short",
@@ -333359,16 +333783,16 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 448
+      "UNSUBSCRIBED": 449
      },
      "traffic": {
       "NO_LINK_OTHER": 1,
       "SHORTS": 411,
       "YT_OTHER_PAGE": 4,
-      "YT_SEARCH": 33
+      "YT_SEARCH": 34
      },
-     "views": 449,
-     "views_total": 450,
+     "views": 450,
+     "views_total": 451,
      "watch_minutes": 27.0,
      "window_days": 28
     }
@@ -337723,7 +338147,33 @@
    "duration_s": 21,
    "kind": "short",
    "published": "2026-12-11T03:17:39Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 15,
+     "avg_pct": 73.2,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 1,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 19
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 19
+     },
+     "views": 19,
+     "views_total": 22,
+     "watch_minutes": 1.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancient",
     "ancienthistory",
@@ -349514,6 +349964,27 @@
    ],
    "title": "Why Pencils Have Pink Erasers ✏️ #history #design #shorts"
   },
+  "g03FJovsKp0": {
+   "duration_s": 25,
+   "kind": "short",
+   "published": "2026-12-12T13:39:02Z",
+   "snapshots": [],
+   "tags": [
+    "ancient",
+    "ancienthistory",
+    "armor",
+    "army",
+    "didyouknow",
+    "education",
+    "facts",
+    "fitness",
+    "history",
+    "historyfacts",
+    "learn",
+    "military"
+   ],
+   "title": "Roman Legionary Armor Was Lighter Than Your Backpack 🛡️ #history #rome #army"
+  },
   "g474BMt1eqQ": {
    "duration_s": 18,
    "kind": "short",
@@ -359411,8 +359882,8 @@
    "published": "2026-12-10T02:46:02Z",
    "snapshots": [
     {
-     "avd_s": 22,
-     "avg_pct": 49.6,
+     "avd_s": 23,
+     "avg_pct": 50.6,
      "comments": 0,
      "ctr": null,
      "date": "2026-12-12",
@@ -359425,16 +359896,16 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 0,
-      "UNSUBSCRIBED": 61
+      "UNSUBSCRIBED": 106
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 59,
-      "YT_SEARCH": 2
+      "SHORTS": 100,
+      "YT_SEARCH": 6
      },
-     "views": 61,
-     "views_total": 109,
-     "watch_minutes": 12.0,
+     "views": 106,
+     "views_total": 111,
+     "watch_minutes": 23.0,
      "window_days": 28
     }
    ],
@@ -359818,7 +360289,7 @@
       "YT_SEARCH": 2
      },
      "views": 75,
-     "views_total": 75,
+     "views_total": 76,
      "watch_minutes": 4.0,
      "window_days": 28
     }
@@ -360598,8 +361069,8 @@
    "published": "2026-12-10T00:51:40Z",
    "snapshots": [
     {
-     "avd_s": 23,
-     "avg_pct": 50.6,
+     "avd_s": 21,
+     "avg_pct": 45.4,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -360611,14 +361082,15 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 23
+      "UNSUBSCRIBED": 25
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 22,
-      "YT_OTHER_PAGE": 1
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 2
      },
-     "views": 23,
+     "views": 25,
      "views_total": 25,
      "watch_minutes": 3.0,
      "window_days": 28
@@ -362377,7 +362849,34 @@
    "duration_s": 51,
    "kind": "short",
    "published": "2026-12-11T05:37:12Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 5,
+     "avg_pct": 11.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 13
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 12,
+      "YT_SEARCH": 1
+     },
+     "views": 13,
+     "views_total": 69,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancienthistory",
     "didyouknow",
@@ -367456,8 +367955,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 0,
-     "avg_pct": 0.0,
+     "avd_s": 10,
+     "avg_pct": 28.6,
      "comments": 0,
      "ctr": null,
      "date": "2026-12-12",
@@ -367469,12 +367968,12 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 3
+      "UNSUBSCRIBED": 5
      },
      "traffic": {
-      "YT_SEARCH": 3
+      "YT_SEARCH": 5
      },
-     "views": 3,
+     "views": 5,
      "views_total": 383,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -368678,6 +369177,27 @@
     "sculpture"
    ],
    "title": "Ancient Romans Painted Their Marble Statues Brightly 🎨 #history #rome #art"
+  },
+  "jJs_VuJBRow": {
+   "duration_s": 42,
+   "kind": "short",
+   "published": "2026-12-12T01:15:40Z",
+   "snapshots": [],
+   "tags": [
+    "ancienthistory",
+    "civilwar",
+    "design",
+    "didyouknow",
+    "documentary",
+    "education",
+    "facts",
+    "history",
+    "historyfacts",
+    "learn",
+    "money",
+    "science"
+   ],
+   "title": "Why American Money Is Green 💵 #history #shorts"
   },
   "jKAgbfY5d5A": {
    "duration_s": 43,
@@ -371987,7 +372507,7 @@
     },
     {
      "avd_s": 12,
-     "avg_pct": 61.0,
+     "avg_pct": 62.1,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -372000,15 +372520,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 100
+      "UNSUBSCRIBED": 105
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 95,
       "YT_OTHER_PAGE": 2,
-      "YT_SEARCH": 4
+      "YT_SEARCH": 9
      },
-     "views": 101,
+     "views": 106,
      "views_total": 106,
      "watch_minutes": 4.0,
      "window_days": 28
@@ -372029,6 +372549,27 @@
     "naming"
    ],
    "title": "West Indies Is Named After a Mistake"
+  },
+  "jP2uZ6Hpt5s": {
+   "duration_s": 22,
+   "kind": "short",
+   "published": "2026-12-12T03:12:34Z",
+   "snapshots": [],
+   "tags": [
+    "ancient",
+    "ancienthistory",
+    "animals",
+    "didyouknow",
+    "documentary",
+    "education",
+    "facts",
+    "history",
+    "historyfacts",
+    "learn",
+    "london",
+    "prehistoric"
+   ],
+   "title": "Woolly Mammoths Survived While London Was Founded 🦣 #history #london #animals"
   },
   "jQVB8xk5u5c": {
    "duration_s": 32,
@@ -379966,8 +380507,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 8,
-     "avg_pct": 29.0,
+     "avd_s": 7,
+     "avg_pct": 27.5,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -379979,14 +380520,14 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 81
+      "UNSUBSCRIBED": 83
      },
      "traffic": {
-      "NO_LINK_OTHER": 0,
+      "NO_LINK_OTHER": 1,
       "SHORTS": 76,
-      "YT_SEARCH": 5
+      "YT_SEARCH": 6
      },
-     "views": 81,
+     "views": 83,
      "views_total": 83,
      "watch_minutes": 3.0,
      "window_days": 28
@@ -384578,7 +385119,7 @@
       "SUBSCRIBER": 3
      },
      "views": 6,
-     "views_total": 6,
+     "views_total": 7,
      "watch_minutes": 1.0,
      "window_days": 28
     }
@@ -401050,8 +401591,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 4,
-     "avg_pct": 0.8,
+     "avd_s": 6,
+     "avg_pct": 1.2,
      "comments": 0,
      "ctr": null,
      "date": "2026-12-12",
@@ -401064,14 +401605,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 1,
-      "UNSUBSCRIBED": 2
+      "UNSUBSCRIBED": 3
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "RELATED_VIDEO": 2,
-      "SUBSCRIBER": 1
+      "SUBSCRIBER": 1,
+      "YT_SEARCH": 1
      },
-     "views": 3,
+     "views": 4,
      "views_total": 4,
      "watch_minutes": 0.0,
      "window_days": 28
@@ -407914,17 +408456,17 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 102
+      "UNSUBSCRIBED": 114
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 101,
+      "SHORTS": 110,
       "YT_OTHER_PAGE": 1,
-      "YT_SEARCH": 0
+      "YT_SEARCH": 3
      },
-     "views": 102,
+     "views": 114,
      "views_total": 110,
-     "watch_minutes": 14.0,
+     "watch_minutes": 16.0,
      "window_days": 28
     }
    ],
@@ -413728,7 +414270,33 @@
    "duration_s": 41,
    "kind": "short",
    "published": "2026-12-11T01:08:46Z",
-   "snapshots": [],
+   "snapshots": [
+    {
+     "avd_s": 0,
+     "avg_pct": 0.0,
+     "comments": 1,
+     "ctr": null,
+     "date": "2026-12-12",
+     "first3_ratio": null,
+     "impressions": null,
+     "likes": 0,
+     "playlist_adds": 0,
+     "shares": 0,
+     "subs_gained": 0,
+     "subs_lost": 0,
+     "subscribed": {
+      "UNSUBSCRIBED": 3
+     },
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 3
+     },
+     "views": 3,
+     "views_total": 3,
+     "watch_minutes": 0.0,
+     "window_days": 28
+    }
+   ],
    "tags": [
     "ancienthistory",
     "computing",
@@ -427454,7 +428022,7 @@
       "YT_OTHER_PAGE": 1,
       "YT_SEARCH": 5
      },
-     "views": 45,
+     "views": 39,
      "views_total": 39,
      "watch_minutes": 5.0,
      "window_days": 28
@@ -439142,7 +439710,7 @@
       "YT_SEARCH": 41
      },
      "views": 146,
-     "views_total": 146,
+     "views_total": 147,
      "watch_minutes": 9.0,
      "window_days": 28
     }
@@ -440987,14 +441555,14 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 6
+      "UNSUBSCRIBED": 7
      },
      "traffic": {
       "EXT_URL": 1,
       "RELATED_VIDEO": 2,
-      "YT_SEARCH": 3
+      "YT_SEARCH": 4
      },
-     "views": 6,
+     "views": 7,
      "views_total": 7,
      "watch_minutes": 3.0,
      "window_days": 28
@@ -448765,14 +449333,14 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 4
+      "UNSUBSCRIBED": 6
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 4
+      "SHORTS": 6
      },
-     "views": 4,
-     "views_total": 6,
+     "views": 6,
+     "views_total": 8,
      "watch_minutes": 0.0,
      "window_days": 28
     }
@@ -449242,8 +449810,8 @@
      "window_days": 28
     },
     {
-     "avd_s": 105,
-     "avg_pct": 22.7,
+     "avd_s": 92,
+     "avg_pct": 19.9,
      "comments": 0,
      "ctr": null,
      "date": "2026-12-12",
@@ -449256,15 +449824,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 2,
-      "UNSUBSCRIBED": 11
+      "UNSUBSCRIBED": 12
      },
      "traffic": {
       "EXT_URL": 1,
       "RELATED_VIDEO": 4,
       "SUBSCRIBER": 2,
-      "YT_SEARCH": 6
+      "YT_SEARCH": 7
      },
-     "views": 13,
+     "views": 14,
      "views_total": 14,
      "watch_minutes": 9.0,
      "window_days": 28
@@ -449366,7 +449934,7 @@
       "YT_CHANNEL": 2,
       "YT_SEARCH": 1
      },
-     "views": 14,
+     "views": 13,
      "views_total": 13,
      "watch_minutes": 2.0,
      "window_days": 28
@@ -451040,8 +451608,8 @@
    "published": "2026-12-10T04:52:02Z",
    "snapshots": [
     {
-     "avd_s": 6,
-     "avg_pct": 11.8,
+     "avd_s": 5,
+     "avg_pct": 10.2,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -451053,14 +451621,14 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 1
+      "UNSUBSCRIBED": 4
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 1
+      "SHORTS": 4
      },
-     "views": 1,
-     "views_total": 4,
+     "views": 4,
+     "views_total": 6,
      "watch_minutes": 0.0,
      "window_days": 28
     }
@@ -457410,11 +457978,11 @@
      "subs_gained": 0,
      "subs_lost": 0,
      "subscribed": {
-      "UNSUBSCRIBED": 39
+      "UNSUBSCRIBED": 37
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
-      "SHORTS": 38,
+      "SHORTS": 36,
       "YT_OTHER_PAGE": 1
      },
      "views": 39,
@@ -460534,15 +461102,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 2,
-      "UNSUBSCRIBED": 208
+      "UNSUBSCRIBED": 210
      },
      "traffic": {
       "NO_LINK_OTHER": 0,
       "SHORTS": 176,
       "YT_OTHER_PAGE": 3,
-      "YT_SEARCH": 31
+      "YT_SEARCH": 33
      },
-     "views": 210,
+     "views": 212,
      "views_total": 213,
      "watch_minutes": 12.0,
      "window_days": 28
@@ -462223,7 +462791,10 @@
      "subscribed": {
       "UNSUBSCRIBED": 7
      },
-     "traffic": {},
+     "traffic": {
+      "YT_CHANNEL": 1,
+      "YT_SEARCH": 6
+     },
      "views": 7,
      "views_total": 7,
      "watch_minutes": 1.0,
@@ -468621,7 +469192,7 @@
     },
     {
      "avd_s": 15,
-     "avg_pct": 61.1,
+     "avg_pct": 60.8,
      "comments": 1,
      "ctr": null,
      "date": "2026-12-12",
@@ -468634,10 +469205,15 @@
      "subs_lost": 0,
      "subscribed": {
       "SUBSCRIBED": 4,
-      "UNSUBSCRIBED": 149
+      "UNSUBSCRIBED": 153
      },
-     "traffic": {},
-     "views": 153,
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 144,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 12
+     },
+     "views": 157,
      "views_total": 158,
      "watch_minutes": 8.0,
      "window_days": 28
@@ -470378,7 +470954,13 @@
       "SUBSCRIBED": 1,
       "UNSUBSCRIBED": 182
      },
-     "traffic": {},
+     "traffic": {
+      "EXT_URL": 1,
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 154,
+      "YT_OTHER_PAGE": 5,
+      "YT_SEARCH": 23
+     },
      "views": 183,
      "views_total": 183,
      "watch_minutes": 9.0,
@@ -471083,7 +471665,12 @@
       "SUBSCRIBED": 2,
       "UNSUBSCRIBED": 43
      },
-     "traffic": {},
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 42,
+      "YT_OTHER_PAGE": 1,
+      "YT_SEARCH": 2
+     },
      "views": 45,
      "views_total": 45,
      "watch_minutes": 1.0,
@@ -472303,8 +472890,14 @@
       "SUBSCRIBED": 6,
       "UNSUBSCRIBED": 174
      },
-     "traffic": {},
-     "views": 183,
+     "traffic": {
+      "NO_LINK_OTHER": 0,
+      "SHORTS": 171,
+      "YT_CHANNEL": 5,
+      "YT_OTHER_PAGE": 2,
+      "YT_SEARCH": 2
+     },
+     "views": 180,
      "views_total": 180,
      "watch_minutes": 13.0,
      "window_days": 28
