@@ -101,7 +101,14 @@ def build_thumbnail(title, look, dst):
     tmp = os.path.join(os.path.dirname(dst), "thumb_spec.json")
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(spec, f)
-    script = os.path.join(ROOT, "autopilot_history", "longform", "thumb.py")
+    # The channel's OWN thumbnail builder. This was hardcoded to History's
+    # for every channel, which is how Rise With Fate and FaRu Fact ended up
+    # with "HISTORY THAT EXPLAINS THE WORLD" across the bottom of ninety-two
+    # thumbnails. Fixing the BRAND constant in each folder was necessary and
+    # not sufficient: this line sent all three through the same file.
+    script = os.path.join(ROOT, "autopilot_%s" % CHANNEL_KEY, "longform", "thumb.py")
+    if not os.path.exists(script):
+        script = os.path.join(ROOT, "autopilot_history", "longform", "thumb.py")
     r = subprocess.run([sys.executable, script, tmp, dst], capture_output=True, text=True)
     if r.returncode != 0 or not os.path.exists(dst):
         print("  thumbnail build failed: %s" % (r.stderr or "")[-200:], flush=True)
@@ -119,6 +126,13 @@ def set_thumbnail(vid, path, tok):
 
 
 EXPECT = os.environ.get("EXPECT_CHANNEL", "")
+# Which folder's builder to use, worked out from the channel this token is
+# for. Guessing from the name rather than taking a flag, because the
+# workflow already passes EXPECT_CHANNEL and a second way to say the same
+# thing is a second way to get it wrong.
+CHANNEL_KEY = ("us" if "rise" in EXPECT.lower()
+               else "fun" if "faru" in EXPECT.lower()
+               else "history")
 
 
 def check_channel(actual, expected):
