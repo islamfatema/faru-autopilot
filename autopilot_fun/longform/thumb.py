@@ -86,7 +86,17 @@ def fetch(prompt, dst):
     return False
 
 def gradient_text(im, x, y, text, size, top=(255,240,180), bot=(235,170,40), anchor="mm", outline=10):
+    # Shrink until the line actually fits the frame. It was a fixed 118px,
+    # so anything long ran off both edges - which is why the caller was
+    # chopping every line at 22 characters, mid-word, and thumbnails went
+    # out reading "WHAT ACTUALLY HAPPENS / YOU SWALLOW A WATERME". A cut
+    # word on a thumbnail reads as broken before anyone reads the title.
+    room = int(im.size[0] * 0.90)
     f = ImageFont.truetype(FONT, size)
+    probe = ImageDraw.Draw(Image.new("L", (10, 10)))
+    while size > 46 and probe.textlength(text, font=f) > room:
+        size -= 4
+        f = ImageFont.truetype(FONT, size)
     m = Image.new("L", im.size, 0); md = ImageDraw.Draw(m)
     # thick dark outline for punch at small sizes
     for dx in range(-outline, outline+1, 2):

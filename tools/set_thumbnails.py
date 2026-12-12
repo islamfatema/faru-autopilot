@@ -93,10 +93,21 @@ def long_uploads(tok):
 
 def build_thumbnail(title, look, dst):
     """Reuse the documentary thumbnail builder so these match the new ones."""
+    # Split at a word boundary, balanced, and never cut a word. The old
+    # version took half the words and then chopped each line at 22
+    # characters, which is how "WATERMELON" became "WATERME" on a published
+    # thumbnail. thumb.py shrinks the type to fit now, so there is nothing
+    # left to protect against by truncating.
     words = re.sub(r"[\(\)\[\]]", "", title).split()
-    half = max(1, len(words) // 2)
-    line1 = " ".join(words[:half])[:22]
-    line2 = " ".join(words[half:])[:22]
+    if len(words) > 9:
+        words = words[:9]
+    best, gap = 1, 10 ** 9
+    for i in range(1, max(2, len(words))):
+        a, b = len(" ".join(words[:i])), len(" ".join(words[i:]))
+        if abs(a - b) < gap:
+            best, gap = i, abs(a - b)
+    line1 = " ".join(words[:best])
+    line2 = " ".join(words[best:])
     spec = {"img": look, "line1": line1, "line2": line2, "badge": "TRUE"}
     tmp = os.path.join(os.path.dirname(dst), "thumb_spec.json")
     with open(tmp, "w", encoding="utf-8") as f:
