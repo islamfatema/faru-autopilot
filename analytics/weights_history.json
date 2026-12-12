@@ -1,14 +1,14 @@
 {
  "key": "history",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "christianity",
   "armor",
-  "dining",
+  "fitness",
   "army",
-  "empire",
   "ancient",
+  "empire",
   "culture",
   "cities"
  ],
@@ -16,6 +16,7 @@
   "finance",
   "hyperinflation",
   "inflation",
+  "europe",
   "economics"
  ],
  "prefer_title_shapes": [
@@ -28,6 +29,6 @@
   "07",
   "13"
  ],
- "recovery_mode": true,
+ "recovery_mode": false,
  "biggest_problem": "WEAK_SUBSCRIBE"
 }
