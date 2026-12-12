@@ -23,12 +23,12 @@ Measured 2026-12-12 from YouTube Analytics. Gained and lost are both real; net i
     FAN FUNDING (the nearer gate - memberships, Super Thanks, Shopping; not ad revenue)
     subscribers           193 / 500        gap 307
     watch hours           4.3 / 3000       gap 2995.7   long-form only
-    or Shorts views     22146 / 3000000    gap 2977854   (90 days, public count - the qualified one is roughly a quarter)
+    or Shorts views     22056 / 3000000    gap 2977944   (90 days, public count - the qualified one is roughly a quarter)
 
     AD REVENUE (the far gate; its bar rises 1 Feb 2027)
     watch hours (365d)        4.3 / 4,000      gap 3995.7   long-form only
-    of a 101.3 hour channel total - Shorts do not count toward this threshold
-    Shorts views (90d)        22146 / 10,000,000  gap 9977854
+    of a 101.5 hour channel total - Shorts do not count toward this threshold
+    Shorts views (90d)        22056 / 10,000,000  gap 9977944
 
     at the last 28 days' rate: 1738 days to 1,000 subscribers, 101709 days to 4,000 hours
 

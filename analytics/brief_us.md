@@ -1,35 +1,37 @@
 # What the numbers say about Rise With Fate
 
-Measured on 2026-12-12 from 161 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
+Measured on 2026-12-12 from 165 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
 
-    median views per Short      67
+    median views per Short      60
     median percent viewed       55.6
     median subscribers per 1k   1.58
-    median comments per 1k      14.93
-    median shares per 1k        1.01
+    median comments per 1k      15.23
+    median shares per 1k        0.99
 
 ## The one thing to fix now: weak hook
 
 Open on the strangest thing in the video. The first caption is the claim itself - no set-up, no 'did you know', no naming the subject before the surprise. If the first line could open any video on this channel, it is wrong.
 
+## Write to this length
+
+This channel's own numbers prefer **<=20s** Shorts. Write the next batch to that length - the payoff early, the explanation short, and nothing after the last line that could be cut.
+
 ## More of this - it is beating the channel median
 
-- hour_utc **11** (4 videos): views 175.5 vs 67 median, subs/1k 4.22 vs 1.58
-- tag **connection** (14 videos): views 134.5 vs 67 median
-- tag **comfort** (3 videos): views 105 vs 67 median
-- tag **biology** (7 videos): views 104 vs 67 median
-- tag **healing** (16 videos): views 104.0 vs 67 median
-- tag **communication** (5 videos): views 85 vs 67 median, subs/1k 2.35 vs 1.58
-- hour_utc **10** (6 videos): views 77.5 vs 67 median, subs/1k 2.87 vs 1.58
+- hour_utc **11** (4 videos): views 175.5 vs 60 median, subs/1k 4.22 vs 1.58
+- tag **connection** (15 videos): views 154 vs 60 median
+- tag **healing** (17 videos): views 112 vs 60 median
+- tag **comfort** (3 videos): views 105 vs 60 median
+- tag **biology** (7 videos): views 104 vs 60 median
+- title **question** (54 videos): views 85.5 vs 60 median
+- tag **communication** (5 videos): views 85 vs 60 median, subs/1k 2.35 vs 1.58
+- tag **emotions** (7 videos): views 84 vs 60 median
 
 ## Stop making this - it has already been tested and lost
 
-- length **36-60s** (4 videos): views 24.0 vs 67 median, 2 of 4 diagnosed as failures
-- hour_utc **16** (3 videos): views 32 vs 67 median, 2 of 3 diagnosed as failures
-- tag **creativity** (3 videos): views 33 vs 67 median, 2 of 3 diagnosed as failures
-- title **comparison** (3 videos): views 33 vs 67 median, 3 of 3 diagnosed as failures
-- hour_utc **14** (3 videos): views 37 vs 67 median, 2 of 3 diagnosed as failures
-- hour_utc **17** (4 videos): views 39.0 vs 67 median, 2 of 4 diagnosed as failures
+- length **36-60s** (4 videos): views 24.0 vs 60 median, 2 of 4 diagnosed as failures
+- hour_utc **16** (3 videos): views 32 vs 60 median, 2 of 3 diagnosed as failures
+- title **comparison** (3 videos): views 32 vs 60 median, 3 of 3 diagnosed as failures
 
 ## RECOVERY MODE
 
@@ -37,12 +39,12 @@ Recent uploads are doing materially worse than this channel's own earlier normal
 
 ## What won, and what to build from it
 
+- **Why You Keep Attracting The Same Toxic People** - 6.5 subs/1k vs 1.6 median; 82% viewed vs 56% median
+- **Why Backsliding Isn't Failure #growth #mindset #discipline** - 74% viewed vs 56% median
 - **Is Mouth Breathing Keeping You Anxious? #health #mindset #focus** - views 933 - above this channel's best fifth (148); 97% viewed vs 56% median
 - **What Do People Who Are Blind See? It's Not Darkness. #perception #trut** - 132% viewed vs 56% median
 - **Your Brain Ignores Your Nose Completely 👃 #biology #truth #shorts** - 73% viewed vs 56% median
-- **How To Stop Scrolling When You Are Bored** - views 185 - above this channel's best fifth (148)
-- **Your Emotional Reaction Is Protection #mindset #courage #selfcontrol** - views 183 - above this channel's best fifth (148); 5.5 subs/1k vs 1.6 median
-- **Your Rumination Is Stuck On Unsolvable Pasts.** - 82% viewed vs 56% median
+- **How To Stop Scrolling When You Are Bored** - views 183 - above this channel's best fifth (148)
 
 Scale the principle, not the video: the same shape and length on a new subject in the same family, and a long-form on the subject that won.
 
