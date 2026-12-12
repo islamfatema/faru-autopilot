@@ -1,85 +1,85 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-11T22:46:36.921044+00:00",
+  "generated": "2026-12-12T21:27:53.769258+00:00",
   "subscribers": "45",
-  "total_views": "42306",
+  "total_views": "42407",
   "videos_analysed": 399,
-  "median_views_per_day": 1.28,
+  "median_views_per_day": 1.27,
   "top_10": [
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 129.11,
+      "vpd": 112.89,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 123.41,
+      "vpd": 109.57,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 83.54,
+      "vpd": 76.08,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
     },
     {
       "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
       "views": 845,
-      "vpd": 79.1,
+      "vpd": 72.66,
       "verdict": "WINNER",
       "id": "nbYhHUecJik"
     },
     {
       "title": "Your Tongue Doesn't Clean Your Teeth! \ud83e\uddb7 #body #health #facts",
       "views": 450,
-      "vpd": 77.36,
+      "vpd": 66.54,
       "verdict": "WINNER",
       "id": "odiAddAeWEY"
     },
     {
+      "title": "How Do Dryer Sheets Work?",
+      "views": 40,
+      "vpd": 64.0,
+      "verdict": "WINNER",
+      "id": "dQ9VRJA_tvI"
+    },
+    {
       "title": "Were the pyramids built in a desert? #facts#history#ancient",
       "views": 367,
-      "vpd": 55.75,
+      "vpd": 48.74,
       "verdict": "WINNER",
       "id": "_xn2bQK9Tzw"
     },
     {
       "title": "Why Crabs Only Walk Sideways! \ud83e\udd80 #facts #animals #biology",
       "views": 1142,
-      "vpd": 49.56,
+      "vpd": 47.61,
       "verdict": "WINNER",
       "id": "MjY9tGAYJxA"
     },
     {
       "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
-      "views": 996,
-      "vpd": 47.59,
+      "views": 997,
+      "vpd": 45.58,
       "verdict": "WINNER",
       "id": "H5wkIPZSiwU"
     },
     {
       "title": "Does Browning Meat Really Seal In The Juices? \ud83e\udd69 #food #cooking #science",
       "views": 1043,
-      "vpd": 38.41,
+      "vpd": 37.12,
       "verdict": "WINNER",
       "id": "uUiRYvkF410"
-    },
-    {
-      "title": "Your Hair Isn't Growing From the Top \ud83d\udc87\u200d\u2642\ufe0f #facts #biology #hair",
-      "views": 210,
-      "vpd": 37.53,
-      "verdict": "WINNER",
-      "id": "lqXGIoPHv8s"
     }
   ],
   "bottom_5": [
     {
-      "title": "You Can See the Sun After It Has Set! \ud83c\udf05 #facts #physics #weather",
+      "title": "Can you see the sun after it has set? #facts#physics#weather",
       "views": 0,
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
@@ -117,24 +117,30 @@
   "winning_tags": [
     {
       "tag": "cleaning",
-      "wins": 5,
-      "seen": 5,
-      "rate": 1.0
-    },
-    {
-      "tag": "nutrition",
-      "wins": 4,
-      "seen": 4,
+      "wins": 6,
+      "seen": 6,
       "rate": 1.0
     },
     {
       "tag": "hygiene",
-      "wins": 11,
-      "seen": 14,
-      "rate": 0.79
+      "wins": 12,
+      "seen": 15,
+      "rate": 0.8
+    },
+    {
+      "tag": "digestion",
+      "wins": 4,
+      "seen": 5,
+      "rate": 0.8
     },
     {
       "tag": "mouth",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
+    },
+    {
+      "tag": "nutrition",
       "wins": 3,
       "seen": 4,
       "rate": 0.75
@@ -158,12 +164,6 @@
       "rate": 0.67
     },
     {
-      "tag": "digestion",
-      "wins": 4,
-      "seen": 6,
-      "rate": 0.67
-    },
-    {
       "tag": "aviation",
       "wins": 2,
       "seen": 3,
@@ -182,7 +182,7 @@
       "rate": 0.67
     },
     {
-      "tag": "egypt",
+      "tag": "pain",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -190,8 +190,8 @@
   ],
   "counts": {
     "WINNER": 145,
-    "AVERAGE": 114,
-    "UNDERPERFORMER": 140,
+    "AVERAGE": 110,
+    "UNDERPERFORMER": 144,
     "TOO_NEW": 0
   },
   "engagement_top_15": [
@@ -348,6 +348,16 @@
   ],
   "engagement_bottom_10": [
     {
+      "title": "Why Guinness Bubbles Actually Sink! \ud83c\udf7a #facts #physics #science",
+      "views": 353,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 2.83,
+      "comment_rate": 2.83,
+      "engagement": 17.0,
+      "id": "QRgjihTchB8"
+    },
+    {
       "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
       "views": 845,
       "likes": 9,
@@ -389,12 +399,12 @@
     },
     {
       "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
-      "views": 996,
+      "views": 997,
       "likes": 9,
       "comments": 1,
-      "like_rate": 9.04,
+      "like_rate": 9.03,
       "comment_rate": 1.0,
-      "engagement": 14.06,
+      "engagement": 14.04,
       "id": "H5wkIPZSiwU"
     },
     {
@@ -426,16 +436,6 @@
       "comment_rate": 1.25,
       "engagement": 9.98,
       "id": "4VT0qlBq1eY"
-    },
-    {
-      "title": "Do you already have a six pack? #body#fitness#anatomy",
-      "views": 919,
-      "likes": 2,
-      "comments": 1,
-      "like_rate": 2.18,
-      "comment_rate": 1.09,
-      "engagement": 7.62,
-      "id": "KQ268yfUGrY"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
