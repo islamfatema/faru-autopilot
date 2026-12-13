@@ -1,21 +1,21 @@
 {
  "channel": "FaRu Fact",
- "start": "2026-11-14",
- "end": "2026-12-11",
+ "start": "2026-11-15",
+ "end": "2026-12-12",
  "channel_totals": {
-  "views": 20037,
-  "estimatedMinutesWatched": 1786,
+  "views": 18374,
+  "estimatedMinutesWatched": 1567,
   "averageViewDuration": 17,
-  "averageViewPercentage": 47.05,
-  "subscribersGained": 19,
+  "averageViewPercentage": 50.72,
+  "subscribersGained": 18,
   "subscribersLost": 5,
-  "likes": 167,
-  "comments": 210,
+  "likes": 146,
+  "comments": 213,
   "shares": 2
  },
  "impressions": 0,
  "ctr": 0,
- "subs_per_1k": 0.95,
+ "subs_per_1k": 0.98,
  "videos": [
   {
    "id": "MjY9tGAYJxA",
@@ -28,19 +28,9 @@
    "minutes_watched": 97
   },
   {
-   "id": "uUiRYvkF410",
-   "title": "Does Browning Meat Really Seal In The Juices? \ud83e\udd69 #food #cooking #science",
-   "views": 1043,
-   "pct_viewed": 32.91,
-   "avg_duration": 16,
-   "subs_gained": 1,
-   "subs_per_1k": 0.96,
-   "minutes_watched": 170
-  },
-  {
    "id": "H5wkIPZSiwU",
    "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
-   "views": 996,
+   "views": 997,
    "pct_viewed": 43.37,
    "avg_duration": 10,
    "subs_gained": 0,
@@ -136,6 +126,16 @@
    "subs_gained": 0,
    "subs_per_1k": 0.0,
    "minutes_watched": 10
+  },
+  {
+   "id": "sarLk37n0KA",
+   "title": "Space Isn't Always Freezing Cold! \u2600\ufe0f #facts #space #physics",
+   "views": 290,
+   "pct_viewed": 44.83,
+   "avg_duration": 11,
+   "subs_gained": 1,
+   "subs_per_1k": 3.45,
+   "minutes_watched": 17
   }
  ]
 }
