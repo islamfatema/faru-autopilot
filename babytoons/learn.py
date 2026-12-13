@@ -150,16 +150,15 @@ def host(s, u, mood="watch"):
     It reacts: it waits with them, it is surprised with them, it claps.
     """
     x, y, r = s.w * 0.845, s.h * 0.165, 120
-    if mood == "clap":
-        bob = abs(math.sin(u * math.pi * 8)) * 22
-        for sx in (-1, 1):
-            hx = x + sx * (r * 0.9 + math.sin(u * math.pi * 8) * 20 * sx)
-            s.d.ellipse([hx - 34, y + r * 0.5 - 34, hx + 34, y + r * 0.5 + 34],
-                        fill=(255, 226, 190), outline=D.INK, width=7)
-    else:
-        bob = math.sin(u * math.pi * 3) * 10
-    D.CHARACTERS["bunny"](s, x, y - bob, r, u,
-                          talking=0.8 if mood == "clap" else 0.0)
+    # Lulu, the channel's own girl, rather than the bunny. Fatema asked for a
+    # cute cartoon girl for the learning videos; she is drawn from scratch in
+    # draw.py, so there is no character here that belongs to anybody else.
+    # She has her own arms, so the clap no longer needs hands drawn beside
+    # her - it bounces her faster and opens her mouth instead.
+    bob = (abs(math.sin(u * math.pi * 8)) * 22 if mood == "clap"
+           else math.sin(u * math.pi * 3) * 10)
+    D.CHARACTERS["girl"](s, x, y - bob, r, u,
+                         talking=0.8 if mood == "clap" else 0.0)
 
 
 def peekaboo(s, u, col, shp):

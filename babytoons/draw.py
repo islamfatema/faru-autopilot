@@ -209,6 +209,131 @@ def bunny(s, x, y, r, t, talking=0.0):
     s._smile(x, y + r * 0.44, r, open_mouth=talking * 0.7)
 
 
+SKIN = (255, 222, 192)
+HAIR = (92, 58, 48)
+TEAL = (72, 201, 190)
+
+
+def _sparkle_eyes(s, x, y, r, blink=False, look=0.0, wide=1.0):
+    """Bigger than the animals' eyes, with a highlight in each.
+
+    The animals get `_eyes`: a white oval and a dark pupil. That reads as a
+    toy. A face a child looks AT needs the highlight - it is the single mark
+    that makes a drawn eye look wet and alive, and it costs two ellipses.
+    """
+    d = s.d
+    for sx in (-1, 1):
+        ex = x + sx * r * 0.40
+        if blink:
+            d.arc([ex - r * 0.26, y - r * 0.18, ex + r * 0.26, y + r * 0.22],
+                  start=200, end=340, fill=INK, width=9)
+            continue
+        ew, eh = r * 0.27 * wide, r * 0.33 * wide
+        d.ellipse([ex - ew, y - eh, ex + ew, y + eh], fill=WHITE,
+                  outline=INK, width=7)
+        px = ex + look * r * 0.10
+        ir = r * 0.19 * wide
+        d.ellipse([px - ir, y - ir * 0.92, px + ir, y + ir * 0.92], fill=(70, 48, 92))
+        d.ellipse([px - ir * 0.52, y - ir * 0.46, px + ir * 0.52, y + ir * 0.56],
+                  fill=INK)
+        # the highlight, up and to the same side on both eyes
+        hr = ir * 0.42
+        d.ellipse([px - hr * 1.6, y - ir * 0.72, px - hr * 1.6 + hr * 2,
+                   y - ir * 0.72 + hr * 2], fill=WHITE)
+        # lash line along the top
+        d.arc([ex - ew, y - eh, ex + ew, y + eh], start=195, end=345,
+              fill=INK, width=8)
+    # brows
+    for sx in (-1, 1):
+        bx = x + sx * r * 0.40
+        d.arc([bx - r * 0.24, y - r * 0.68, bx + r * 0.24, y - r * 0.30],
+              start=200, end=340, fill=HAIR, width=8)
+
+
+def girl(s, x, y, r, t, talking=0.0):
+    """Lulu - the channel's own little girl, drawn the same way as the rest.
+
+    Fatema asked for "disney cute girl type" for the learning videos. The look
+    is the thing she means - big eyes with a highlight, a round face, a tiny
+    body, bouncing - and none of it is anybody's character. A copied one would
+    take the channel down, and a made-for-kids channel has no appeal from a
+    copyright strike.
+
+    Everything here is an ellipse, a polygon or an arc, so she renders at the
+    same speed as the chick: no GPU, no model, no licence.
+    """
+    squash = 1.0 + 0.05 * math.sin(2 * math.pi * t * 2)
+    hr = r * 0.74                      # head radius
+    hx, hy = x, y - r * 0.26 * squash  # head centre
+    by = y + r * 0.62                  # body top
+    d = s.d
+
+    # legs and shoes, behind the dress. They start under the hem, not at the
+    # shoulders: the first version had them 0.3r long and the whole figure
+    # read as a flying saucer with a face on it.
+    hem = by + r * 0.52
+    for sx in (-1, 1):
+        lx = x + sx * r * 0.20
+        d.line([lx, hem - r * 0.06, lx, hem + r * 0.40], fill=SKIN,
+               width=int(r * 0.15))
+        d.ellipse([lx - r * 0.17, hem + r * 0.32, lx + r * 0.17, hem + r * 0.56],
+                  fill=RED, outline=INK, width=6)
+
+    # dress: narrow at the shoulders, flaring to the hem
+    d.polygon([(x - r * 0.28, by - r * 0.12), (x + r * 0.28, by - r * 0.12),
+               (x + r * 0.46, hem), (x - r * 0.46, hem)],
+              fill=TEAL, outline=INK)
+    d.chord([x - r * 0.46, hem - r * 0.14, x + r * 0.46, hem + r * 0.14],
+            start=0, end=180, fill=TEAL, outline=INK, width=7)
+    # collar
+    d.ellipse([x - r * 0.17, by - r * 0.20, x + r * 0.17, by - r * 0.02],
+              fill=SKIN, outline=INK, width=6)
+
+    # arms LAST, on top of the dress. Drawn before it, the dress covered all
+    # but the hand and she had two circles floating at her sides.
+    wave = sway(t, 1.0, 1.5)
+    for sx in (-1, 1):
+        ax = x + sx * r * 0.24
+        ay = by + r * 0.02
+        ex = ax + sx * r * 0.40
+        ey = ay + r * 0.28 - abs(wave) * r * 0.40 * (1.0 if sx > 0 else 0.40)
+        d.line([ax, ay, ex, ey], fill=INK, width=max(3, int(r * 0.13) + 10))
+        d.line([ax, ay, ex, ey], fill=SKIN, width=max(1, int(r * 0.13)))
+        d.ellipse([ex - r * 0.12, ey - r * 0.12, ex + r * 0.12, ey + r * 0.12],
+                  fill=SKIN, outline=INK, width=6)
+        # short sleeve where the arm leaves the dress
+        d.ellipse([ax - r * 0.14, ay - r * 0.12, ax + r * 0.14, ay + r * 0.16],
+                  fill=TEAL, outline=INK, width=6)
+
+    # hair behind the head
+    d.ellipse([hx - hr * 1.10, hy - hr * 1.14, hx + hr * 1.10, hy + hr * 1.02],
+              fill=HAIR)
+    # two buns, bouncing a touch after the head
+    bun = math.sin(2 * math.pi * t * 2 - 0.6) * r * 0.035
+    for sx in (-1, 1):
+        bxx, byy = hx + sx * hr * 1.00, hy - hr * 0.72 + bun
+        d.ellipse([bxx - hr * 0.40, byy - hr * 0.40, bxx + hr * 0.40,
+                   byy + hr * 0.40], fill=HAIR, outline=INK, width=7)
+        d.ellipse([bxx - hr * 0.17, byy + hr * 0.30, bxx + hr * 0.17,
+                   byy + hr * 0.64], fill=PINK, outline=INK, width=5)
+
+    # face
+    d.ellipse([hx - hr, hy - hr * 0.98, hx + hr, hy + hr * 1.02],
+              fill=SKIN, outline=INK, width=9)
+    # fringe sitting on the forehead
+    d.chord([hx - hr * 1.02, hy - hr * 1.10, hx + hr * 1.02, hy + hr * 0.30],
+            start=180, end=360, fill=HAIR, outline=INK, width=7)
+    d.ellipse([hx + hr * 0.18, hy - hr * 0.62, hx + hr * 0.92, hy - hr * 0.02],
+              fill=HAIR)
+
+    _sparkle_eyes(s, hx, hy + hr * 0.06, hr, blink=(t % 1.6) > 1.54)
+    # nose: one dot, or the face reads as a doll
+    d.ellipse([hx - hr * 0.05, hy + hr * 0.34, hx + hr * 0.05, hy + hr * 0.44],
+              fill=(226, 168, 146))
+    s._cheeks(hx, hy + hr * 0.40, hr)
+    s._smile(hx, hy + hr * 0.60, hr * 0.92, open_mouth=talking * 0.8)
+
+
 def brand(s, name="LuluLand Baby"):
     """The channel mark, small, top left, on every frame. A kids channel is
     recognised by a parent scrolling at arm's length, and the mark is what
@@ -244,4 +369,5 @@ def brand(s, name="LuluLand Baby"):
     d.text((cx + r + 42, cy - 30), name, font=f, fill=WHITE)
 
 
-CHARACTERS = {"chick": chick, "cat": cat, "star": star, "bunny": bunny}
+CHARACTERS = {"chick": chick, "cat": cat, "star": star, "bunny": bunny,
+              "girl": girl}
