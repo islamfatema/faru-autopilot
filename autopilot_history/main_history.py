@@ -393,7 +393,37 @@ def _measure_gate():
 _measure_gate()
 
 
-BANK_ORDERED = biased_bank()
+def _on_niche(bank):
+    """Last gate before anything is published.
+
+    grow.py now refuses to WRITE a script that belongs on another channel, and
+    377 that predated it were purged from the three banks. But a bank is a
+    file: it can be hand-edited, or restored from a commit older than the gate.
+    Thirty-nine subjects were running on two channels at once before any of
+    this existed, so the check is worth repeating where it actually costs
+    something - at upload.
+
+    It only ever removes, and never to nothing: if it would empty the bank it
+    returns the bank untouched rather than leave a channel silent.
+    """
+    try:
+        sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+        from grow import off_niche, other_channel_subjects, taken_elsewhere
+        others = other_channel_subjects(CHANNEL_KEY)
+    except Exception as e:
+        print("niche gate unavailable (%s) - publishing unfiltered"
+              % str(e)[:90], flush=True)
+        return bank
+    keep = [d for d in bank
+            if not (off_niche(CHANNEL_KEY, d) or "").startswith("off-niche")
+            and not taken_elsewhere(d.get("title", ""), others)]
+    if len(keep) != len(bank):
+        print("niche gate: %d of %d scripts belong on another channel - skipped"
+              % (len(bank) - len(keep), len(bank)), flush=True)
+    return keep or bank
+
+
+BANK_ORDERED = _on_niche(biased_bank())
 
 # Rotation origin: the day the non-repeating rotation was introduced.
 # Do not change this - moving it re-runs scripts the channel has already posted.
