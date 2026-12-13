@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-12T21:27:53.769258+00:00",
+  "generated": "2026-12-13T20:48:14.833286+00:00",
   "subscribers": "45",
-  "total_views": "42407",
+  "total_views": "42965",
   "videos_analysed": 399,
-  "median_views_per_day": 1.27,
+  "median_views_per_day": 1.31,
   "top_10": [
+    {
+      "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
+      "views": 653,
+      "vpd": 1031.05,
+      "verdict": "WINNER",
+      "id": "UAcs9fi4O1Y"
+    },
+    {
+      "title": "Why Giraffes Have Super Long Necks! \ud83e\udd92 #facts #animals #biology",
+      "views": 94,
+      "vpd": 123.28,
+      "verdict": "WINNER",
+      "id": "1bRJBNkwgxU"
+    },
+    {
+      "title": "Why Milk Turns White Instead of Clear \ud83e\udd5b #facts #science #physics",
+      "views": 77,
+      "vpd": 117.71,
+      "verdict": "WINNER",
+      "id": "BSpLk_vJMco"
+    },
+    {
+      "title": "Why Airplanes Leave White Trails in the Sky! \u2708\ufe0f #facts #aviation #weather",
+      "views": 71,
+      "vpd": 108.54,
+      "verdict": "WINNER",
+      "id": "_m7H3O6klP4"
+    },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 112.89,
+      "vpd": 100.0,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 109.57,
+      "vpd": 98.25,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
+      "title": "Why Violin Bows Are Made of Horsehair \ud83c\udfbb #music #physics #science",
+      "views": 47,
+      "vpd": 94.0,
+      "verdict": "TOO_NEW",
+      "id": "jqS2yrui89Y"
+    },
+    {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 76.08,
+      "vpd": 69.64,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
     },
     {
       "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
       "views": 845,
-      "vpd": 72.66,
+      "vpd": 67.06,
       "verdict": "WINNER",
       "id": "nbYhHUecJik"
     },
     {
       "title": "Your Tongue Doesn't Clean Your Teeth! \ud83e\uddb7 #body #health #facts",
       "views": 450,
-      "vpd": 66.54,
+      "vpd": 58.19,
       "verdict": "WINNER",
       "id": "odiAddAeWEY"
-    },
-    {
-      "title": "How Do Dryer Sheets Work?",
-      "views": 40,
-      "vpd": 64.0,
-      "verdict": "WINNER",
-      "id": "dQ9VRJA_tvI"
-    },
-    {
-      "title": "Were the pyramids built in a desert? #facts#history#ancient",
-      "views": 367,
-      "vpd": 48.74,
-      "verdict": "WINNER",
-      "id": "_xn2bQK9Tzw"
-    },
-    {
-      "title": "Why Crabs Only Walk Sideways! \ud83e\udd80 #facts #animals #biology",
-      "views": 1142,
-      "vpd": 47.61,
-      "verdict": "WINNER",
-      "id": "MjY9tGAYJxA"
-    },
-    {
-      "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
-      "views": 997,
-      "vpd": 45.58,
-      "verdict": "WINNER",
-      "id": "H5wkIPZSiwU"
-    },
-    {
-      "title": "Does Browning Meat Really Seal In The Juices? \ud83e\udd69 #food #cooking #science",
-      "views": 1043,
-      "vpd": 37.12,
-      "verdict": "WINNER",
-      "id": "uUiRYvkF410"
     }
   ],
   "bottom_5": [
@@ -116,12 +116,6 @@
   ],
   "winning_tags": [
     {
-      "tag": "cleaning",
-      "wins": 6,
-      "seen": 6,
-      "rate": 1.0
-    },
-    {
       "tag": "hygiene",
       "wins": 12,
       "seen": 15,
@@ -132,6 +126,18 @@
       "wins": 4,
       "seen": 5,
       "rate": 0.8
+    },
+    {
+      "tag": "earth",
+      "wins": 6,
+      "seen": 8,
+      "rate": 0.75
+    },
+    {
+      "tag": "aviation",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
     },
     {
       "tag": "mouth",
@@ -152,10 +158,16 @@
       "rate": 0.75
     },
     {
-      "tag": "ancient",
-      "wins": 5,
-      "seen": 7,
-      "rate": 0.71
+      "tag": "animals",
+      "wins": 10,
+      "seen": 15,
+      "rate": 0.67
+    },
+    {
+      "tag": "cleaning",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
     },
     {
       "tag": "hair",
@@ -164,19 +176,7 @@
       "rate": 0.67
     },
     {
-      "tag": "aviation",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
       "tag": "display",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "growth",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -190,9 +190,9 @@
   ],
   "counts": {
     "WINNER": 145,
-    "AVERAGE": 110,
-    "UNDERPERFORMER": 144,
-    "TOO_NEW": 0
+    "AVERAGE": 113,
+    "UNDERPERFORMER": 140,
+    "TOO_NEW": 1
   },
   "engagement_top_15": [
     {
@@ -236,16 +236,6 @@
       "id": "H1TSCAUs1Ck"
     },
     {
-      "title": "Why do you feel cold? #body#biology#senses",
-      "views": 32,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 31.25,
-      "comment_rate": 31.25,
-      "engagement": 187.5,
-      "id": "noHoNdceMzA"
-    },
-    {
       "title": "Why Water Actually Puts Out Fire \ud83d\udd25 #facts #science #physics",
       "views": 32,
       "likes": 1,
@@ -274,6 +264,16 @@
       "comment_rate": 30.3,
       "engagement": 181.82,
       "id": "iwnaZ7cP8vc"
+    },
+    {
+      "title": "Why do you feel cold? #body#biology#senses",
+      "views": 34,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 29.41,
+      "comment_rate": 29.41,
+      "engagement": 176.47,
+      "id": "noHoNdceMzA"
     },
     {
       "title": "Does your pillow double in weight? #home#science#facts",
@@ -348,86 +348,6 @@
   ],
   "engagement_bottom_10": [
     {
-      "title": "Why Guinness Bubbles Actually Sink! \ud83c\udf7a #facts #physics #science",
-      "views": 353,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 2.83,
-      "comment_rate": 2.83,
-      "engagement": 17.0,
-      "id": "QRgjihTchB8"
-    },
-    {
-      "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
-      "views": 845,
-      "likes": 9,
-      "comments": 1,
-      "like_rate": 10.65,
-      "comment_rate": 1.18,
-      "engagement": 16.57,
-      "id": "nbYhHUecJik"
-    },
-    {
-      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
-      "views": 850,
-      "likes": 9,
-      "comments": 1,
-      "like_rate": 10.59,
-      "comment_rate": 1.18,
-      "engagement": 16.47,
-      "id": "-sJRF5dZFiQ"
-    },
-    {
-      "title": "Were the pyramids built in a desert? #facts#history#ancient",
-      "views": 367,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 2.72,
-      "comment_rate": 2.72,
-      "engagement": 16.35,
-      "id": "_xn2bQK9Tzw"
-    },
-    {
-      "title": "Why Does Your Body Hair Stop Growing By Itself? \ud83d\udc87\u200d\u2642\ufe0f #facts #biology #hair",
-      "views": 987,
-      "likes": 11,
-      "comments": 1,
-      "like_rate": 11.14,
-      "comment_rate": 1.01,
-      "engagement": 16.21,
-      "id": "enQ4w2E1Dio"
-    },
-    {
-      "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
-      "views": 997,
-      "likes": 9,
-      "comments": 1,
-      "like_rate": 9.03,
-      "comment_rate": 1.0,
-      "engagement": 14.04,
-      "id": "H5wkIPZSiwU"
-    },
-    {
-      "title": "Why Crabs Only Walk Sideways! \ud83e\udd80 #facts #animals #biology",
-      "views": 1142,
-      "likes": 10,
-      "comments": 1,
-      "like_rate": 8.76,
-      "comment_rate": 0.88,
-      "engagement": 13.13,
-      "id": "MjY9tGAYJxA"
-    },
-    {
-      "title": "Does Greasy Food Actually Cure Hangovers? \ud83e\udd53",
-      "views": 410,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 2.44,
-      "engagement": 12.2,
-      "id": "agaIZ3YUq6c"
-    },
-    {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
       "likes": 3,
@@ -438,6 +358,16 @@
       "id": "4VT0qlBq1eY"
     },
     {
+      "title": "Sloths Can Hold Their Breath Longer Than Dolphins \ud83e\udda5 #facts #shorts",
+      "views": 355,
+      "likes": 3,
+      "comments": 0,
+      "like_rate": 8.45,
+      "comment_rate": 0.0,
+      "engagement": 8.45,
+      "id": "srzZQJnC88w"
+    },
+    {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
       "likes": 2,
@@ -446,7 +376,77 @@
       "comment_rate": 1.08,
       "engagement": 7.58,
       "id": "k8-MFKTuStE"
+    },
+    {
+      "title": "Were carrots always orange? #facts#history#food",
+      "views": 218,
+      "likes": 1,
+      "comments": 0,
+      "like_rate": 4.59,
+      "comment_rate": 0.0,
+      "engagement": 4.59,
+      "id": "UGZKIYdyTnE"
+    },
+    {
+      "title": "Were woolly mammoths alive when pyramids were built? #facts#history#animals",
+      "views": 63,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "GGIZiSO_U20"
+    },
+    {
+      "title": "Was the fax machine patented before the telephone? #history#technology#facts",
+      "views": 72,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "lkyi-lbBu_w"
+    },
+    {
+      "title": "Do Your Two Eyes See Exactly The Same Image?",
+      "views": 47,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "4QXdtF7g8lQ"
+    },
+    {
+      "title": "Why Does Your Left Lung Smaller Than Your Right? \ud83e\udec1 #facts #biology #science",
+      "views": 110,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "5CNq1i2m_VA"
+    },
+    {
+      "title": "Is glass a slow moving liquid? #facts#shorts#didyouknow",
+      "views": 41,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "nUYaEa7AvRc"
+    },
+    {
+      "title": "Can your teeth hear sounds? #facts#body#science",
+      "views": 38,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "Cf00h9oNSBo"
     }
   ],
-  "median_engagement": 75.76
+  "median_engagement": 71.43
 }
