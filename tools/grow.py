@@ -622,6 +622,126 @@ def promises_kept(d):
     return None
 
 
+# --------------------------------------------------------------------------
+# Rise is a motivation channel and it drifted into trivia. The brief has said
+# "THIS IS NOT A FACTS CHANNEL" in capitals since September and the model went
+# on writing "Venus Is Hotter Than Mercury", "Your Left Nostril Works Harder
+# Than Your Right" and "Sloths Can Hold Their Breath Longer Than Dolphins" -
+# seven of its last sixty uploads were tagged #biology or #physics, and
+# eighteen of its titles are the same subject FaRu Fact already published.
+# A rule written in prose is a suggestion. This one is a gate.
+
+_WORLD = set("""
+venus mercury mars jupiter saturn neptune uranus pluto planet planets galaxy
+stars universe comet asteroid orbit solar eclipse nebula astronaut
+lightning thunder atom atoms molecule electron proton gravity photon
+laser magnet magnetic electricity voltage helium oxygen nitrogen hydrogen
+boiling freezing evaporate kelvin celsius fahrenheit chemical acid alloy
+shark sharks dolphin dolphins sloth sloths penguin penguins octopus whale
+whales bee bees ant ants spider spiders elephant snake crab crabs dinosaur
+dinosaurs mammoth pigeon jellyfish starfish
+nostril nostrils lung lungs liver kidney kidneys spleen intestine intestines
+stomach bones eardrum cornea retina tongue fingernail fingernails toenail
+eyelash eyelashes saliva enamel cartilage tendon follicle cells dna neuron
+neurons capillary artery arteries hemoglobin blood skeleton ribcage
+viking vikings pharaoh pyramid pyramids cleopatra napoleon roman romans
+medieval empire dynasty ancient
+volcano volcanoes glacier glaciers desert continent antarctica everest
+""".split())
+
+_INNER = set("""
+feel feels feeling felt believe belief think thought afraid fear scared
+anxious anxiety tired exhausted exhaustion lazy guilty guilt shame ashamed
+worth worthy deserve discipline habit habits choose choice chose avoid
+avoiding procrastinate procrastinating motivation motivated confidence
+confident lonely alone angry anger regret forgive forgiving boundary
+boundaries enough trying quit quitting rest resting burnout overwhelmed
+overwhelm compare comparing comparison jealous proud pride grief grieving
+heal healing energy focus attention purpose stuck trust honest apologise
+apologize worry worried stress stressed mind yourself self ready waiting
+patience courage brave kindness resentment hurt lost failure failing
+""".split())
+
+_WORDS = re.compile(r"[a-z']+")
+
+
+def off_niche(key, d):
+    """Refuse a script that belongs on a different channel."""
+    if key != "us":
+        return None
+    title = re.sub(r"#\w+", " ", d.get("title") or "").lower()
+    hit = _WORLD & set(_WORDS.findall(title))
+    if hit:
+        return "off-niche for a motivation channel (%s): %r" % (
+            ", ".join(sorted(hit)), (d.get("title") or "")[:48])
+    # Not an inner-life word list - that rejected "The Work Is The Reward" and
+    # 242 other perfectly good scripts. The channel's own brief gives the real
+    # test: "Second person - talk to one person, not a crowd." Every one of its
+    # measured winners obeys it; a script that never addresses the viewer is
+    # describing the world, which is the other channels' job.
+    body = " ".join([title] + [str(p) for p in (d.get("phrases") or [])]).lower()
+    if not ({"you", "your", "yours", "yourself"} & set(_WORDS.findall(body))):
+        return "never speaks to the viewer: %r" % ((d.get("title") or "")[:48])
+    return None
+
+
+# --------------------------------------------------------------------------
+# The same subject must not run on two channels. Eighteen Rise titles and
+# sixteen FaRu titles were already published elsewhere in this account -
+# "Napoleon Was Once Attacked by Rabbits" ran on both FaRu and History, the
+# tongue one on both Rise and FaRu. Each copy splits the reach of the other
+# and teaches YouTube that the two channels are the same channel.
+
+_SUBJ_STOP = set("""
+the a an is are was were be been being your you my of to in on for and or not
+that this it its with as at by from how why what does do did when who whose
+never isnt dont doesnt cant wont shorts video really actually just more than
+most every all any their there here them they we us our one two
+""".split())
+
+
+def subject(t):
+    t = re.sub(r"#\w+", " ", t or "").lower()
+    return frozenset(w for w in re.findall(r"[a-z]+", t)
+                     if w not in _SUBJ_STOP and len(w) > 2)
+
+
+def other_channel_subjects(key):
+    """Every subject already written or published on the OTHER channels."""
+    out = []
+    for k, cfg in CHANNELS.items():
+        if k == key:
+            continue
+        bank = os.path.join(ROOT, cfg["dir"], cfg["bank"])
+        try:
+            for d in json.load(io.open(bank, encoding="utf-8")):
+                s = subject(d.get("title", ""))
+                if len(s) >= 3:
+                    out.append(s)
+        except Exception:
+            pass
+        live = os.path.join(ROOT, "analytics", "videos_%s.json" % k)
+        try:
+            data = json.load(io.open(live, encoding="utf-8"))
+            for m in (data.get("videos") or {}).values():
+                s = subject(m.get("title", ""))
+                if len(s) >= 3:
+                    out.append(s)
+        except Exception:
+            pass
+    return out
+
+
+def taken_elsewhere(title, others, thresh=0.75):
+    s = subject(title)
+    if len(s) < 3:
+        return False
+    for o in others:
+        if len(s & o) / min(len(s), len(o)) >= thresh:
+            return True
+    return False
+
+
 def valid(d):
     if not isinstance(d, dict):
         return "not an object"
@@ -1116,6 +1236,8 @@ def grow(key_name, target, dry, gkey):
 
     seen_titles = set(norm_title(d["title"]) for d in bank)
     seen_shingles = [shingles(d.get("narration", "")) for d in bank]
+    others = other_channel_subjects(key_name)
+    print("  %d subjects already used on the other channels" % len(others))
 
     added, attempts = 0, 0
     while len(bank) - done < want and attempts < 12:
@@ -1170,9 +1292,13 @@ def grow(key_name, target, dry, gkey):
             continue
 
         for d in items:
-            why = valid(d)
+            why = valid(d) or off_niche(key_name, d)
             if why:
                 print("  reject (%s)" % why, flush=True)
+                continue
+            if taken_elsewhere(d["title"], others):
+                print("  reject (this subject already runs on another channel): %r"
+                      % d["title"][:48], flush=True)
                 continue
             nt = norm_title(d["title"])
             if nt in seen_titles:
@@ -1186,6 +1312,7 @@ def grow(key_name, target, dry, gkey):
             bank.append(d)
             seen_titles.add(nt)
             seen_shingles.append(shingles(d["narration"]))
+            others.append(subject(d["title"]))
             added += 1
         time.sleep(2)
 

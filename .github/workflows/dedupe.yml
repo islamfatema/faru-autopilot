@@ -63,16 +63,34 @@ jobs:
           if [ "${{ github.event.inputs.apply }}" = "false" ]; then APPLY=""; fi
           python tools/hide_duplicates.py --key "${{ matrix.channel }}" $APPLY
 
+      # Fatema's screenshot of Rise With Fate was full of respiratory trivia
+      # on a motivation channel. The gates in tools/grow.py stop more being
+      # written; this hides the ones already published. Not for 'baby' - its
+      # subject has no overlap with the other three.
+      - name: Hide anything that belongs on another channel
+        if: ${{ matrix.channel != 'baby' }}
+        env:
+          YT_REFRESH_TOKEN_MANAGE: >-
+            ${{ matrix.channel == 'history'
+                && secrets.YT_REFRESH_TOKEN_MANAGE_HISTORY
+                || (matrix.channel == 'us'
+                    && secrets.YT_REFRESH_TOKEN_MANAGE_US
+                    || secrets.YT_REFRESH_TOKEN_MANAGE) }}
+        run: |
+          APPLY="--apply"
+          if [ "${{ github.event.inputs.apply }}" = "false" ]; then APPLY=""; fi
+          python tools/hide_off_niche.py --key "${{ matrix.channel }}" $APPLY
+
       - name: Record which ones are hidden
         if: ${{ github.event.inputs.apply != 'false' }}
         run: |
           git config user.name  "faru-autopilot"
           git config user.email "autopilot@users.noreply.github.com"
-          git add analytics/hidden_*.json || true
+          git add analytics/hidden_*.json analytics/offniche_*.json || true
           if git diff --cached --quiet; then
             echo "nothing new hidden"
           else
-            git commit -m "dedupe: ${{ matrix.channel }} duplicates made private [skip ci]"
+            git commit -m "dedupe: ${{ matrix.channel }} duplicates and off-niche uploads made private [skip ci]"
             for i in 1 2 3 4 5; do
               git rebase --abort 2>/dev/null || true; git merge --abort 2>/dev/null || true; git pull --rebase --autostash origin main && git push origin main && break
               sleep 10
