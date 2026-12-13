@@ -33,8 +33,50 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-from hide_duplicates import access_token, from_channel, set_private  # noqa: E402
+from hide_duplicates import (API, _open, access_token, from_channel,  # noqa: E402
+                             set_private)
 from grow import off_niche, other_channel_subjects, taken_elsewhere  # noqa: E402
+
+import json as _json
+import urllib.request as _url
+
+
+def by_ids(ids, token):
+    """Title, date and privacy for videos this tool hid - from_channel only
+    lists public ones, so a hidden video is invisible to it."""
+    out = {}
+    for i in range(0, len(ids), 50):
+        req = _url.Request(
+            "%s/videos?part=snippet,status&id=%s" % (API, ",".join(ids[i:i + 50])),
+            headers={"Authorization": "Bearer " + token})
+        with _open(req) as r:
+            for v in _json.loads(r.read()).get("items", []):
+                out[v["id"]] = {"title": v["snippet"]["title"],
+                                "published": v["snippet"]["publishedAt"],
+                                "privacy": v.get("status", {}).get("privacyStatus")}
+    return out
+
+
+def set_public(vid, token):
+    req = _url.Request(
+        "%s/videos?part=status" % API,
+        data=_json.dumps({"id": vid,
+                          "status": {"privacyStatus": "public"}}).encode(),
+        headers={"Authorization": "Bearer " + token,
+                 "Content-Type": "application/json"},
+        method="PUT")
+    with _open(req) as r:
+        return _json.loads(r.read()).get("status", {}).get("privacyStatus")
+
+
+def should_hide(key, title, published, others):
+    """None to keep it, otherwise why it goes private."""
+    why = off_niche(key, {"title": title, "phrases": [title, "you"]})
+    if why and why.startswith("off-niche"):
+        return "wrong channel"
+    if taken_elsewhere(title, others, before=published[:10]):
+        return "another channel had it first"
+    return None
 
 
 def main():
@@ -55,6 +97,29 @@ def main():
     except Exception:
         already = set()
 
+    # Put back anything this tool hid that the rule no longer condemns. Its
+    # first run had no date test and made five of History's best videos
+    # private - including its 1,022-view mammoth Short - because FaRu copied
+    # those subjects three months later. A tool that changes its mind has to
+    # undo its own past decisions, not leave them standing.
+    restored = []
+    if already:
+        was = by_ids(sorted(already), token)
+        for vid, m in was.items():
+            if should_hide(a.key, m["title"], m["published"], others):
+                continue
+            print("  PUT BACK  %s  %s" % (m["published"][:10], m["title"][:60]))
+            if a.apply and m["privacy"] != "public":
+                try:
+                    print("    -> %s" % set_public(vid, token), flush=True)
+                except Exception as e:
+                    print("    FAILED: %s" % str(e)[:140], flush=True)
+                    continue
+                time.sleep(0.4)
+            restored.append(vid)
+        if restored:
+            already -= set(restored)
+
     hide = []
     for vid, m in sorted(live.items(), key=lambda kv: -kv[1]["views"]):
         if vid in already:
@@ -63,12 +128,8 @@ def main():
         # off_niche also wants captions; the title alone is the subject, and a
         # published video's captions are not in this file. Pass a second-person
         # stand-in so only the world-fact half of the gate can fire.
-        why = off_niche(a.key, {"title": t, "phrases": [t, "you"]})
-        if why and why.startswith("off-niche"):
-            reason = "wrong channel"
-        elif taken_elsewhere(t, others):
-            reason = "already on another channel"
-        else:
+        reason = should_hide(a.key, t, m["published"], others)
+        if not reason:
             continue
         print("  hide  %5d views  %s  %-26s %s"
               % (m["views"], m["published"][:10], reason, t[:56]))
@@ -78,26 +139,32 @@ def main():
         print("  %d already hidden by an earlier run" % len(already))
     lost = sum(live[v]["views"] for v in hide)
     print("\n%d videos to make private (%d views between them)" % (len(hide), lost))
-    if not hide:
+    if not hide and not restored:
         return 0
     if not a.apply:
         print("(dry run - pass --apply to do it)")
         return 0
 
     done = failed = 0
+    hidden_now = []
     for vid in hide:
         try:
             got = set_private(vid, token)
             print("  %s -> %s" % (vid, got), flush=True)
+            hidden_now.append(vid)
             done += 1
         except Exception as e:
             print("  %s FAILED: %s" % (vid, str(e)[:160]), flush=True)
             failed += 1
         time.sleep(0.4)
-    if done:
+    # Only what actually went private. The first run recorded all eleven ids
+    # while six of the PUTs were failing on quota, which would have made the
+    # next run skip six videos it had never touched.
+    if hidden_now or restored:
         io.open(ledger_path, "w", encoding="utf-8", newline="\n").write(
-            json.dumps(sorted(already | set(hide)), indent=1))
-    print("\nmade private: %d, failed: %d" % (done, failed))
+            json.dumps(sorted(already | set(hidden_now)), indent=1))
+    print("\nmade private: %d, failed: %d, put back: %d"
+          % (done, failed, len(restored)))
     return 1 if failed and not done else 0
 
 

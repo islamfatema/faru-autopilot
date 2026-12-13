@@ -707,7 +707,12 @@ def subject(t):
 
 
 def other_channel_subjects(key):
-    """Every subject already written or published on the OTHER channels."""
+    """Every subject already written or published on the OTHER channels.
+
+    Each entry is (subject, published) - the date is "" for a script that is
+    only written, and an ISO date for one that is live. The date decides who
+    owns a subject: see taken_elsewhere.
+    """
     out = []
     for k, cfg in CHANNELS.items():
         if k == key:
@@ -717,7 +722,7 @@ def other_channel_subjects(key):
             for d in json.load(io.open(bank, encoding="utf-8")):
                 s = subject(d.get("title", ""))
                 if len(s) >= 3:
-                    out.append(s)
+                    out.append((s, ""))
         except Exception:
             pass
         live = os.path.join(ROOT, "analytics", "videos_%s.json" % k)
@@ -726,18 +731,34 @@ def other_channel_subjects(key):
             for m in (data.get("videos") or {}).values():
                 s = subject(m.get("title", ""))
                 if len(s) >= 3:
-                    out.append(s)
+                    out.append((s, (m.get("published") or "")[:10]))
         except Exception:
             pass
     return out
 
 
-def taken_elsewhere(title, others, thresh=0.75):
+def taken_elsewhere(title, others, thresh=0.75, before=None):
+    """Is this subject already in use on another channel?
+
+    With `before` - the date this copy went out - only an EARLIER upload
+    counts. The first run of hide_off_niche.py did not have this and made
+    History's five best videos private: FaRu copied "Woolly Mammoths Were
+    Still Alive When the Great Pyramid Was Built" in December, so the
+    September original on History looked like the duplicate. Whoever
+    published first owns the subject; the later copy is the one that split
+    the reach.
+    """
     s = subject(title)
     if len(s) < 3:
         return False
-    for o in others:
-        if len(s & o) / min(len(s), len(o)) >= thresh:
+    for o, when in others:
+        if len(s & o) / min(len(s), len(o)) < thresh:
+            continue
+        if before is None:
+            return True
+        # A script that is only written, never published, cannot own a
+        # subject against something already live.
+        if when and when < before:
             return True
     return False
 
