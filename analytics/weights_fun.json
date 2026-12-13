@@ -1,20 +1,19 @@
 {
  "key": "fun",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
-  "animals",
-  "coffee"
+  "eyes"
  ],
  "avoid_tags": [
-  "diet"
+  "diet",
+  "cooking"
  ],
  "prefer_title_shapes": [
   "correction"
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
-  "08",
   "11",
   "21"
  ],
