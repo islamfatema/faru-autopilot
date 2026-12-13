@@ -32,7 +32,7 @@ def fetch_real(query, dst):
                "&iiurlwidth=1600&format=json"
                % (COMMONS, urllib.parse.quote(query)))
         req = urllib.request.Request(url, headers={
-            "User-Agent": "faru-autopilot/1.0 (thumbnail; islamfatema04@gmail.com)"})
+            "User-Agent": "faru-autopilot/1.0 (thumbnail; +https://github.com/islamfatema/faru-autopilot)"})
         pages = (json.loads(urllib.request.urlopen(req, timeout=45).read())
                  .get("query") or {}).get("pages") or {}
     except Exception as e:

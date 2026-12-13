@@ -162,7 +162,7 @@ def commons_photo(query, dst_abs, w=1280, h=720):
                "&iiurlwidth=2000&format=json"
                % (COMMONS, urllib.parse.quote(query)))
         req = urllib.request.Request(url, headers={
-            "User-Agent": "faru-autopilot/1.0 (documentary; islamfatema04@gmail.com)"})
+            "User-Agent": "faru-autopilot/1.0 (documentary; +https://github.com/islamfatema/faru-autopilot)"})
         # Commons rate-limits a burst of searches, and a documentary asks for
         # fifty of them in a row: measured, the eleventh call returns 429. Wait
         # and ask again rather than falling back to a generated picture.

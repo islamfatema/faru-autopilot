@@ -52,7 +52,7 @@ def real_photo(query, dst):
                    "&iiurlwidth=1600&format=json"
                    % (COMMONS, urllib.parse.quote(query)))
             req = urllib.request.Request(url, headers={
-                "User-Agent": "faru-autopilot/1.0 (shorts; islamfatema04@gmail.com)"})
+                "User-Agent": "faru-autopilot/1.0 (shorts; +https://github.com/islamfatema/faru-autopilot)"})
             pages = None
             for attempt in range(3):
                 try:
