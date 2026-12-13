@@ -3,24 +3,24 @@
 Views each video had at 4-7 days old, so a video published yesterday is not compared with one published a fortnight ago.
 
     channel      slots   28d med     28d n   14d med     14d n
-    History         10        89       195        95       108
-    Rise            10        57       159        71       107
-    FaRu Fact       10        39       182        36       106
+    History         10        92       190        84        98
+    Rise            10        55       157        74        97
+    FaRu Fact       10        39       177        37        97
 
 ## What each channel does best at, by uploads a day
 
-    Published since 2026-11-14, so every day compared is the same machine.
+    Published since 2026-11-15, so every day compared is the same machine.
 
     channel     a day          days  median   that day
     History     4                 2     166        666
-                5                 7      47        235
+                5                 6      50        248
                 6                 1      17        102
                 9                 4     120       1080
                 10               11      87        870
       -> 28 days says 9 a day, 14 days says 10. They disagree, so HOLD at 10.
 
     Rise        1                 3      27         27
-                2                 6      31         62
+                2                 5      31         62
                 3                 1       7         21
                 4                 1     183        732
                 8                 1     146       1168
@@ -31,7 +31,7 @@ Views each video had at 4-7 days old, so a video published yesterday is not comp
     FaRu Fact   2                 1      74        147
                 3                 2      60        182
                 4                 5      64        256
-                5                 2     101        505
+                5                 1      98        490
                 8                 1     125       1000
                 9                 4      37        333
                 10               10      36        360

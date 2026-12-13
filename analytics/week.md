@@ -1,22 +1,22 @@
-# The week to 2026-12-12
+# The week to 2026-12-13
 
 Every number here is read from the YouTube Analytics API. Nothing is estimated.
 
 ## The target: 100 new subscribers a week, per channel
 
     channel        subs this week subs per 1k   views needed
-    History Tha     156         5        0.67        150,237
-    Rise With F     193         3        1.47         67,871
-    FaRu Fact        45         4        0.91        110,026
+    History Tha     156         5        0.65        152,775
+    Rise With F     193         3        1.47         68,112
+    FaRu Fact        45         4        0.91        110,310
 
-    all three need about 328,134 views a week; they made 10,677.
-    That is 31 times away.
+    all three need about 331,197 views a week; they made 7,284.
+    That is 45 times away.
 
 | channel | subs | published this week | views on them | watch hours |
 |---|---|---|---|---|
-| History That Explains the World | 156 | 60 | 4975 | 6.4 |
-| Rise With Fate | 193 | 63 | 3655 | 3.8 |
-| FaRu Fact | 45 | 60 | 2047 | 2.8 |
+| History That Explains the World | 156 | 62 | 3964 | 6.0 |
+| Rise With Fate | 193 | 60 | 2559 | 2.4 |
+| FaRu Fact | 45 | 60 | 761 | 0.9 |
 
 ## History That Explains the World
 
@@ -29,13 +29,13 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     NET    - LAST 28 DAYS          +17
     subscribers             156 / 1,000        gap 844
     subscribers           156 / 500        gap 344
-    watch hours          24.0 / 3000       gap 2976.0   long-form only
-    watch hours (365d)       24.0 / 4,000      gap 3976.0   long-form only
-    Shorts views (90d)        39356 / 10,000,000  gap 9960644
-    at the last 28 days' rate: 1390 days to 1,000 subscribers, 27832 days to 4,000 hours
+    watch hours          23.8 / 3000       gap 2976.2   long-form only
+    watch hours (365d)       23.8 / 4,000      gap 3976.2   long-form only
+    Shorts views (90d)        39600 / 10,000,000  gap 9960400
+    at the last 28 days' rate: 1390 days to 1,000 subscribers, 28547 days to 4,000 hours
 
-    best    1015 views   14s watched  Ancient Romans Taxed Urine to Fund the Treasury 🪙
-    worst      0 views    0s watched  Why Men's & Women's Shirts Button Differently 👕
+    best    1019 views   14s watched  Ancient Romans Taxed Urine to Fund the Treasury 🪙
+    worst      0 views    0s watched  The Sandwich Was Invented By a Gambler 🥪
 
 ## Rise With Fate
 
@@ -50,7 +50,7 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     subscribers           193 / 500        gap 307
     watch hours           4.3 / 3000       gap 2995.7   long-form only
     watch hours (365d)        4.3 / 4,000      gap 3995.7   long-form only
-    Shorts views (90d)        22146 / 10,000,000  gap 9977854
+    Shorts views (90d)        22056 / 10,000,000  gap 9977944
     at the last 28 days' rate: 1738 days to 1,000 subscribers, 101709 days to 4,000 hours
 
     best     933 views   24s watched  Is Mouth Breathing Keeping You Anxious?
@@ -69,8 +69,8 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     subscribers            45 / 500        gap 455
     watch hours          12.1 / 3000       gap 2987.9   long-form only
     watch hours (365d)       12.1 / 4,000      gap 3987.9   long-form only
-    Shorts views (90d)        29648 / 10,000,000  gap 9970352
+    Shorts views (90d)        28425 / 10,000,000  gap 9971575
     at the last 28 days' rate: 1910 days to 1,000 subscribers, 62034 days to 4,000 hours
 
-    best     451 views   11s watched  Your Tongue Doesn't Clean Your Teeth! 🦷
-    worst      0 views    0s watched  Bell Peppers Are Actually Fruits! 🌶️
+    best     167 views   10s watched  Your Fingernails Don't Actually Grow From the Tip! 💅
+    worst      0 views    0s watched  Your Kitchen Sponge Is Dirtier Than Your Toilet Seat! 
