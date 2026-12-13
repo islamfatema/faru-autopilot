@@ -107,6 +107,13 @@ def main():
         was = by_ids(sorted(already), token)
         for vid, m in was.items():
             if should_hide(a.key, m["title"], m["published"], others):
+                # The ledger says this one is hidden. If it is not, the ledger
+                # is lying: the first run wrote all 35 ids while 28 of the PUTs
+                # were failing on quota, so 19 FaRu videos that should be
+                # private were being skipped every run as already done.
+                if m["privacy"] == "public":
+                    print("  ledger was wrong, still public: %s" % m["title"][:52])
+                    already.discard(vid)
                 continue
             print("  PUT BACK  %s  %s" % (m["published"][:10], m["title"][:60]))
             if a.apply and m["privacy"] != "public":
