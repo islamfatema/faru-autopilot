@@ -1,6 +1,10 @@
 {
  "queries": [
   {
+   "query": "how much is your body",
+   "seen": 13
+  },
+  {
    "query": "what does your brain do",
    "seen": 12
   },
@@ -13,19 +17,15 @@
    "seen": 10
   },
   {
-   "query": "why does my body itch",
-   "seen": 8
-  },
-  {
-   "query": "why does food spoil",
-   "seen": 7
+   "query": "how much of your body is water",
+   "seen": 9
   },
   {
    "query": "how much is your body worth",
    "seen": 7
   },
   {
-   "query": "why does food taste bad when you're sick",
+   "query": "why does food spoil",
    "seen": 6
   },
   {
@@ -37,12 +37,16 @@
    "seen": 5
   },
   {
-   "query": "why does food poisoning happen",
+   "query": "why does my body itch",
    "seen": 5
   },
   {
-   "query": "why does my body ache",
-   "seen": 4
+   "query": "why does food taste bad when you're sick",
+   "seen": 5
+  },
+  {
+   "query": "why does food poisoning happen",
+   "seen": 5
   },
   {
    "query": "how much rare your body is",
@@ -53,23 +57,11 @@
    "seen": 4
   },
   {
-   "query": "why does my body overheat",
-   "seen": 4
-  },
-  {
-   "query": "is it true or not",
-   "seen": 4
-  },
-  {
-   "query": "does your body need sugar",
-   "seen": 4
-  },
-  {
    "query": "what happens if you stop",
    "seen": 4
   },
   {
-   "query": "why does my body hurt",
+   "query": "why does my body ache",
    "seen": 3
   },
   {
@@ -105,11 +97,19 @@
    "seen": 3
   },
   {
+   "query": "why does food matter for mental health",
+   "seen": 3
+  },
+  {
    "query": "why my body heats up",
    "seen": 3
   },
   {
-   "query": "why does my body shake",
+   "query": "why does my body overheat",
+   "seen": 3
+  },
+  {
+   "query": "is it true or not",
    "seen": 3
   },
   {
@@ -121,15 +121,11 @@
    "seen": 3
   },
   {
-   "query": "what causes sleeping paralysis",
+   "query": "does your body need sugar",
    "seen": 3
   },
   {
    "query": "why does spicy food burn when you poop",
-   "seen": 3
-  },
-  {
-   "query": "why does food taste different on plane",
    "seen": 3
   },
   {
@@ -141,15 +137,11 @@
    "seen": 2
   },
   {
+   "query": "why does my body hurt",
+   "seen": 2
+  },
+  {
    "query": "why does my body ache all the time",
-   "seen": 2
-  },
-  {
-   "query": "why does my body hurt all the time",
-   "seen": 2
-  },
-  {
-   "query": "why does my body crave sugar",
    "seen": 2
   },
   {
@@ -157,7 +149,15 @@
    "seen": 2
   },
   {
+   "query": "why does my body hurt all the time",
+   "seen": 2
+  },
+  {
    "query": "what happens when you die",
+   "seen": 2
+  },
+  {
+   "query": "what happens when you stop drinking alcohol",
    "seen": 2
   },
   {
@@ -185,11 +185,7 @@
    "seen": 2
   },
   {
-   "query": "what happens when you swallow gum",
-   "seen": 2
-  },
-  {
-   "query": "why do humans wear clothes",
+   "query": "why do humans have pubic hair",
    "seen": 2
   },
   {
@@ -197,11 +193,11 @@
    "seen": 2
   },
   {
-   "query": "why do humans have pubic hair",
+   "query": "why do humans have two eyes",
    "seen": 2
   },
   {
-   "query": "why do humans have two eyes",
+   "query": "why do humans wear clothes",
    "seen": 2
   },
   {
@@ -237,11 +233,11 @@
    "seen": 2
   },
   {
-   "query": "why do we sleep audiobook",
+   "query": "why do we sleep with blankets",
    "seen": 2
   },
   {
-   "query": "why do we sleep matthew walker",
+   "query": "why do we sleep audiobook",
    "seen": 2
   },
   {
@@ -253,15 +249,11 @@
    "seen": 2
   },
   {
-   "query": "what does your brain do after you die",
-   "seen": 2
-  },
-  {
    "query": "what does your brain do when you learn something new",
    "seen": 2
   },
   {
-   "query": "what does your brain do when you learn something",
+   "query": "what does your brain see after you die",
    "seen": 2
   },
   {
@@ -277,23 +269,15 @@
    "seen": 2
   },
   {
-   "query": "how much your body count",
-   "seen": 2
-  },
-  {
-   "query": "how much of the human body is water",
-   "seen": 2
-  },
-  {
    "query": "what is in your head",
    "seen": 2
   },
   {
-   "query": "what is in your pocket",
+   "query": "what is in your mouth dog",
    "seen": 2
   },
   {
-   "query": "what is in your mouth dog",
+   "query": "what is in your pocket",
    "seen": 2
   },
   {
@@ -317,6 +301,10 @@
    "seen": 2
   },
   {
+   "query": "what is in your hand sermon",
+   "seen": 2
+  },
+  {
    "query": "why does food taste bad after you brush your teeth",
    "seen": 2
   },
@@ -329,19 +317,23 @@
    "seen": 2
   },
   {
-   "query": "why does food stick to stainless steel pans",
-   "seen": 2
-  },
-  {
    "query": "why does food go bad",
    "seen": 2
   },
   {
-   "query": "what happens if you stop blinking",
+   "query": "why does food stick to my cast iron skillet",
+   "seen": 2
+  },
+  {
+   "query": "why does food get moldy",
    "seen": 2
   },
   {
    "query": "what happens if you stop eating sugar",
+   "seen": 2
+  },
+  {
+   "query": "what happens if you stop blinking",
    "seen": 2
   },
   {
@@ -361,10 +353,6 @@
    "seen": 2
   },
   {
-   "query": "what happens if you stop drinking alcohol",
-   "seen": 2
-  },
-  {
    "query": "what happens if you stop drinking water",
    "seen": 2
   },
@@ -373,11 +361,11 @@
    "seen": 2
   },
   {
-   "query": "how long can you hold your breath",
+   "query": "what happens if you stop drinking alcohol",
    "seen": 2
   },
   {
-   "query": "how long can you stay in disneyland",
+   "query": "how long can you hold your breath",
    "seen": 2
   },
   {
@@ -397,7 +385,7 @@
    "seen": 2
   },
   {
-   "query": "why does my body smells bad even after a shower",
+   "query": "why does my body shake",
    "seen": 2
   },
   {
@@ -421,11 +409,23 @@
    "seen": 2
   },
   {
+   "query": "what causes sleeping paralysis",
+   "seen": 2
+  },
+  {
+   "query": "why do we get sleep paralysis",
+   "seen": 2
+  },
+  {
    "query": "why are you sleeping the hardest",
    "seen": 2
   },
   {
-   "query": "what does chess do to your brain",
+   "query": "why are you sleeping to much",
+   "seen": 2
+  },
+  {
+   "query": "what does chess to your brain",
    "seen": 2
   },
   {
@@ -437,7 +437,19 @@
    "seen": 2
   },
   {
+   "query": "why do i always ruin everything",
+   "seen": 2
+  },
+  {
    "query": "what is in the ice cream",
+   "seen": 2
+  },
+  {
+   "query": "what is in the world cup",
+   "seen": 2
+  },
+  {
+   "query": "why does our food keeps blowing up",
    "seen": 2
   },
   {
@@ -449,11 +461,11 @@
    "seen": 2
   },
   {
-   "query": "why does food taste better hot",
+   "query": "why does spicy food burn",
    "seen": 2
   },
   {
-   "query": "why does spicy food burn",
+   "query": "why does food taste better hot",
    "seen": 2
   },
   {
@@ -462,6 +474,10 @@
   },
   {
    "query": "why does food poisoning cause diarrhea",
+   "seen": 2
+  },
+  {
+   "query": "why does each food chain start with a plant",
    "seen": 2
   },
   {
@@ -481,11 +497,11 @@
    "seen": 2
   },
   {
-   "query": "how long can you stay awake",
+   "query": "why does food taste different on plane",
    "seen": 2
   },
   {
-   "query": "how long can you run",
+   "query": "how long can you stay awake",
    "seen": 2
   },
   {
@@ -497,15 +513,19 @@
    "seen": 1
   },
   {
+   "query": "why does my body get so hot at night",
+   "seen": 1
+  },
+  {
    "query": "why does my body feel like it's vibrating",
    "seen": 1
   },
   {
-   "query": "what happens when you finish gta 6",
+   "query": "what happens when you fast",
    "seen": 1
   },
   {
-   "query": "what happens when you fast",
+   "query": "what happens when you finish gta 6",
    "seen": 1
   },
   {
@@ -517,7 +537,7 @@
    "seen": 1
   },
   {
-   "query": "why do humans need sleep",
+   "query": "why do humans",
    "seen": 1
   },
   {
@@ -533,11 +553,15 @@
    "seen": 1
   },
   {
-   "query": "what does your brain look like in real life",
+   "query": "what does your brain feel like",
    "seen": 1
   },
   {
    "query": "what does your brain look like when you learn something new",
+   "seen": 1
+  },
+  {
+   "query": "what does your brain look like in real life",
    "seen": 1
   },
   {
@@ -569,11 +593,11 @@
    "seen": 1
   },
   {
-   "query": "how much your body cost",
+   "query": "how much your body worth",
    "seen": 1
   },
   {
-   "query": "how much your body worth",
+   "query": "how much your body cost",
    "seen": 1
   },
   {
@@ -590,10 +614,6 @@
   },
   {
    "query": "how much sugar does your body need",
-   "seen": 1
-  },
-  {
-   "query": "what is in your lunch box",
    "seen": 1
   },
   {
@@ -617,6 +637,10 @@
    "seen": 1
   },
   {
+   "query": "how long can you last with silver",
+   "seen": 1
+  },
+  {
    "query": "why does my body always hurt",
    "seen": 1
   },
@@ -633,6 +657,10 @@
    "seen": 1
   },
   {
+   "query": "why does my body asian",
+   "seen": 1
+  },
+  {
    "query": "why does my body ache in the morning",
    "seen": 1
   },
@@ -645,15 +673,23 @@
    "seen": 1
   },
   {
+   "query": "why does my body crave sugar",
+   "seen": 1
+  },
+  {
    "query": "why does my body crack so much",
    "seen": 1
   },
   {
-   "query": "why is my body darker than my face",
+   "query": "why does my body do that",
    "seen": 1
   },
   {
-   "query": "why my body is lazy",
+   "query": "why does my body do that podcast",
+   "seen": 1
+  },
+  {
+   "query": "why is my body darker than my face",
    "seen": 1
   },
   {
@@ -681,7 +717,7 @@
    "seen": 1
   },
   {
-   "query": "why does my body itch when i exercise",
+   "query": "why does my body ignore what my mind says",
    "seen": 1
   },
   {
@@ -698,6 +734,10 @@
   },
   {
    "query": "why does my body itch after i shower",
+   "seen": 1
+  },
+  {
+   "query": "why does my body itch when i exercise",
    "seen": 1
   },
   {
@@ -745,11 +785,11 @@
    "seen": 1
   },
   {
-   "query": "why does my body shake randomly",
+   "query": "why does my body smell like poop",
    "seen": 1
   },
   {
-   "query": "why does my body smell like poop",
+   "query": "why does my body shake randomly",
    "seen": 1
   },
   {
@@ -761,6 +801,10 @@
    "seen": 1
   },
   {
+   "query": "why does my body smells bad even after a shower",
+   "seen": 1
+  },
+  {
    "query": "why does my body shake when i get angry",
    "seen": 1
   },
@@ -769,11 +813,11 @@
    "seen": 1
   },
   {
-   "query": "why does my body twitch when i sleep",
+   "query": "why does my body twitch randomly",
    "seen": 1
   },
   {
-   "query": "why does my body twitch randomly",
+   "query": "why does my body twitch when i sleep",
    "seen": 1
   },
   {
@@ -793,23 +837,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you are dehydrated",
-   "seen": 1
-  },
-  {
    "query": "what happens when you are constipated",
-   "seen": 1
-  },
-  {
-   "query": "what happens when you ascend in grow a garden",
-   "seen": 1
-  },
-  {
-   "query": "what happens when you are the 67th like",
-   "seen": 1
-  },
-  {
-   "query": "what happens when you are dying",
    "seen": 1
   },
   {
@@ -817,7 +845,23 @@
    "seen": 1
   },
   {
+   "query": "what happens when you are dehydrated",
+   "seen": 1
+  },
+  {
    "query": "what happens when you accept an offer on vinted",
+   "seen": 1
+  },
+  {
+   "query": "what happens when you are dying",
+   "seen": 1
+  },
+  {
+   "query": "what happens when you ascend in grow a garden",
+   "seen": 1
+  },
+  {
+   "query": "what happens when you astral project",
    "seen": 1
   },
   {
@@ -841,11 +885,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you block a narcissist",
+   "query": "what happens when you burn your tongue",
    "seen": 1
   },
   {
-   "query": "what happens when you block an avoidant",
+   "query": "what happens when you block a narcissist",
    "seen": 1
   },
   {
@@ -853,7 +897,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you burn your tongue",
+   "query": "what happens when you block an avoidant",
    "seen": 1
   },
   {
@@ -893,7 +937,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you call your own phone number",
+   "query": "what happens when you complete gta 6",
    "seen": 1
   },
   {
@@ -901,11 +945,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you drink too much water",
+   "query": "what happens when you delete the app store",
    "seen": 1
   },
   {
-   "query": "what happens when you delete the app store",
+   "query": "what happens when you drink too much water",
    "seen": 1
   },
   {
@@ -913,11 +957,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you die according to the bible",
+   "query": "what happens when you don't eat",
    "seen": 1
   },
   {
-   "query": "what happens when you don't eat",
+   "query": "what happens when you die according to the bible",
    "seen": 1
   },
   {
@@ -941,10 +985,6 @@
    "seen": 1
   },
   {
-   "query": "what happens when you eat watermelon everyday",
-   "seen": 1
-  },
-  {
    "query": "what happens when you eat your boogers",
    "seen": 1
   },
@@ -953,7 +993,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you eat a watermelon seed",
+   "query": "what happens when you eat peanut butter everyday",
+   "seen": 1
+  },
+  {
+   "query": "what happens when you exercise",
    "seen": 1
   },
   {
@@ -961,11 +1005,15 @@
    "seen": 1
   },
   {
-   "query": "what happens when you eat takis",
+   "query": "what happens when you eat a watermelon seed",
    "seen": 1
   },
   {
    "query": "what happens when you hold your poop",
+   "seen": 1
+  },
+  {
+   "query": "what happens when you hold your urine",
    "seen": 1
   },
   {
@@ -977,7 +1025,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you hold your urine",
+   "query": "what happens when you have a concussion",
    "seen": 1
   },
   {
@@ -989,10 +1037,6 @@
    "seen": 1
   },
   {
-   "query": "what happens when you have a concussion",
-   "seen": 1
-  },
-  {
    "query": "what happens when you have diarrhea",
    "seen": 1
   },
@@ -1001,7 +1045,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you hiccup",
+   "query": "what happens when you hold your breath",
    "seen": 1
   },
   {
@@ -1025,15 +1069,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you ignore a man",
-   "seen": 1
-  },
-  {
-   "query": "what happens when you initialize your ps4",
-   "seen": 1
-  },
-  {
    "query": "what happens when you ignore her",
+   "seen": 1
+  },
+  {
+   "query": "what happens when you ignore a man",
    "seen": 1
   },
   {
@@ -1042,6 +1082,10 @@
   },
   {
    "query": "what happens when you isolate yourself",
+   "seen": 1
+  },
+  {
+   "query": "what happens when you itch",
    "seen": 1
   },
   {
@@ -1061,7 +1105,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you microwave metal",
+   "query": "what happens when you meet hanako at embers",
    "seen": 1
   },
   {
@@ -1069,7 +1113,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you meet hanako at embers",
+   "query": "what happens when you microwave metal",
    "seen": 1
   },
   {
@@ -1085,11 +1129,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you put god first",
+   "query": "what happens when you pay with your smartphone",
    "seen": 1
   },
   {
-   "query": "what happens when you pay with your smartphone",
+   "query": "what happens when you put god first",
    "seen": 1
   },
   {
@@ -1125,11 +1169,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you reset your iphone",
+   "query": "what happens when you reset your toca boca world",
    "seen": 1
   },
   {
-   "query": "what happens when you reset your toca boca world",
+   "query": "what happens when you reset your iphone",
    "seen": 1
   },
   {
@@ -1145,6 +1189,10 @@
    "seen": 1
   },
   {
+   "query": "what happens when you remove the hippocampus",
+   "seen": 1
+  },
+  {
    "query": "what happens when you read everyday",
    "seen": 1
   },
@@ -1157,11 +1205,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you remove the hippocampus",
+   "query": "what happens when you refuse to identify yourself",
    "seen": 1
   },
   {
-   "query": "what happens when you refuse to identify yourself",
+   "query": "what happens when you swallow gum",
    "seen": 1
   },
   {
@@ -1169,11 +1217,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you stop vaping",
+   "query": "what happens when you stop chasing your friends",
    "seen": 1
   },
   {
-   "query": "what happens when you stop chasing your friends",
+   "query": "what happens when you stop vaping",
    "seen": 1
   },
   {
@@ -1189,10 +1237,6 @@
    "seen": 1
   },
   {
-   "query": "what happens when you swallow a tooth",
-   "seen": 1
-  },
-  {
    "query": "what happens when you turn the devil down",
    "seen": 1
   },
@@ -1201,7 +1245,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you take creatine",
+   "query": "what happens when you treat your father exactly like he treated you",
    "seen": 1
   },
   {
@@ -1209,7 +1253,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you treat your father exactly like he treated you",
+   "query": "what happens when you take creatine",
    "seen": 1
   },
   {
@@ -1217,11 +1261,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you throw your back out",
+   "query": "what happens when you take cold showers",
    "seen": 1
   },
   {
-   "query": "what happens when you take cold showers",
+   "query": "what happens when you throw your back out",
    "seen": 1
   },
   {
@@ -1229,19 +1273,7 @@
    "seen": 1
   },
   {
-   "query": "what happens when you type a url in web browser",
-   "seen": 1
-  },
-  {
-   "query": "what happens when you wear 1000 pounds",
-   "seen": 1
-  },
-  {
-   "query": "what happens when you wear 1000 pounds for 10 years",
-   "seen": 1
-  },
-  {
-   "query": "what happens when you work out",
+   "query": "what happens when you take steroids",
    "seen": 1
   },
   {
@@ -1249,11 +1281,11 @@
    "seen": 1
   },
   {
-   "query": "what happens when you walk everyday",
+   "query": "what happens when you work out",
    "seen": 1
   },
   {
-   "query": "what happens when you walk on an empty stomach",
+   "query": "what happens when you walk everyday",
    "seen": 1
   },
   {
@@ -1261,11 +1293,19 @@
    "seen": 1
   },
   {
+   "query": "what happens when you workout while fasting",
+   "seen": 1
+  },
+  {
    "query": "what happens when you walk",
    "seen": 1
   },
   {
-   "query": "why do humans always try to fight gravity",
+   "query": "what happens when you wake up a sleepwalker",
+   "seen": 1
+  },
+  {
+   "query": "what happens when you whistle at night",
    "seen": 1
   },
   {
@@ -1273,15 +1313,23 @@
    "seen": 1
   },
   {
-   "query": "why do humans always sit at the back",
-   "seen": 1
-  },
-  {
    "query": "why do humans always win in fantasy",
    "seen": 1
   },
   {
+   "query": "why do humans always sit in the back",
+   "seen": 1
+  },
+  {
+   "query": "why do humans always try to fight gravity",
+   "seen": 1
+  },
+  {
    "query": "why do humans answer when we meow",
+   "seen": 1
+  },
+  {
+   "query": "why do humans act the way they do",
    "seen": 1
   },
   {
@@ -1297,11 +1345,7 @@
    "seen": 1
   },
   {
-   "query": "why did ancient humans evolve in africa",
-   "seen": 1
-  },
-  {
-   "query": "why do autistic people love trains",
+   "query": "why do autistic people really love manga",
    "seen": 1
   },
   {
@@ -1309,11 +1353,11 @@
    "seen": 1
   },
   {
-   "query": "why do humans bathe",
+   "query": "why do humans blush",
    "seen": 1
   },
   {
-   "query": "why do humans blush",
+   "query": "why do humans bathe",
    "seen": 1
   },
   {
@@ -1361,19 +1405,19 @@
    "seen": 1
   },
   {
-   "query": "why do humans cook",
-   "seen": 1
-  },
-  {
    "query": "why do humans cook food",
    "seen": 1
   },
   {
-   "query": "why do humans clap",
+   "query": "why do humans celebrate thanksgiving",
    "seen": 1
   },
   {
-   "query": "why do humans create art",
+   "query": "why do humans cook",
+   "seen": 1
+  },
+  {
+   "query": "why do humans clap",
    "seen": 1
   },
   {
@@ -1421,11 +1465,11 @@
    "seen": 1
   },
   {
-   "query": "why do humans eat 3 meals a day",
+   "query": "why do humans enjoy music",
    "seen": 1
   },
   {
-   "query": "why do humans enjoy music",
+   "query": "why do humans eat 3 meals a day",
    "seen": 1
   },
   {
@@ -1469,19 +1513,19 @@
    "seen": 1
   },
   {
+   "query": "why do humans have periods",
+   "seen": 1
+  },
+  {
    "query": "why do humans have wisdom teeth",
    "seen": 1
   },
   {
-   "query": "why do humans have different hair types",
+   "query": "why do humans have menopause",
    "seen": 1
   },
   {
    "query": "why do humans hate mutants",
-   "seen": 1
-  },
-  {
-   "query": "why do humans have a tailbone",
    "seen": 1
   },
   {
@@ -1505,11 +1549,15 @@
    "seen": 1
   },
   {
-   "query": "why did humans invent guns",
+   "query": "why did humans invent kings",
    "seen": 1
   },
   {
    "query": "why did humans invent the toilet",
+   "seen": 1
+  },
+  {
+   "query": "why did humans invent guns",
    "seen": 1
   },
   {
@@ -1549,11 +1597,11 @@
    "seen": 1
   },
   {
-   "query": "why do people make fun of me",
+   "query": "why do people move",
    "seen": 1
   },
   {
-   "query": "why do people move",
+   "query": "why do people make fun of me",
    "seen": 1
   },
   {
@@ -1613,6 +1661,10 @@
    "seen": 1
   },
   {
+   "query": "why do people run from me ralph",
+   "seen": 1
+  },
+  {
    "query": "why do people run",
    "seen": 1
   },
@@ -1626,10 +1678,6 @@
   },
   {
    "query": "why do people reject jesus",
-   "seen": 1
-  },
-  {
-   "query": "why do people repeat themselves",
    "seen": 1
   },
   {
@@ -1673,15 +1721,19 @@
    "seen": 1
   },
   {
-   "query": "why do humans tell stories",
-   "seen": 1
-  },
-  {
    "query": "why do humans throw up",
    "seen": 1
   },
   {
+   "query": "why do humans tell stories",
+   "seen": 1
+  },
+  {
    "query": "why do humans think",
+   "seen": 1
+  },
+  {
+   "query": "why do humans take so long to grow up",
    "seen": 1
   },
   {
@@ -1693,15 +1745,11 @@
    "seen": 1
   },
   {
-   "query": "why do humans take so long to grow up",
+   "query": "why do humans talk in their sleep",
    "seen": 1
   },
   {
    "query": "why do humans take over fantasy world",
-   "seen": 1
-  },
-  {
-   "query": "why do people torment me",
    "seen": 1
   },
   {
@@ -1729,7 +1777,7 @@
    "seen": 1
   },
   {
-   "query": "why do humans war",
+   "query": "why do humans worship",
    "seen": 1
   },
   {
@@ -1737,11 +1785,15 @@
    "seen": 1
   },
   {
+   "query": "why do humans wage war",
+   "seen": 1
+  },
+  {
    "query": "why do humans wear shoes",
    "seen": 1
   },
   {
-   "query": "why do humans worship",
+   "query": "is it true that you are the one for me",
    "seen": 1
   },
   {
@@ -1762,10 +1814,6 @@
   },
   {
    "query": "is it true that the eggs are ai generated",
-   "seen": 1
-  },
-  {
-   "query": "is it true that the eggs are ai generated kreekcraft",
    "seen": 1
   },
   {
@@ -1833,11 +1881,11 @@
    "seen": 1
   },
   {
-   "query": "why can't i sleep anymore",
+   "query": "what do you sleep at night",
    "seen": 1
   },
   {
-   "query": "what do you sleep at night",
+   "query": "why can't i sleep anymore",
    "seen": 1
   },
   {
@@ -1878,6 +1926,10 @@
   },
   {
    "query": "why we sleep by matthew walker",
+   "seen": 1
+  },
+  {
+   "query": "why do we sleep curious questions",
    "seen": 1
   },
   {
@@ -1949,11 +2001,11 @@
    "seen": 1
   },
   {
-   "query": "why should we not sleep in afternoon",
+   "query": "what would you sleep in",
    "seen": 1
   },
   {
-   "query": "what would you sleep in",
+   "query": "why should we not sleep in afternoon",
    "seen": 1
   },
   {
@@ -1974,6 +2026,10 @@
   },
   {
    "query": "why do people talk in sleep",
+   "seen": 1
+  },
+  {
+   "query": "why do we sleep matthew walker",
    "seen": 1
   },
   {
@@ -2009,15 +2065,7 @@
    "seen": 1
   },
   {
-   "query": "why am i sleeping too much",
-   "seen": 1
-  },
-  {
    "query": "why do we sleep peekaboo kidz",
-   "seen": 1
-  },
-  {
-   "query": "why do we get sleep paralysis",
    "seen": 1
   },
   {
@@ -2037,11 +2085,11 @@
    "seen": 1
   },
   {
-   "query": "why do we need to sleep pinkfong",
+   "query": "why do people have sleep paralysis",
    "seen": 1
   },
   {
-   "query": "why do people have sleep paralysis",
+   "query": "why do we need to sleep pinkfong",
    "seen": 1
   },
   {
@@ -2081,15 +2129,7 @@
    "seen": 1
   },
   {
-   "query": "why do we sleep the dr binocs show",
-   "seen": 1
-  },
-  {
    "query": "why can't i sleep through the night",
-   "seen": 1
-  },
-  {
-   "query": "why are you sleeping to much",
    "seen": 1
   },
   {
@@ -2097,15 +2137,15 @@
    "seen": 1
   },
   {
-   "query": "why do we sleep walking",
-   "seen": 1
-  },
-  {
-   "query": "why do we sleep with blankets",
+   "query": "why do we go to sleep",
    "seen": 1
   },
   {
    "query": "why do we sleep when our beds are burning",
+   "seen": 1
+  },
+  {
+   "query": "why do we sleep walking",
    "seen": 1
   },
   {
@@ -2129,6 +2169,10 @@
    "seen": 1
   },
   {
+   "query": "what does your brain actually do",
+   "seen": 1
+  },
+  {
    "query": "what is the brain of a computer",
    "seen": 1
   },
@@ -2149,7 +2193,15 @@
    "seen": 1
   },
   {
-   "query": "what does chess to your brain",
+   "query": "what does your brain do after you die",
+   "seen": 1
+  },
+  {
+   "query": "what does your brain do when you learn something",
+   "seen": 1
+  },
+  {
+   "query": "what does chess do to your brain",
    "seen": 1
   },
   {
@@ -2162,10 +2214,6 @@
   },
   {
    "query": "what are the brain exercises",
-   "seen": 1
-  },
-  {
-   "query": "does your brain eat itself without sleep",
    "seen": 1
   },
   {
@@ -2197,10 +2245,6 @@
    "seen": 1
   },
   {
-   "query": "what does your brain see after you die",
-   "seen": 1
-  },
-  {
    "query": "what does your brain sound like",
    "seen": 1
   },
@@ -2217,10 +2261,6 @@
    "seen": 1
   },
   {
-   "query": "what is the symptoms of brain tumor in tamil",
-   "seen": 1
-  },
-  {
    "query": "what is the symptoms of brain tumor in hindi",
    "seen": 1
   },
@@ -2233,19 +2273,15 @@
    "seen": 1
   },
   {
-   "query": "why do i always apologize",
-   "seen": 1
-  },
-  {
    "query": "why do i always assume the worst",
    "seen": 1
   },
   {
-   "query": "why do i always attract married men",
+   "query": "why do i always apologize",
    "seen": 1
   },
   {
-   "query": "why do i always attract narcissists",
+   "query": "why do i always attract married men",
    "seen": 1
   },
   {
@@ -2258,6 +2294,10 @@
   },
   {
    "query": "why do i always attract broke guys",
+   "seen": 1
+  },
+  {
+   "query": "why do i always attract narcissists",
    "seen": 1
   },
   {
@@ -2293,11 +2333,11 @@
    "seen": 1
   },
   {
-   "query": "why am i always bloated after eating anything",
+   "query": "why am i always broke",
    "seen": 1
   },
   {
-   "query": "why am i always broke",
+   "query": "why am i always bloated after eating anything",
    "seen": 1
   },
   {
@@ -2317,7 +2357,7 @@
    "seen": 1
   },
   {
-   "query": "why do i always choose people that don't choose me",
+   "query": "why do i always choose people who don't choose me",
    "seen": 1
   },
   {
@@ -2325,11 +2365,7 @@
    "seen": 1
   },
   {
-   "query": "why do i always cry when i pray",
-   "seen": 1
-  },
-  {
-   "query": "why do i always cough at night",
+   "query": "why do i always cough",
    "seen": 1
   },
   {
@@ -2337,15 +2373,19 @@
    "seen": 1
   },
   {
-   "query": "why do i always cough",
+   "query": "why do i always cry when i pray",
    "seen": 1
   },
   {
-   "query": "why do i always crash in roblox mobile",
+   "query": "why do i always complain",
    "seen": 1
   },
   {
-   "query": "why do i always cry at small things",
+   "query": "why do i always cough at night",
+   "seen": 1
+  },
+  {
+   "query": "why do i always crave food",
    "seen": 1
   },
   {
@@ -2369,11 +2409,11 @@
    "seen": 1
   },
   {
-   "query": "why do i always die first in valorant",
+   "query": "why do i always dream about my ex",
    "seen": 1
   },
   {
-   "query": "why do i always dream about my ex",
+   "query": "why do i always die first in valorant",
    "seen": 1
   },
   {
@@ -2393,15 +2433,11 @@
    "seen": 1
   },
   {
-   "query": "why do i always expect the worst",
-   "seen": 1
-  },
-  {
    "query": "why do i always end up in toxic relationships",
    "seen": 1
   },
   {
-   "query": "why do i always embarrass myself",
+   "query": "why do i always expect the worst",
    "seen": 1
   },
   {
@@ -2409,7 +2445,7 @@
    "seen": 1
   },
   {
-   "query": "why do i always end up in the friendzone",
+   "query": "why do i always embarrass myself",
    "seen": 1
   },
   {
@@ -2421,11 +2457,15 @@
    "seen": 1
   },
   {
-   "query": "why am i always excluded",
+   "query": "why do i always feel low energy",
    "seen": 1
   },
   {
    "query": "why do i always have to save your",
+   "seen": 1
+  },
+  {
+   "query": "why do i always have mucus in my throat",
    "seen": 1
   },
   {
@@ -2441,19 +2481,15 @@
    "seen": 1
   },
   {
-   "query": "why do i always have mucus in my throat",
-   "seen": 1
-  },
-  {
    "query": "why do i always have a headache",
    "seen": 1
   },
   {
-   "query": "why do i always have diarrhea",
+   "query": "why do i always have to be the bigger person",
    "seen": 1
   },
   {
-   "query": "why do i always have to be the bigger person",
+   "query": "why do i always have low energy",
    "seen": 1
   },
   {
@@ -2549,7 +2585,7 @@
    "seen": 1
   },
   {
-   "query": "why do i always procrastinate studying",
+   "query": "why do i always poop",
    "seen": 1
   },
   {
@@ -2573,15 +2609,11 @@
    "seen": 1
   },
   {
-   "query": "why do i always get pimples on my forehead",
-   "seen": 1
-  },
-  {
    "query": "why do i always get pimples on my chin",
    "seen": 1
   },
   {
-   "query": "why do i always ruin everything",
+   "query": "why do i always get pimples on my forehead",
    "seen": 1
   },
   {
@@ -2625,11 +2657,11 @@
    "seen": 1
   },
   {
-   "query": "why do i always slice my driver",
+   "query": "why do i always see homeless people with dogs",
    "seen": 1
   },
   {
-   "query": "why do i always see homeless people with dogs",
+   "query": "why do i always spill melanie martinez",
    "seen": 1
   },
   {
@@ -2641,7 +2673,7 @@
    "seen": 1
   },
   {
-   "query": "why do i always stink",
+   "query": "why do i always slice my driver",
    "seen": 1
   },
   {
@@ -2649,11 +2681,11 @@
    "seen": 1
   },
   {
-   "query": "why do i always say sorry",
+   "query": "why do i always stink",
    "seen": 1
   },
   {
-   "query": "why do i always second guess myself",
+   "query": "why do i always say sorry",
    "seen": 1
   },
   {
@@ -2665,15 +2697,15 @@
    "seen": 1
   },
   {
-   "query": "why do i always top the golf ball",
-   "seen": 1
-  },
-  {
    "query": "why do i always think he's cheating",
    "seen": 1
   },
   {
    "query": "why do i always think the worst",
+   "seen": 1
+  },
+  {
+   "query": "why do i always top the golf ball",
    "seen": 1
   },
   {
@@ -2685,15 +2717,15 @@
    "seen": 1
   },
   {
+   "query": "why do i always take things so close to heart kaise existence",
+   "seen": 1
+  },
+  {
    "query": "why do i always think worst case scenario",
    "seen": 1
   },
   {
-   "query": "why do i always think about my crush",
-   "seen": 1
-  },
-  {
-   "query": "why do i always think negative thoughts",
+   "query": "why do i always take a fall when i fall in love",
    "seen": 1
   },
   {
@@ -2709,7 +2741,7 @@
    "seen": 1
   },
   {
-   "query": "why do i always wake up in the middle of the night",
+   "query": "why do i always want more",
    "seen": 1
   },
   {
@@ -2721,15 +2753,15 @@
    "seen": 1
   },
   {
-   "query": "why do i always want more",
-   "seen": 1
-  },
-  {
    "query": "why do i always wake up at 4am",
    "seen": 1
   },
   {
    "query": "why do i always want attention",
+   "seen": 1
+  },
+  {
+   "query": "why do i always want to buy something",
    "seen": 1
   },
   {
@@ -2762,6 +2794,10 @@
   },
   {
    "query": "how much can your body change in 2 months",
+   "seen": 1
+  },
+  {
+   "query": "how much can your body change in 2 weeks",
    "seen": 1
   },
   {
@@ -2805,31 +2841,15 @@
    "seen": 1
   },
   {
-   "query": "what is in a black hole",
-   "seen": 1
-  },
-  {
-   "query": "what is in amazon jungle",
-   "seen": 1
-  },
-  {
-   "query": "what is in apple",
-   "seen": 1
-  },
-  {
-   "query": "what is in animal movie",
-   "seen": 1
-  },
-  {
    "query": "what is in your backpack",
    "seen": 1
   },
   {
-   "query": "what is in your baseball bag",
+   "query": "what is in your basement",
    "seen": 1
   },
   {
-   "query": "what is in your basement",
+   "query": "what is in your baseball bag",
    "seen": 1
   },
   {
@@ -2849,15 +2869,7 @@
    "seen": 1
   },
   {
-   "query": "what is in your control and what is not",
-   "seen": 1
-  },
-  {
    "query": "what is in your control",
-   "seen": 1
-  },
-  {
-   "query": "what is in your car",
    "seen": 1
   },
   {
@@ -2865,15 +2877,11 @@
    "seen": 1
   },
   {
+   "query": "what is in your car",
+   "seen": 1
+  },
+  {
    "query": "what is in your cupboard",
-   "seen": 1
-  },
-  {
-   "query": "what is in your college bag",
-   "seen": 1
-  },
-  {
-   "query": "what is in your cricket kit bag",
    "seen": 1
   },
   {
@@ -2885,6 +2893,14 @@
    "seen": 1
   },
   {
+   "query": "what is the chammak challo",
+   "seen": 1
+  },
+  {
+   "query": "what is the champions league",
+   "seen": 1
+  },
+  {
    "query": "what is in your destiny tarot",
    "seen": 1
   },
@@ -2893,7 +2909,7 @@
    "seen": 1
   },
   {
-   "query": "what is in the dark web",
+   "query": "what is in the death note",
    "seen": 1
   },
   {
@@ -2901,11 +2917,15 @@
    "seen": 1
   },
   {
-   "query": "what is in the squishy dumplings",
+   "query": "what is in the dark web",
    "seen": 1
   },
   {
    "query": "what is in the hot dog",
+   "seen": 1
+  },
+  {
+   "query": "what is the delimitation bill",
    "seen": 1
   },
   {
@@ -2917,10 +2937,6 @@
    "seen": 1
   },
   {
-   "query": "what is the donut smp",
-   "seen": 1
-  },
-  {
    "query": "what is in your eyes",
    "seen": 1
   },
@@ -2929,11 +2945,11 @@
    "seen": 1
   },
   {
-   "query": "what is in your ear asmr",
+   "query": "what is in your emergency kit",
    "seen": 1
   },
   {
-   "query": "what is in your emergency kit",
+   "query": "what is in your ear asmr",
    "seen": 1
   },
   {
@@ -2942,6 +2958,10 @@
   },
   {
    "query": "what is an el nino",
+   "seen": 1
+  },
+  {
+   "query": "what is the ending of gta 6",
    "seen": 1
   },
   {
@@ -2957,27 +2977,7 @@
    "seen": 1
   },
   {
-   "query": "english songs",
-   "seen": 1
-  },
-  {
    "query": "what is in your hand",
-   "seen": 1
-  },
-  {
-   "query": "what is in your hand sermon",
-   "seen": 1
-  },
-  {
-   "query": "what is in your house",
-   "seen": 1
-  },
-  {
-   "query": "what is in your hair",
-   "seen": 1
-  },
-  {
-   "query": "what is in your hand a knife",
    "seen": 1
   },
   {
@@ -2985,15 +2985,31 @@
    "seen": 1
   },
   {
+   "query": "what is in your hair",
+   "seen": 1
+  },
+  {
+   "query": "what is in your house",
+   "seen": 1
+  },
+  {
+   "query": "what is in your hand a knife",
+   "seen": 1
+  },
+  {
+   "query": "what is in your head red axes",
+   "seen": 1
+  },
+  {
    "query": "what is in your inventory",
    "seen": 1
   },
   {
-   "query": "what is in your ipad",
+   "query": "what is in your inventory avery",
    "seen": 1
   },
   {
-   "query": "what is in your inventory avery",
+   "query": "what is in your ipad",
    "seen": 1
   },
   {
@@ -3053,15 +3069,15 @@
    "seen": 1
   },
   {
-   "query": "what is in your pencil case",
-   "seen": 1
-  },
-  {
    "query": "what is in your pouch",
    "seen": 1
   },
   {
    "query": "what is in your plate",
+   "seen": 1
+  },
+  {
+   "query": "what is in your pencil case",
    "seen": 1
   },
   {
@@ -3141,11 +3157,11 @@
    "seen": 1
   },
   {
-   "query": "what is in your teeth",
+   "query": "what is in your tummy",
    "seen": 1
   },
   {
-   "query": "what is in your tummy",
+   "query": "what is in your teeth",
    "seen": 1
   },
   {
@@ -3157,11 +3173,11 @@
    "seen": 1
   },
   {
-   "query": "what is in your tennis bag",
+   "query": "what is in your teeth trend",
    "seen": 1
   },
   {
-   "query": "what is in your teeth trend",
+   "query": "what is in your town bbc",
    "seen": 1
   },
   {
@@ -3174,10 +3190,6 @@
   },
   {
    "query": "what is in your water",
-   "seen": 1
-  },
-  {
-   "query": "what is in the world cup",
    "seen": 1
   },
   {
@@ -3217,15 +3229,7 @@
    "seen": 1
   },
   {
-   "query": "why is food hot",
-   "seen": 1
-  },
-  {
    "query": "why is food tasty",
-   "seen": 1
-  },
-  {
-   "query": "why does our food keeps blowing up",
    "seen": 1
   },
   {
@@ -3249,19 +3253,15 @@
    "seen": 1
   },
   {
+   "query": "why does chinese food taste so good",
+   "seen": 1
+  },
+  {
    "query": "why does eating camel meat breaks wudu",
    "seen": 1
   },
   {
    "query": "why does blowing on food cool it down",
-   "seen": 1
-  },
-  {
-   "query": "why do we cook food",
-   "seen": 1
-  },
-  {
-   "query": "why do animals need food class 3",
    "seen": 1
   },
   {
@@ -3301,10 +3301,6 @@
    "seen": 1
   },
   {
-   "query": "why do you eat food everyday",
-   "seen": 1
-  },
-  {
    "query": "why does healthy food taste bad",
    "seen": 1
   },
@@ -3325,10 +3321,6 @@
    "seen": 1
   },
   {
-   "query": "why does food matter for mental health",
-   "seen": 1
-  },
-  {
    "query": "why does food make me nauseous",
    "seen": 1
   },
@@ -3342,10 +3334,6 @@
   },
   {
    "query": "why does eating make you sleepy",
-   "seen": 1
-  },
-  {
-   "query": "why does fast food make you tired",
    "seen": 1
   },
   {
@@ -3385,11 +3373,11 @@
    "seen": 1
   },
   {
-   "query": "why does food stick to my cast iron skillet",
+   "query": "why does food sometimes go up your nose",
    "seen": 1
   },
   {
-   "query": "why does food sometimes go up your nose",
+   "query": "why does food stick to stainless steel pans",
    "seen": 1
   },
   {
@@ -3433,6 +3421,10 @@
    "seen": 1
   },
   {
+   "query": "what happens when you quit alcohol",
+   "seen": 1
+  },
+  {
    "query": "what happens when u stop",
    "seen": 1
   },
@@ -3449,11 +3441,11 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop blinking for 30 seconds",
+   "query": "what happens if you stop brushing your hair",
    "seen": 1
   },
   {
-   "query": "what happens if you stop brushing your hair",
+   "query": "what happens if you stop blinking for 30 seconds",
    "seen": 1
   },
   {
@@ -3481,11 +3473,11 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop caffeine",
+   "query": "what happens if you stop consuming sugar",
    "seen": 1
   },
   {
-   "query": "what happens if you stop consuming sugar",
+   "query": "what happens if you stop caffeine",
    "seen": 1
   },
   {
@@ -3525,15 +3517,11 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop drinking milk",
-   "seen": 1
-  },
-  {
    "query": "what happens if you stop drinking",
    "seen": 1
   },
   {
-   "query": "what happens if you stop drinking creatine",
+   "query": "what happens if you stop drinking milk",
    "seen": 1
   },
   {
@@ -3541,7 +3529,7 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop eating sugar for 30 days",
+   "query": "what happens if you stop dreaming",
    "seen": 1
   },
   {
@@ -3549,7 +3537,7 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop eating meat",
+   "query": "what happens if you stop eating junk food",
    "seen": 1
   },
   {
@@ -3557,11 +3545,7 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop eating junk food",
-   "seen": 1
-  },
-  {
-   "query": "what happens if you stop eating fast food",
+   "query": "what happens if you stop eating meat",
    "seen": 1
   },
   {
@@ -3573,7 +3557,15 @@
    "seen": 1
   },
   {
+   "query": "what happens if you stop eating protein",
+   "seen": 1
+  },
+  {
    "query": "what happens if you stop eating rice",
+   "seen": 1
+  },
+  {
+   "query": "what happens if you stop eating salt",
    "seen": 1
   },
   {
@@ -3609,6 +3601,10 @@
    "seen": 1
   },
   {
+   "query": "what happens if you stop mounjaro",
+   "seen": 1
+  },
+  {
    "query": "what happens if you stop playing sonic",
    "seen": 1
   },
@@ -3617,11 +3613,11 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop paying your credit cards",
+   "query": "what happens if you stop paying personal loan",
    "seen": 1
   },
   {
-   "query": "what happens if you stop paying personal loan",
+   "query": "what happens if you stop paying your credit cards",
    "seen": 1
   },
   {
@@ -3669,11 +3665,11 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop sweating",
+   "query": "what happens if you stop scrolling",
    "seen": 1
   },
   {
-   "query": "what happens if you stop scrolling",
+   "query": "what happens if you stop sweating",
    "seen": 1
   },
   {
@@ -3713,7 +3709,7 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop taking statins",
+   "query": "what happens if you stop taking antibiotics",
    "seen": 1
   },
   {
@@ -3737,14 +3733,6 @@
    "seen": 1
   },
   {
-   "query": "what happens if you stop washing your hair with shampoo",
-   "seen": 1
-  },
-  {
-   "query": "what happens if you stop working out for a month",
-   "seen": 1
-  },
-  {
    "query": "what happens if you stop watching youtube",
    "seen": 1
   },
@@ -3753,7 +3741,15 @@
    "seen": 1
   },
   {
+   "query": "what happens if you stop working out for a month",
+   "seen": 1
+  },
+  {
    "query": "what happens if you stop working out for a week",
+   "seen": 1
+  },
+  {
+   "query": "what happens if you stop wearing a bra",
    "seen": 1
   },
   {
@@ -3785,7 +3781,7 @@
    "seen": 1
   },
   {
-   "query": "how long can you live at disneyland",
+   "query": "how long can you stay at disneyland",
    "seen": 1
   },
   {
@@ -3794,6 +3790,10 @@
   },
   {
    "query": "how long can you breathe",
+   "seen": 1
+  },
+  {
+   "query": "how long can you brine a turkey",
    "seen": 1
   },
   {
@@ -3817,6 +3817,10 @@
    "seen": 1
   },
   {
+   "query": "how long can you brush your teeth",
+   "seen": 1
+  },
+  {
    "query": "how long can you be constipated",
    "seen": 1
   },
@@ -3825,23 +3829,11 @@
    "seen": 1
   },
   {
-   "query": "how long can you be in a calorie deficit",
-   "seen": 1
-  },
-  {
-   "query": "how long can you blink",
-   "seen": 1
-  },
-  {
-   "query": "how long can you clap",
-   "seen": 1
-  },
-  {
    "query": "how long can you clap angel devil before you die female",
    "seen": 1
   },
   {
-   "query": "how long can you cheat in cs2",
+   "query": "how long can you clap",
    "seen": 1
   },
   {
@@ -3861,10 +3853,6 @@
    "seen": 1
   },
   {
-   "query": "how long can you clap angel devil before you die sky having fun",
-   "seen": 1
-  },
-  {
    "query": "how long can you drive on a bad wheel bearing",
    "seen": 1
   },
@@ -3881,19 +3869,19 @@
    "seen": 1
   },
   {
-   "query": "how long can you drive with a blown head gasket",
-   "seen": 1
-  },
-  {
    "query": "how long can you dry brine steak",
    "seen": 1
   },
   {
-   "query": "how long can you drive on a flat tire",
+   "query": "how long can you drive with a blown head gasket",
    "seen": 1
   },
   {
    "query": "how long can you drive",
+   "seen": 1
+  },
+  {
+   "query": "how long can you drive on a flat tire",
    "seen": 1
   },
   {
@@ -3941,7 +3929,7 @@
    "seen": 1
   },
   {
-   "query": "how long can you hold a headstand",
+   "query": "how long can you hold a note",
    "seen": 1
   },
   {
@@ -3949,7 +3937,7 @@
    "seen": 1
   },
   {
-   "query": "how long can you hold a note",
+   "query": "how long can you hold your breath before you die",
    "seen": 1
   },
   {
@@ -3965,11 +3953,11 @@
    "seen": 1
   },
   {
-   "query": "how long can you survive in disneyland",
+   "query": "how long can you survive in a grocery store matpat",
    "seen": 1
   },
   {
-   "query": "how long can you survive in a grocery store matpat",
+   "query": "how long can you survive in disneyland",
    "seen": 1
   },
   {
@@ -3989,7 +3977,7 @@
    "seen": 1
   },
   {
-   "query": "how long can you live in other planets",
+   "query": "how long can you survive in",
    "seen": 1
   },
   {
@@ -4001,11 +3989,11 @@
    "seen": 1
   },
   {
-   "query": "how long can you make a youtube short",
+   "query": "how long can you marinate chicken in buttermilk",
    "seen": 1
   },
   {
-   "query": "how long can you marinate chicken in buttermilk",
+   "query": "how long can you make a youtube short",
    "seen": 1
   },
   {
@@ -4029,11 +4017,15 @@
    "seen": 1
   },
   {
+   "query": "how long can you pretend to work at target",
+   "seen": 1
+  },
+  {
    "query": "how long can you play gorilla tag",
    "seen": 1
   },
   {
-   "query": "how long can you pretend to work at target",
+   "query": "how long can you play music without copyright on youtube",
    "seen": 1
   },
   {
@@ -4041,19 +4033,11 @@
    "seen": 1
   },
   {
-   "query": "how long can you play roblox",
-   "seen": 1
-  },
-  {
-   "query": "how long can you play subway surfers",
-   "seen": 1
-  },
-  {
-   "query": "how long can you play i am monkey",
-   "seen": 1
-  },
-  {
    "query": "how long can you play ps5 before it overheats",
+   "seen": 1
+  },
+  {
+   "query": "how long can you play roblox",
    "seen": 1
   },
   {
@@ -4061,7 +4045,15 @@
    "seen": 1
   },
   {
+   "query": "how long can you play i am monkey",
+   "seen": 1
+  },
+  {
    "query": "how long can you pump foil",
+   "seen": 1
+  },
+  {
+   "query": "how long can you play subway surfers",
    "seen": 1
   },
   {
@@ -4069,11 +4061,11 @@
    "seen": 1
   },
   {
-   "query": "how long can you rest a pork butt",
+   "query": "how long can you record on meta glasses",
    "seen": 1
   },
   {
-   "query": "how long can you record on meta glasses",
+   "query": "how long can you rest a pork butt",
    "seen": 1
   },
   {
@@ -4081,11 +4073,19 @@
    "seen": 1
   },
   {
+   "query": "how long can you record on meta ray ban gen 2",
+   "seen": 1
+  },
+  {
+   "query": "how long can you run from mimic monsters",
+   "seen": 1
+  },
+  {
    "query": "how long can you ride on a spare tire",
    "seen": 1
   },
   {
-   "query": "how long can you refrigerate cooked chicken",
+   "query": "how long can you run",
    "seen": 1
   },
   {
@@ -4097,7 +4097,7 @@
    "seen": 1
   },
   {
-   "query": "how long can you record on ps5",
+   "query": "how long can you stay in disneyland",
    "seen": 1
   },
   {
@@ -4105,19 +4105,19 @@
    "seen": 1
   },
   {
+   "query": "how long can you survive in a grocery store",
+   "seen": 1
+  },
+  {
+   "query": "how long can you store gasoline",
+   "seen": 1
+  },
+  {
    "query": "how long can you survive without these body parts",
    "seen": 1
   },
   {
-   "query": "how long can you survive on planets",
-   "seen": 1
-  },
-  {
-   "query": "how long can you survive without sleep",
-   "seen": 1
-  },
-  {
-   "query": "how long can you survive netflix",
+   "query": "how long can you survive without food",
    "seen": 1
   },
   {
@@ -4137,11 +4137,19 @@
    "seen": 1
   },
   {
-   "query": "how long can you take ibuprofen",
+   "query": "how long can you take prednisone",
+   "seen": 1
+  },
+  {
+   "query": "how long can you take wegovy",
    "seen": 1
   },
   {
    "query": "how long can you take klow",
+   "seen": 1
+  },
+  {
+   "query": "how long can you take ibuprofen",
    "seen": 1
   },
   {
@@ -4150,14 +4158,6 @@
   },
   {
    "query": "how long can you take creatine",
-   "seen": 1
-  },
-  {
-   "query": "how long can you take apple cider vinegar",
-   "seen": 1
-  },
-  {
-   "query": "how long can you take black seed oil",
    "seen": 1
   },
   {
@@ -4177,15 +4177,19 @@
    "seen": 1
   },
   {
+   "query": "how long can you wear fake lashes",
+   "seen": 1
+  },
+  {
    "query": "how long can you watch",
    "seen": 1
   },
   {
-   "query": "how long can you wear contact lenses",
+   "query": "how long can you wear a lace front wig",
    "seen": 1
   },
   {
-   "query": "how long can you wear a lace front wig",
+   "query": "how long can you wear contact lenses",
    "seen": 1
   },
   {
@@ -4194,10 +4198,6 @@
   },
   {
    "query": "how long can you watch react",
-   "seen": 1
-  },
-  {
-   "query": "how long can you wear daily contacts",
    "seen": 1
   }
  ]
