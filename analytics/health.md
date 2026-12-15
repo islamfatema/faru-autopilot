@@ -1,33 +1,33 @@
 # Is anything silently dead?
 
-Checked 2026-12-13. A green workflow run only means the script exited zero. These are the numbers that go quiet instead of loud.
+Checked 2026-12-15. A green workflow run only means the script exited zero. These are the numbers that go quiet instead of loud.
 
 ## History
 
-    data written           2026-12-12 (1 days ago)
-    last upload            2026-12-12 (1 days ago)
-    documentary topics     79 left of 131, 7 a week -> 11.3 weeks
+    data written           2026-12-13 (2 days ago)   <-- PROBLEM
+    last upload            2026-12-13 (2 days ago)
+    documentary topics     80 left of 133, 7 a week -> 11.4 weeks
     shorts a day           10
-    subscribe test         366 videos assigned
-    last 7 days            5551 views, 58 likes, 58 comments
+    subscribe test         378 videos assigned
+    last 7 days            4731 views, 38 likes, 48 comments
 
 ## Rise
 
-    data written           2026-12-12 (1 days ago)
-    last upload            2026-12-12 (1 days ago)
-    documentary topics     109 left of 155, 4 a week -> 27.2 weeks
+    data written           2026-12-13 (2 days ago)   <-- PROBLEM
+    last upload            2026-12-13 (2 days ago)
+    documentary topics     110 left of 156, 4 a week -> 27.5 weeks
     shorts a day           10
-    subscribe test         256 videos assigned
-    last 7 days            3727 views, 43 likes, 46 comments
+    subscribe test         269 videos assigned
+    last 7 days            1815 views, 22 likes, 31 comments
 
 ## FaRu Fact
 
-    data written           2026-12-12 (1 days ago)
-    last upload            2026-12-12 (1 days ago)
-    documentary topics     61 left of 104, 4 a week -> 15.2 weeks
+    data written           2026-12-13 (2 days ago)   <-- PROBLEM
+    last upload            2026-12-13 (2 days ago)
+    documentary topics     63 left of 106, 4 a week -> 15.8 weeks
     shorts a day           10
-    subscribe test         310 videos assigned
-    last 7 days            2090 views, 37 likes, 60 comments
+    subscribe test         323 videos assigned
+    last 7 days            444 views, 11 likes, 49 comments
 
 ## Publishable scripts left, after the gate
 
@@ -39,5 +39,7 @@ Checked 2026-12-13. A green workflow run only means the script exited zero. Thes
 
 ## Problems
 
-    None of the checks above found anything.
+    - History's analytics have not reached the repo for 2 days - every number below it is that old
+    - Rise's analytics have not reached the repo for 2 days - every number below it is that old
+    - FaRu Fact's analytics have not reached the repo for 2 days - every number below it is that old
 
