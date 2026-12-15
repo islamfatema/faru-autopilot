@@ -113,7 +113,8 @@ def retention(tok, start, end, vid, duration_s):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--key", required=True, choices=["fun", "us", "history"])
+    ap.add_argument("--key", required=True,
+                    choices=["fun", "us", "history", "baby"])
     ap.add_argument("--days", type=int, default=28)
     ap.add_argument("--retention", type=int, default=10,
                     help="how many of the newest videos get a retention curve")

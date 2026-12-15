@@ -81,7 +81,7 @@ jobs:
             --days ${{ inputs.days || '28' }} --retention 12
           rc=$?
           if [ $rc -ne 0 ] && [ "${{ matrix.channel }}" = "baby" ]; then
-            echo "::warning::LuluLand analytics failed (rc=$rc) - its token may predate the yt-analytics scope"
+            echo "::warning::LuluLand analytics failed (rc=$rc) - read the lines above, do not guess the cause"
             exit 0
           fi
           exit $rc

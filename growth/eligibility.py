@@ -141,7 +141,8 @@ def mark(ok):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--key", required=True, choices=["fun", "us", "history"])
+    ap.add_argument("--key", required=True,
+                    choices=["fun", "us", "history", "baby"])
     a = ap.parse_args()
 
     tok = yt.access_token()          # REFRESH_TOKEN, as the rest of growth/ does
