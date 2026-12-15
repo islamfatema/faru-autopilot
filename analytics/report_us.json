@@ -1,83 +1,90 @@
 {
   "channel": "Rise With Fate",
-  "generated": "2026-12-13T20:48:18.712479+00:00",
+  "generated": "2026-12-15T00:17:42.935824+00:00",
   "subscribers": "193",
-  "total_views": "41019",
+  "total_views": "40405",
   "videos_analysed": 400,
-  "median_views_per_day": 1.19,
+  "median_views_per_day": 1.3050000000000002,
   "top_10": [
+    {
+      "title": "Design Your Own Future Blueprint \ud83d\uddfa\ufe0f #vision #creation #clarity",
+      "views": 328,
+      "vpd": 495.09,
+      "verdict": "WINNER",
+      "id": "-EV6aFCve2A"
+    },
+    {
+      "title": "Your Goal Is Not The Hardest Part \ud83c\udfaf #action #process #shorts",
+      "views": 191,
+      "vpd": 201.94,
+      "verdict": "WINNER",
+      "id": "JFBifP_T7wo"
+    },
     {
       "title": "Is Mouth Breathing Keeping You Anxious? #health #mindset #focus",
       "views": 930,
-      "vpd": 192.08,
+      "vpd": 155.32,
       "verdict": "WINNER",
       "id": "DPP02L4fGL0"
     },
     {
+      "title": "True Professionalism Isn't Always Agreeing #boundaries #selfrespect #clarity",
+      "views": 36,
+      "vpd": 40.56,
+      "verdict": "WINNER",
+      "id": "aBIMqL8hmVY"
+    },
+    {
       "title": "Missing Someone Isn't Love Returning #healing #mindset #growth",
       "views": 397,
-      "vpd": 45.11,
+      "vpd": 39.92,
       "verdict": "WINNER",
       "id": "ENfXtnD723s"
     },
     {
       "title": "Is It Too Late To Say Sorry? It's For You. #peace #growth #release",
       "views": 500,
-      "vpd": 39.43,
+      "vpd": 36.17,
       "verdict": "WINNER",
       "id": "n_I0xmmIFV8"
     },
     {
-      "title": "What Happens If You Quit Coffee? Your Energy Returns Fast. #energy #focus #habits",
-      "views": 19,
-      "vpd": 38.0,
-      "verdict": "TOO_NEW",
-      "id": "wyFcsIN0kiU"
-    },
-    {
-      "title": "Lasting Success Is Not A Peak, It's Maintenance \ud83c\udf3f #growth #discipline #shorts",
-      "views": 18,
-      "vpd": 36.0,
-      "verdict": "TOO_NEW",
-      "id": "kJHSH9YZxiY"
-    },
-    {
       "title": "Why Your Cold Hands Are Actually Fear",
       "views": 436,
-      "vpd": 33.97,
+      "vpd": 31.19,
       "verdict": "WINNER",
       "id": "R8HBjQ5NsfY"
     },
     {
       "title": "You Think You Are Anti-Social When You Are Drained \ud83d\udd0b #energy #boundaries #shorts",
       "views": 359,
-      "vpd": 33.07,
+      "vpd": 29.92,
       "verdict": "WINNER",
       "id": "u5_ZHocTgqM"
     },
     {
       "title": "Why You Keep Attracting The Same Toxic People",
       "views": 150,
-      "vpd": 32.32,
+      "vpd": 25.92,
       "verdict": "WINNER",
       "id": "Zq-9ZrKLSfI"
     },
     {
-      "title": "How To Stop Scrolling When You Are Bored",
-      "views": 183,
-      "vpd": 26.8,
+      "title": "How To Stop Catastrophizing? It's Your Protection. #mindset #clarity #growth",
+      "views": 468,
+      "vpd": 23.22,
       "verdict": "WINNER",
-      "id": "fSL6KB4NWFU"
-    },
-    {
-      "title": "You Think 'Loser' Is Who You Are. It's A Verb. #identity #action #growth",
-      "views": 226,
-      "vpd": 25.68,
-      "verdict": "WINNER",
-      "id": "XT9csSYm0mw"
+      "id": "uVX-1Iv5C1c"
     }
   ],
   "bottom_5": [
+    {
+      "title": "You Aren't Unmotivated, You Are Protecting Yourself \ud83e\udde0 #action #mindset #focus",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "K_4WVW-PO-s"
+    },
     {
       "title": "You Aren't Bad At Choices, You're Grieving Options \u2696\ufe0f #mindset #focus #clarity",
       "views": 0,
@@ -105,13 +112,6 @@
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
       "id": "ih-nvGf-5C4"
-    },
-    {
-      "title": "Your Research Is Just Fear In Disguise \ud83d\uded1 #courage #focus #grind",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "wgGH0NXaP4Q"
     }
   ],
   "winning_tags": [
@@ -128,34 +128,28 @@
       "rate": 1.0
     },
     {
-      "tag": "control",
-      "wins": 10,
-      "seen": 11,
-      "rate": 0.91
-    },
-    {
-      "tag": "communication",
-      "wins": 6,
-      "seen": 7,
-      "rate": 0.86
-    },
-    {
       "tag": "release",
       "wins": 5,
       "seen": 6,
       "rate": 0.83
     },
     {
-      "tag": "healing",
-      "wins": 21,
-      "seen": 27,
-      "rate": 0.78
+      "tag": "control",
+      "wins": 9,
+      "seen": 11,
+      "rate": 0.82
     },
     {
-      "tag": "confidence",
-      "wins": 6,
-      "seen": 8,
-      "rate": 0.75
+      "tag": "healing",
+      "wins": 21,
+      "seen": 26,
+      "rate": 0.81
+    },
+    {
+      "tag": "communication",
+      "wins": 7,
+      "seen": 9,
+      "rate": 0.78
     },
     {
       "tag": "emotions",
@@ -164,35 +158,41 @@
       "rate": 0.75
     },
     {
-      "tag": "selfcontrol",
-      "wins": 5,
-      "seen": 7,
-      "rate": 0.71
-    },
-    {
-      "tag": "connection",
-      "wins": 18,
-      "seen": 27,
-      "rate": 0.67
-    },
-    {
-      "tag": "authenticity",
-      "wins": 14,
-      "seen": 21,
-      "rate": 0.67
+      "tag": "protection",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
     },
     {
       "tag": "emotion",
       "wins": 8,
       "seen": 12,
       "rate": 0.67
+    },
+    {
+      "tag": "closure",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "awareness",
+      "wins": 45,
+      "seen": 70,
+      "rate": 0.64
+    },
+    {
+      "tag": "peace",
+      "wins": 8,
+      "seen": 13,
+      "rate": 0.62
     }
   ],
   "counts": {
-    "WINNER": 160,
-    "AVERAGE": 96,
-    "UNDERPERFORMER": 141,
-    "TOO_NEW": 3
+    "WINNER": 153,
+    "AVERAGE": 103,
+    "UNDERPERFORMER": 144,
+    "TOO_NEW": 0
   },
   "engagement_top_15": [
     {
@@ -388,16 +388,6 @@
       "id": "1SHv-jMmhJU"
     },
     {
-      "title": "Mouth Breathing Decreases Your Oxygen Absorption \ud83e\udec1 #health #mindfulness #habits",
-      "views": 285,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 3.51,
-      "engagement": 17.54,
-      "id": "IKfYL4GBTY8"
-    },
-    {
       "title": "Is Mouth Breathing Keeping You Anxious? #health #mindset #focus",
       "views": 930,
       "likes": 6,
@@ -416,6 +406,16 @@
       "comment_rate": 0.0,
       "engagement": 0.0,
       "id": "GTPprIffTWA"
+    },
+    {
+      "title": "Mouth Breathing Decreases Your Oxygen Absorption \ud83e\udec1 #health #mindfulness #habits",
+      "views": 285,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "IKfYL4GBTY8"
     },
     {
       "title": "Your Stomach Lining Replaces Itself Every Four Days \ud83e\uddec #biology #renewal #shorts",
@@ -448,5 +448,5 @@
       "id": "nrz3NBb2meU"
     }
   ],
-  "median_engagement": 92.59
+  "median_engagement": 90.91
 }

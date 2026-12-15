@@ -1,83 +1,90 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-13T20:48:14.833286+00:00",
+  "generated": "2026-12-15T00:17:37.300524+00:00",
   "subscribers": "45",
-  "total_views": "42965",
+  "total_views": "41858",
   "videos_analysed": 399,
-  "median_views_per_day": 1.31,
+  "median_views_per_day": 1.46,
   "top_10": [
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
-      "views": 653,
-      "vpd": 1031.05,
+      "views": 905,
+      "vpd": 508.67,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
-      "title": "Why Giraffes Have Super Long Necks! \ud83e\udd92 #facts #animals #biology",
-      "views": 94,
-      "vpd": 123.28,
+      "title": "Why Coins Have Heads & Tails! \ud83e\ude99 #facts #history #money",
+      "views": 205,
+      "vpd": 311.39,
       "verdict": "WINNER",
-      "id": "1bRJBNkwgxU"
-    },
-    {
-      "title": "Why Milk Turns White Instead of Clear \ud83e\udd5b #facts #science #physics",
-      "views": 77,
-      "vpd": 117.71,
-      "verdict": "WINNER",
-      "id": "BSpLk_vJMco"
-    },
-    {
-      "title": "Why Airplanes Leave White Trails in the Sky! \u2708\ufe0f #facts #aviation #weather",
-      "views": 71,
-      "vpd": 108.54,
-      "verdict": "WINNER",
-      "id": "_m7H3O6klP4"
+      "id": "91yZ1SlDrW8"
     },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 100.0,
+      "vpd": 88.12,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 98.25,
+      "vpd": 87.58,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
-      "title": "Why Violin Bows Are Made of Horsehair \ud83c\udfbb #music #physics #science",
-      "views": 47,
-      "vpd": 94.0,
-      "verdict": "TOO_NEW",
-      "id": "jqS2yrui89Y"
+      "title": "Why Helicopters Have Tail Rotors \ud83d\ude81 #facts #aviation #physics",
+      "views": 72,
+      "vpd": 78.9,
+      "verdict": "WINNER",
+      "id": "cBKRCJWwnOA"
     },
     {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 69.64,
+      "vpd": 63.34,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
     },
     {
       "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
       "views": 845,
-      "vpd": 67.06,
+      "vpd": 61.47,
       "verdict": "WINNER",
       "id": "nbYhHUecJik"
     },
     {
       "title": "Your Tongue Doesn't Clean Your Teeth! \ud83e\uddb7 #body #health #facts",
       "views": 450,
-      "vpd": 58.19,
+      "vpd": 50.68,
       "verdict": "WINNER",
       "id": "odiAddAeWEY"
+    },
+    {
+      "title": "Why Violin Bows Are Made of Horsehair \ud83c\udfbb #music #physics #science",
+      "views": 80,
+      "vpd": 49.61,
+      "verdict": "WINNER",
+      "id": "jqS2yrui89Y"
+    },
+    {
+      "title": "Why Giraffes Have Super Long Necks! \ud83e\udd92 #facts #animals #biology",
+      "views": 94,
+      "vpd": 49.37,
+      "verdict": "WINNER",
+      "id": "1bRJBNkwgxU"
     }
   ],
   "bottom_5": [
+    {
+      "title": "Your Money Disappears With Hidden Fees! \ud83d\udcb8 #finance #economy",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "OrsHDPwAQbI"
+    },
     {
       "title": "Can you see the sun after it has set? #facts#physics#weather",
       "views": 0,
@@ -105,16 +112,15 @@
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
       "id": "des93D7-7Bk"
-    },
-    {
-      "title": "14 Years in Your Pocket That Destroy Your Cervical Spine",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "xf_bJwPaqRI"
     }
   ],
   "winning_tags": [
+    {
+      "tag": "design",
+      "wins": 6,
+      "seen": 7,
+      "rate": 0.86
+    },
     {
       "tag": "hygiene",
       "wins": 12,
@@ -131,12 +137,6 @@
       "tag": "earth",
       "wins": 6,
       "seen": 8,
-      "rate": 0.75
-    },
-    {
-      "tag": "aviation",
-      "wins": 3,
-      "seen": 4,
       "rate": 0.75
     },
     {
@@ -158,9 +158,9 @@
       "rate": 0.75
     },
     {
-      "tag": "animals",
-      "wins": 10,
-      "seen": 15,
+      "tag": "human",
+      "wins": 4,
+      "seen": 6,
       "rate": 0.67
     },
     {
@@ -182,17 +182,17 @@
       "rate": 0.67
     },
     {
-      "tag": "pain",
+      "tag": "egypt",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 145,
-    "AVERAGE": 113,
-    "UNDERPERFORMER": 140,
-    "TOO_NEW": 1
+    "WINNER": 138,
+    "AVERAGE": 115,
+    "UNDERPERFORMER": 146,
+    "TOO_NEW": 0
   },
   "engagement_top_15": [
     {
@@ -256,6 +256,16 @@
       "id": "TCV0RXzZjz4"
     },
     {
+      "title": "Why Envelope Flaps Have Sweet Glue! \u2709\ufe0f #facts #history #shorts",
+      "views": 33,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 30.3,
+      "comment_rate": 30.3,
+      "engagement": 181.82,
+      "id": "pG4ojYRy-_U"
+    },
+    {
       "title": "Is Your Window Glass Melting Slowly?",
       "views": 33,
       "likes": 1,
@@ -274,6 +284,16 @@
       "comment_rate": 29.41,
       "engagement": 176.47,
       "id": "noHoNdceMzA"
+    },
+    {
+      "title": "Why Metals Rust: It's Chemical Corrosion! \u26d3\ufe0f #science #chemistry #materials",
+      "views": 30,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 33.33,
+      "engagement": 166.67,
+      "id": "iQjJCaW39qo"
     },
     {
       "title": "Does your pillow double in weight? #home#science#facts",
@@ -306,6 +326,16 @@
       "id": "W1IcvUDpNE0"
     },
     {
+      "title": "Why Credit Cards Have Raised Numbers \ud83d\udcb3 #facts #history #money",
+      "views": 31,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 32.26,
+      "engagement": 161.29,
+      "id": "4snaOUwo9S0"
+    },
+    {
       "title": "Is a watermelon a berry? #facts#shorts#food",
       "views": 31,
       "likes": 0,
@@ -314,36 +344,6 @@
       "comment_rate": 32.26,
       "engagement": 161.29,
       "id": "j_DrZpYIDfY"
-    },
-    {
-      "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
-      "views": 38,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 26.32,
-      "comment_rate": 26.32,
-      "engagement": 157.89,
-      "id": "jLaOwfga1rU"
-    },
-    {
-      "title": "How Much Bacteria Is Living Inside Your Mouth Right Now? \ud83e\udda0 #body #science #biology",
-      "views": 38,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 26.32,
-      "comment_rate": 26.32,
-      "engagement": 157.89,
-      "id": "Go19GMVIYkk"
-    },
-    {
-      "title": "Why Does Your Phone Die Fast At 20 Percent? \ud83d\udcf1 #tech #phone #science",
-      "views": 32,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 31.25,
-      "engagement": 156.25,
-      "id": "9APZk4QmZ28"
     }
   ],
   "engagement_bottom_10": [
