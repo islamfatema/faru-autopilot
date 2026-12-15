@@ -139,11 +139,69 @@ def set_private(vid, token):
         return json.loads(r.read()).get("status", {}).get("privacyStatus")
 
 
+def set_public(vid, token):
+    req = urllib.request.Request(
+        "%s/videos?part=status" % API,
+        data=json.dumps({"id": vid, "status": {"privacyStatus": "public"}}).encode(),
+        headers={"Authorization": "Bearer " + token,
+                 "Content-Type": "application/json"},
+        method="PUT")
+    with _open(req) as r:
+        return json.loads(r.read()).get("status", {}).get("privacyStatus")
+
+
+def restore(key, apply_it):
+    """Put back everything an earlier run of this tool made private.
+
+    On LuluLand this tool hid 48 videos carrying 935 views - 47% of the
+    channel's entire lifetime traffic, including its 245, 213, 138, 112, 109
+    and 85 view uploads. It groups by identical title and keeps only the
+    best-performing copy, which is correct where a repeated fact is waste and
+    wrong on a channel for babies, where the same series every day IS the
+    format and a toddler rewatching is the point. The answer there is to vary
+    the titles, not to delete the videos.
+    """
+    ledger_path = os.path.join(ROOT, "analytics", "hidden_%s.json" % key)
+    try:
+        ids = sorted(set(json.load(io.open(ledger_path, encoding="utf-8"))))
+    except Exception:
+        print("no ledger at %s - nothing was hidden by this tool" % ledger_path)
+        return 0
+    print("%d videos to put back public" % len(ids))
+    if not apply_it:
+        print("(dry run - pass --apply to do it)")
+        return 0
+    token = access_token()
+    done, failed, back = 0, 0, []
+    for vid in ids:
+        try:
+            got = set_public(vid, token)
+            print("  %s -> %s" % (vid, got), flush=True)
+            done += 1
+            back.append(vid)
+        except Exception as e:
+            print("  %s FAILED: %s" % (vid, str(e)[:160]), flush=True)
+            failed += 1
+        time.sleep(0.4)
+    # Only drop what actually went back. A ledger that claims more than it did
+    # is how the off-niche sweep skipped videos it had never hidden.
+    left = sorted(set(ids) - set(back))
+    io.open(ledger_path, "w", encoding="utf-8", newline="\n").write(
+        json.dumps(left, indent=1))
+    print("\nput back: %d, failed: %d, still hidden: %d" % (done, failed, len(left)))
+    return 1 if failed and not done else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--key", required=True)
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--restore", action="store_true",
+                    help="put back everything this tool made private on --key")
     a = ap.parse_args()
+
+    if a.restore:
+        return restore(a.key, a.apply)
 
     # The token is needed before the grouping now: a channel with no
     # analytics file is read from YouTube directly.
