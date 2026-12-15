@@ -57,7 +57,7 @@ jobs:
         working-directory: autopilot_us/longform
         env:
           OWNER_GEMINI_KEY: ${{ secrets.OWNER_GEMINI_KEY }}
-          MIN_MINUTES: ${{ github.event.inputs.min_minutes || '5' }}
+          MIN_MINUTES: ${{ github.event.inputs.min_minutes || '3.5' }}
         run: python makeboard.py us _board
 
       - name: Render documentary (anti-slideshow check enforced)

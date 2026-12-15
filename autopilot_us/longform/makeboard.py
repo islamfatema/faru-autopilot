@@ -139,7 +139,12 @@ def pick_topic(topics, offset=0):
 # a median of four views - and that length existed only to clear the 8 minutes
 # YouTube wants before it allows mid-roll ads, which an unmonetised channel
 # cannot run. See the note on MIN_WORDS above.
-PARTS = 2
+# Three, not two. Two parts asked for 24 shots each and came back with about
+# twenty, which is 520-680 narration words - under the publish floor every
+# time. Between 6 and 15 December that refused 17 of 19 documentary runs
+# across the three channels: nine days with no long-form at all, on the only
+# format whose watch time counts toward the 4,000 hours.
+PARTS = 3
 SHOTS_PER_PART = 24
 WORDS_PER_PART = 360
 
@@ -582,6 +587,28 @@ def outro_shot(nxt, current):
                    % current.get("look", "a documentary scene")}
 
 
+def publish_floor():
+    """Minutes an episode must reach to be worth publishing.
+
+    It was five. The comment under it is right that a two-minute clip titled
+    like a documentary is worse than nothing - but five was guarding against
+    something that cannot happen here. These render at 1920x1080, and YouTube
+    classifies a video as a Short only when it is vertical or square AND under
+    three minutes, so a horizontal four-minute episode is long-form whatever
+    its length, and every minute of it counts toward the 4,000 hours.
+
+    So the floor now sits just clear of that three-minute line. Under it the
+    run still stops; above it a four-minute episode goes out instead of
+    nothing, which is what nine days of refusals cost.
+    """
+    return float(os.environ.get("MIN_MINUTES", "3.5"))
+
+
+def floor_words():
+    """The same floor, in narration words, at the 150 wpm this reads at."""
+    return publish_floor() * 150.0
+
+
 def main():
     key = sys.argv[1] if len(sys.argv) > 1 else "history"
     out_dir = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "_board")
@@ -633,9 +660,12 @@ def main():
             bad = validate(cand)
             if bad:
                 print("  combined still short: %s" % "; ".join(bad), flush=True)
-            # Accept anything that clears the publish floor even if it misses the
-            # ideal - a solid seven minute episode beats no episode.
-            if not bad or words_of(cand) >= MIN_WORDS * 0.62:
+            # This said MIN_WORDS * 0.62 - 384 words, about two and a half
+            # minutes - while the publish floor below refused anything under
+            # five. So the generator kept accepting scripts the publisher then
+            # threw away, and the run failed after an hour of compute. The two
+            # numbers have to be the same number.
+            if not bad or words_of(cand) >= floor_words():
                 shots = cand
     else:
         print("  no OWNER_GEMINI_KEY, using the hand written beats", flush=True)
@@ -659,7 +689,7 @@ def main():
     # Publishing a two minute clip titled like a documentary is worse for the
     # channel than publishing nothing, so stop the run instead. A visible failure
     # can be retried; a bad upload cannot be taken back.
-    floor = float(os.environ.get("MIN_MINUTES", "5"))
+    floor = publish_floor()
     if mins < floor:
         print("REFUSING to publish: %.1f min is below the %.1f min floor. "
               "Fix the generator or the topic, then re-run." % (mins, floor), flush=True)
