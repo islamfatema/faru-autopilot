@@ -6,7 +6,7 @@ Checked 2026-12-15. A green workflow run only means the script exited zero. Thes
 
     data written           2026-12-15 (0 days ago)
     last upload            2026-12-15 (0 days ago)
-    documentary topics     80 left of 133, 7 a week -> 11.4 weeks
+    documentary topics     79 left of 133, 7 a week -> 11.3 weeks
     shorts a day           10
     subscribe test         385 videos assigned
     last 7 days            5255 views, 43 likes, 54 comments
