@@ -665,6 +665,58 @@ patience courage brave kindness resentment hurt lost failure failing
 _WORDS = re.compile(r"[a-z']+")
 
 
+# The second-person test above is necessary and not sufficient: a fact dressed
+# in "your" sails straight through it. "Why Your Shadow Moves Faster Than You
+# Do", "Why Your Memory Rewrites Every Single Day" and "Why Your Right Eye Is
+# Stronger Than Your Left" all say "your" and all went out on the motivation
+# channel - 14 of its last 120 uploads.
+#
+# The line is not the word "why". "Why You Procrastinate When You Are
+# Exhausted" is this channel's subject; "Why Your Right Eye Is Stronger" is the
+# facts channel's. The difference is whether the title is about something the
+# viewer DOES, or about a part of them treated as an object. So: an explainer
+# opening that names a body part or a device, and names nothing the viewer
+# does, belongs elsewhere.
+#
+# Body parts and devices only. The first version of this list also held water,
+# glass, light, mirror, sky and bone, and it refused "Why Every Great Dive
+# Began With Testing The Water" - a motivation metaphor, not a fact. Those
+# nouns are how this channel talks; the drift was never in them.
+_THING = set("""
+shadow eye eyes eyelid eyelids eyebrow pupil iris retina cornea vision
+memory brain neuron neurons nerve nerves skull spine
+skin hair nail nails nose tongue teeth tooth throat lung lungs heartbeat
+sweat yawn yawns sneeze hiccup hiccups blink goosebumps shiver itch
+phone screen
+stomach liver kidney blood muscle muscles cheek
+""".split())
+
+_DOING = set("""
+procrastinate procrastination overthink overthinking quit quitting choose
+choosing chose settle settling compare comparing complain blame excuse
+excuses doubt doubting fear afraid worry worrying avoid avoiding hesitate
+give giving start starting stop stopping wait waiting try trying fail
+failing persist discipline habit habits focus distracted lazy laziness
+motivated motivation confidence confident behind stuck tired exhausted
+burnout lonely angry jealous regret ashamed proud grateful forgive
+scroll scrolling rush rushing hide hiding pretend pretending crave craving
+""".split())
+
+_EXPLAINER = re.compile(r"^\s*(why|how (does|do|did|is|are|can)|what happens)\b")
+
+
+def mechanism_title(title):
+    """A title that explains how a thing works, not one that speaks to a life."""
+    t = re.sub(r"#\w+", " ", title or "").lower()
+    if not _EXPLAINER.match(t):
+        return None
+    w = set(_WORDS.findall(t))
+    thing = _THING & w
+    if thing and not (_DOING & w):
+        return ", ".join(sorted(thing))
+    return None
+
+
 def off_niche(key, d):
     """Refuse a script that belongs on a different channel."""
     if key != "us":
@@ -682,6 +734,10 @@ def off_niche(key, d):
     body = " ".join([title] + [str(p) for p in (d.get("phrases") or [])]).lower()
     if not ({"you", "your", "yours", "yourself"} & set(_WORDS.findall(body))):
         return "never speaks to the viewer: %r" % ((d.get("title") or "")[:48])
+    thing = mechanism_title(d.get("title"))
+    if thing:
+        return "off-niche: explains a thing (%s), not a life: %r" % (
+            thing, (d.get("title") or "")[:48])
     return None
 
 

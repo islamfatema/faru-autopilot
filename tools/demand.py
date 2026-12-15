@@ -66,6 +66,45 @@ JUNK = re.compile(
     r"season \d+|ep \d+|trailer)\b", re.I)
 
 
+# Autocomplete completes words, not meaning. Rise's seeds are about a person's
+# life - "how to start", "how to stop", "why do i keep" - and the engine
+# finished them with objects. "how to start starter manually" (a car starter)
+# was the single most-seen phrase in Rise's whole list of 1,142, and "how to
+# stop" brought eight golf-swing queries, which is how a motivation channel
+# came to publish "Why You Keep Hitting Behind Your Golf Shots".
+#
+# Two filters, because the channels do not share a problem. Nobody's niche is
+# playing a game or fixing a handset, so GAMEY goes everywhere. But objects
+# are what FaRu and History are ABOUT: "what did people do before toilet
+# paper" is one of History's best topics and "who invented bluetooth" is
+# squarely its subject, so THINGS is Rise's alone. Blocking those would repeat
+# the length-gate mistake - refusing good material to keep out bad.
+GAMEY = re.compile(r"""(
+  \b(minecraft|roblox|fortnite|ps[45]|xbox|nintendo|among\ us|fifa)\b|
+  \b(mcafee|pop\ ?ups?|spam\ calls|notifications\ on)\b|
+  \b(reset|restart|unlock|factory\ reset)\ (your\ )?(iphone|ipad|android|pc|laptop)\b|
+  \b(iphone|ipad|android|samsung|macbook|laptop|printer|router|wifi|bluetooth)\ (from|keeps|wont|won't|not|is\ not)\b|
+  \bhow\ to\ stop\ (iphone|ipad|android|printer|router|laptop|pc)\b
+)""", re.I | re.X)
+
+THINGS = re.compile(r"""\b(
+  golf|tennis|soccer|basketball|baseball|bowling|cricket|pickleball|
+  putter|dribble|
+  car|engine|starter|carburetor|transmission|clutch|tyre|tire|
+  lawn\ ?mower|generator|furnace|thermostat|faucet|toilet|sink|
+  dog|dogs|puppy|cat|cats|kitten|chicken|hamster|parrot
+)\b""", re.I | re.X)
+
+
+def off_topic(key, q):
+    """Why this query does not belong on this channel, or None."""
+    if GAMEY.search(q):
+        return "gameplay or device support"
+    if key == "us" and THINGS.search(q):
+        return "an object, not the viewer's own life"
+    return None
+
+
 def suggest(q, timeout=30):
     u = ("https://suggestqueries.google.com/complete/search"
          "?client=firefox&ds=yt&q=" + urllib.parse.quote(q))
@@ -75,7 +114,7 @@ def suggest(q, timeout=30):
     return json.loads(r.read().decode("utf-8", "replace"))[1]
 
 
-def harvest(seeds, deepen=True):
+def harvest(seeds, deepen=True, key=None):
     """Seeds, then each seed with a letter appended - the standard way to widen
     autocomplete without a keyword tool. Ordered by how often a phrase turns
     up, because a phrase that several seeds lead to is a phrase with weight."""
@@ -92,6 +131,8 @@ def harvest(seeds, deepen=True):
             for phrase in suggest(q):
                 p = phrase.strip().lower()
                 if len(p) < 12 or JUNK.search(p):
+                    continue
+                if key and off_topic(key, p):
                     continue
                 if p not in counts:
                     order.append(p)
@@ -114,7 +155,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     for k in [c for c in (a.channels or list(SEEDS)) if c in SEEDS]:
         print("\n=== %s" % k, flush=True)
-        rows = harvest(SEEDS[k], deepen=not a.shallow)
+        rows = harvest(SEEDS[k], deepen=not a.shallow, key=k)
         path = os.path.join(OUT, "demand_%s.json" % k)
         io.open(path, "w", encoding="utf-8", newline="\n").write(
             json.dumps({"queries": rows}, ensure_ascii=False, indent=1))
