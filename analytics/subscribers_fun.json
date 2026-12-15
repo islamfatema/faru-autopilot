@@ -1,32 +1,32 @@
 {
  "channel": "FaRu Fact",
  "key": "fun",
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "subscribers": 45,
  "last_7": {
-  "gained": 3,
+  "gained": 0,
   "lost": 1,
-  "net": 2,
-  "views": 2242,
-  "watch_hours": 3.2
+  "net": -1,
+  "views": 978,
+  "watch_hours": 0.9
  },
  "last_28": {
-  "gained": 18,
+  "gained": 17,
   "lost": 5,
-  "net": 13,
-  "views": 18374,
-  "watch_hours": 26.1
+  "net": 12,
+  "views": 17812,
+  "watch_hours": 24.2
  },
  "monetisation": {
   "subscribers": 45,
   "subscriber_gap": 955,
   "watch_hours_365": 12.1,
   "watch_hour_gap": 3987.9,
-  "shorts_views_90": 26317,
-  "shorts_view_gap": 9973683,
-  "days_to_1000_subs_at_this_rate": 2057,
-  "days_to_4000_hours_at_this_rate": 62034,
-  "longform_hours_28d": 1.8
+  "shorts_views_90": 26647,
+  "shorts_view_gap": 9973353,
+  "days_to_1000_subs_at_this_rate": 2228,
+  "days_to_4000_hours_at_this_rate": 65683,
+  "longform_hours_28d": 1.7
  },
  "best_converters": [
   {
@@ -80,16 +80,6 @@
    "avg_pct": 44.83
   },
   {
-   "id": "fSt_iKRnAxs",
-   "title": "What Damages Your Brain Every Single Day? 🧠 #brain #science #health",
-   "views": 378,
-   "gained": 1,
-   "lost": 0,
-   "net": 1,
-   "per_1k": 2.65,
-   "avg_pct": 48.1
-  },
-  {
    "id": "odiAddAeWEY",
    "title": "Your Tongue Doesn't Clean Your Teeth! 🦷 #body #health #facts",
    "views": 450,
@@ -108,6 +98,16 @@
    "net": 1,
    "per_1k": 0.88,
    "avg_pct": 52.05
+  },
+  {
+   "id": "H5wkIPZSiwU",
+   "title": "Why Airplane Black Boxes Are Actually Orange ✈️ #facts #aviation #engineering",
+   "views": 997,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 43.37
   }
  ],
  "subscriber_losing_videos": [],
@@ -153,16 +153,6 @@
    "avg_pct": 57.830000000000005
   },
   {
-   "id": "agaIZ3YUq6c",
-   "title": "Does Greasy Food Actually Cure Hangovers? 🥓",
-   "views": 410,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 55.81
-  },
-  {
    "id": "_xn2bQK9Tzw",
    "title": "Were the pyramids built in a desert? #facts#history#ancient",
    "views": 367,
@@ -191,6 +181,16 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 41.83
+  },
+  {
+   "id": "UAcs9fi4O1Y",
+   "title": "Why Golf Flags Have a Wavy Part! ⛳ #facts #sports #design",
+   "views": 226,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 44.63
   }
  ]
 }
