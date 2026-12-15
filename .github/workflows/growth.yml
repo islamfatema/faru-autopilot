@@ -24,7 +24,7 @@ on:
         required: false
         default: "28"
       channel:
-        description: "fun | us | history | all"
+        description: "fun | us | history | baby | all"
         required: false
         default: "all"
 
@@ -45,7 +45,7 @@ jobs:
       max-parallel: 1
       fail-fast: false
       matrix:
-        channel: [fun, us, history]
+        channel: [fun, us, history, baby]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -66,48 +66,67 @@ jobs:
         if: steps.pick.outputs.run == 'yes'
         env:
           REFRESH_TOKEN: >-
-            ${{ matrix.channel == 'fun' && secrets.YT_REFRESH_TOKEN_MANAGE
-             || matrix.channel == 'us'  && secrets.YT_REFRESH_TOKEN_MANAGE_US
-             ||                            secrets.YT_REFRESH_TOKEN_MANAGE_HISTORY }}
+            ${{ matrix.channel == 'fun'  && secrets.YT_REFRESH_TOKEN_MANAGE
+             || matrix.channel == 'us'    && secrets.YT_REFRESH_TOKEN_MANAGE_US
+             || matrix.channel == 'baby'  && secrets.YT_REFRESH_TOKEN_BABY
+             ||                              secrets.YT_REFRESH_TOKEN_MANAGE_HISTORY }}
           EXPECT_CHANNEL: >-
-            ${{ matrix.channel == 'fun' && 'FaRu Fact'
-             || matrix.channel == 'us'  && 'Rise With Fate'
-             ||   'History That Explains the World' }}
+            ${{ matrix.channel == 'fun'  && 'FaRu Fact'
+             || matrix.channel == 'us'    && 'Rise With Fate'
+             || matrix.channel == 'baby'  && 'LuluLand Baby'
+             ||     'History That Explains the World' }}
         run: |
+          set +e
           python growth/collect.py --key ${{ matrix.channel }} \
             --days ${{ inputs.days || '28' }} --retention 12
+          rc=$?
+          if [ $rc -ne 0 ] && [ "${{ matrix.channel }}" = "baby" ]; then
+            echo "::warning::LuluLand analytics failed (rc=$rc) - its token may predate the yt-analytics scope"
+            exit 0
+          fi
+          exit $rc
 
       - name: Subscriber scorecard - gained, lost, and the monetisation gap
         if: steps.pick.outputs.run == 'yes'
         env:
           REFRESH_TOKEN: >-
-            ${{ matrix.channel == 'fun' && secrets.YT_REFRESH_TOKEN_MANAGE
-             || matrix.channel == 'us'  && secrets.YT_REFRESH_TOKEN_MANAGE_US
-             ||                            secrets.YT_REFRESH_TOKEN_MANAGE_HISTORY }}
+            ${{ matrix.channel == 'fun'  && secrets.YT_REFRESH_TOKEN_MANAGE
+             || matrix.channel == 'us'    && secrets.YT_REFRESH_TOKEN_MANAGE_US
+             || matrix.channel == 'baby'  && secrets.YT_REFRESH_TOKEN_BABY
+             ||                              secrets.YT_REFRESH_TOKEN_MANAGE_HISTORY }}
           EXPECT_CHANNEL: >-
-            ${{ matrix.channel == 'fun' && 'FaRu Fact'
-             || matrix.channel == 'us'  && 'Rise With Fate'
-             ||   'History That Explains the World' }}
-        run: python growth/subscribers.py --key ${{ matrix.channel }}
+            ${{ matrix.channel == 'fun'  && 'FaRu Fact'
+             || matrix.channel == 'us'    && 'Rise With Fate'
+             || matrix.channel == 'baby'  && 'LuluLand Baby'
+             ||     'History That Explains the World' }}
+        run: |
+          set +e
+          python growth/subscribers.py --key ${{ matrix.channel }}
+          rc=$?
+          if [ $rc -ne 0 ] && [ "${{ matrix.channel }}" = "baby" ]; then
+            echo "::warning::LuluLand scorecard failed (rc=$rc)"
+            exit 0
+          fi
+          exit $rc
 
       - name: Diagnose every video against this channel's baseline
-        if: steps.pick.outputs.run == 'yes'
+        if: steps.pick.outputs.run == 'yes' && matrix.channel != 'baby'
         run: python growth/diagnose.py --key ${{ matrix.channel }}
 
       - name: Learn what works on this channel
-        if: steps.pick.outputs.run == 'yes'
+        if: steps.pick.outputs.run == 'yes' && matrix.channel != 'baby'
         run: python growth/playbook.py --key ${{ matrix.channel }}
 
       - name: Apply what was learned to the posting machine
-        if: steps.pick.outputs.run == 'yes'
+        if: steps.pick.outputs.run == 'yes' && matrix.channel != 'baby'
         run: python growth/apply.py --key ${{ matrix.channel }}
 
       - name: Turn winners into the next batch
-        if: steps.pick.outputs.run == 'yes'
+        if: steps.pick.outputs.run == 'yes' && matrix.channel != 'baby'
         run: python growth/scale.py --key ${{ matrix.channel }}
 
       - name: Publish at the hours this channel actually performs
-        if: steps.pick.outputs.run == 'yes'
+        if: steps.pick.outputs.run == 'yes' && matrix.channel != 'baby'
         # One slot moved per run, never more: changing every time at once means
         # the next measurement cannot tell which move did what.
         # --check only: applying rewrites a workflow file, and that push is
@@ -118,9 +137,10 @@ jobs:
         if: steps.pick.outputs.run == 'yes'
         env:
           REFRESH_TOKEN: >-
-            ${{ matrix.channel == 'fun' && secrets.YT_REFRESH_TOKEN_MANAGE
-             || matrix.channel == 'us'  && secrets.YT_REFRESH_TOKEN_MANAGE_US
-             ||                            secrets.YT_REFRESH_TOKEN_MANAGE_HISTORY }}
+            ${{ matrix.channel == 'fun'  && secrets.YT_REFRESH_TOKEN_MANAGE
+             || matrix.channel == 'us'    && secrets.YT_REFRESH_TOKEN_MANAGE_US
+             || matrix.channel == 'baby'  && secrets.YT_REFRESH_TOKEN_BABY
+             ||                              secrets.YT_REFRESH_TOKEN_MANAGE_HISTORY }}
         run: python growth/eligibility.py --key ${{ matrix.channel }} || echo "::warning::eligibility failed - this run carried on without it"
 
       - name: Commit the data and the decisions
