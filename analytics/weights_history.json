@@ -1,14 +1,14 @@
 {
  "key": "history",
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "christianity",
   "armor",
   "fitness",
+  "empire",
   "army",
   "ancient",
-  "empire",
   "culture"
  ],
  "avoid_tags": [
@@ -19,15 +19,15 @@
   "economics"
  ],
  "prefer_title_shapes": [
-  "correction",
   "comparison",
+  "correction",
   "plain"
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
   "22",
-  "09",
-  "07"
+  "04",
+  "09"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_SUBSCRIBE"
