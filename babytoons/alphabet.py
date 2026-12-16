@@ -157,14 +157,27 @@ def letter_frames(dirpath, ch, times, start=0):
     spell = [c for c in word if c != " "]
     idx = 0
 
-    # 1. the letter alone, dropping in
+    # 1. the letter alone - two shots, not one. The videos that hold a baby
+    # cut every one to three seconds; this file was averaging 2.8 and its
+    # longest shot ran 4.4, so the slow end sat outside that band entirely.
+    # Nothing here is a camera move: each shot is the same elements placed
+    # differently, which costs nothing and reads as a cut.
     def scene_letter(s, u):
         _ground(s, u)
-        drop = (1.0 - min(1.0, u * 2.2)) ** 2 * s.h * 0.5
-        size = 420 * (1.0 + 0.06 * math.sin(u * math.pi * 4))
-        _letter_card(s, ch, s.w * 0.44, s.h * 0.42 - drop, size)
-        _lulu(s, u, "talk" if u > 0.3 else "watch")
-    idx += _frames(dirpath, start + idx, times["letter"], scene_letter)
+        drop = (1.0 - min(1.0, u * 3.2)) ** 2 * s.h * 0.5
+        size = 400 * (1.0 + 0.06 * math.sin(u * math.pi * 4))
+        _letter_card(s, ch, s.w * 0.44, s.h * 0.40 - drop, size)
+        _lulu(s, u, "watch")
+
+    def scene_letter_close(s, u):
+        _ground(s, u, warm=0.1)
+        size = 620 * (1.0 + 0.05 * math.sin(u * math.pi * 5))
+        _letter_card(s, ch, s.w * 0.5, s.h * 0.40, size)
+        # no caption here: a 190pt letter under a 620pt one of the same
+        # letter said nothing twice, and it sank into the hill
+    half = times["letter"] / 2.0
+    idx += _frames(dirpath, start + idx, half, scene_letter)
+    idx += _frames(dirpath, start + idx, half, scene_letter_close)
 
     # 2. "A for Apple" - the letter and the thing, side by side
     def scene_word(s, u):
@@ -175,7 +188,15 @@ def letter_frames(dirpath, ch, times, start=0):
         obj(s.d, s.w * 0.66, s.h * 0.40, r, u * times["word"])
         _caption(s, "%s for %s" % (ch, word.title()), s.h * 0.60, 104)
         _lulu(s, u, "talk")
-    idx += _frames(dirpath, start + idx, times["word"], scene_word)
+    def scene_word_close(s, u):
+        _ground(s, u, warm=0.25)
+        r = 330 * (1.0 + 0.05 * math.sin(u * math.pi * 5))
+        obj(s.d, s.w * 0.5, s.h * 0.36, r, u * times["word"])
+        _caption(s, word.title(), s.h * 0.64, 150)
+        _lulu(s, u, "talk")
+    half = times["word"] / 2.0
+    idx += _frames(dirpath, start + idx, half, scene_word)
+    idx += _frames(dirpath, start + idx, half, scene_word_close)
 
     # 3. the spelling, one letter at a time
     per = times["spell"] / float(len(spell))
@@ -246,7 +267,41 @@ def letter_frames(dirpath, ch, times, start=0):
         _caption(s, " ".join(words[:half]), s.h * 0.565, 80)
         _caption(s, " ".join(words[half:]), s.h * 0.645, 80)
         _lulu(s, u, "talk")
-    idx += _frames(dirpath, start + idx, times["fun"], scene_fun)
+    # Three real shots, not three slices of one. Splitting the same framing
+    # into thirds changes nothing a baby can see; a cut is a different
+    # picture, so the middle one is a close-up and the outer two are wide.
+    words = line.split()
+    half_w = (len(words) + 1) // 2
+
+    def fun_wide(s, u, leaving=False):
+        _ground(s, u, warm=0.15)
+        obj(s.d, s.w * 0.62, s.h * 0.33, 200, u * times["fun"])
+        if ch == "A":
+            if leaving:
+                walk = s.w * 0.28 + u * s.w * 0.80
+            else:
+                walk = -s.w * 0.28 + min(1.0, u * 1.35) * s.w * 0.56
+            step = abs(math.sin(u * math.pi * 11)) * 18
+            OBJ.doctor(s.d, walk, s.h * 0.345 - step, 185, u)
+        _caption(s, " ".join(words[:half_w]), s.h * 0.565, 80)
+        _caption(s, " ".join(words[half_w:]), s.h * 0.645, 80)
+        _lulu(s, u, "talk")
+
+    def fun_close(s, u):
+        _ground(s, u, warm=0.2)
+        obj(s.d, s.w * 0.63, s.h * 0.40, 330 * (1 + 0.04 * math.sin(u * 7)),
+            u * times["fun"])
+        if ch == "A":
+            OBJ.doctor(s.d, s.w * 0.19, s.h * 0.42,
+                       265 * (1 + 0.03 * math.sin(u * 9)), u)
+        _caption(s, " ".join(words[:half_w]), s.h * 0.565, 80)
+        _caption(s, " ".join(words[half_w:]), s.h * 0.645, 80)
+
+    third = times["fun"] / 3.0
+    idx += _frames(dirpath, start + idx, third, fun_wide)
+    idx += _frames(dirpath, start + idx, third, fun_close)
+    idx += _frames(dirpath, start + idx, third,
+                   lambda s, u: fun_wide(s, u, leaving=True))
 
     # 6. the cheer
     def scene_cheer(s, u):
