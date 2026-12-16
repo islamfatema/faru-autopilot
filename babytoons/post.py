@@ -34,7 +34,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-import learn as L  # noqa: E402
+import learn as L
+import alphabet as ABC  # noqa: E402
 import thumb as TH  # noqa: E402
 
 TOKEN_URL = "https://faru-pwa.vercel.app/api/yt-token"
@@ -60,6 +61,27 @@ TITLES = {
                "Baby Learns Shapes", "Fun Shapes for Kids"],
 }
 
+# The alphabet, as lessons long enough to count. A single letter is about
+# seventeen seconds, which YouTube serves as a Short and which counts nothing
+# toward the 4,000 hours; thirteen letters is about three and three quarter
+# minutes, and every minute of that counts. These are what fixed the
+# duplicate problem: four topics times four variants was sixteen lessons for
+# a machine that publishes five a day, so the bank emptied in three days.
+ABC_GROUPS = {
+    "abc_am": list("ABCDEFGHIJKLM"),
+    "abc_nz": list("NOPQRSTUVWXYZ"),
+    "abc_all": list("ABCDEFGHIJKLMNOPQRSTUVWXYZ"),
+}
+
+TITLES.update({
+    "abc_am": ["Learn ABC A to M", "ABC for Babies A to M",
+               "Alphabet A to M with Lulu", "Baby Learns A to M"],
+    "abc_nz": ["Learn ABC N to Z", "ABC for Babies N to Z",
+               "Alphabet N to Z with Lulu", "Baby Learns N to Z"],
+    "abc_all": ["ABC for Babies A to Z", "Learn the Whole Alphabet",
+                "A to Z with Lulu", "Full Alphabet for Toddlers"],
+})
+
 DESC = (
     "%(title)s from LuluLand Baby.\n\n"
     "Bright colours, friendly faces and one thing at a time - made for "
@@ -78,6 +100,15 @@ WHAT = {
     "animals": "In this one: the cow, the cat, the dog, the duck, the sheep and the bee - and the sound each one makes.",
     "shapes": "In this one: circle, square, star, heart and flower.",
 }
+
+WHAT.update({
+    "abc_am": "In this one: A for Apple through M for Moon - the letter, the "
+              "word, the spelling, and something funny worth knowing.",
+    "abc_nz": "In this one: N for Nest through Z for Zebra - the letter, the "
+              "word, the spelling, and something funny worth knowing.",
+    "abc_all": "In this one: the whole alphabet, A to Z - each letter, the "
+               "word it starts, how it is spelled, and a line worth keeping.",
+})
 
 TAGS = ["baby", "toddler", "kids", "learning", "preschool", "educational",
         "nursery", "babysongs", "learnforkids", "colours", "numbers",
@@ -167,7 +198,7 @@ def next_job():
     if live is not None:
         done |= live
         print("on the channel already: %d combos" % len(live), flush=True)
-    topics = sorted(L.TOPICS)
+    topics = sorted(L.TOPICS) + sorted(ABC_GROUPS)
     combos = [(t, vi) for vi in range(len(VARIANTS)) for t in topics]
     for c in combos:
         if c not in done:
@@ -283,6 +314,17 @@ def one(topic, vi, led, dry):
     print("making %s, variant %d (%s hosts, %s order, %d minutes)"
           % (topic, vi, v["host"], v["order"], v["minutes"]), flush=True)
 
+    if topic in ABC_GROUPS:
+        out = os.path.join(HERE, "_out.mp4")
+        order = list(ABC_GROUPS[topic])
+        if v["order"] == "reverse":
+            order = order[::-1]
+        elif v["order"] == "shuffle":
+            random.Random(hash((topic, vi)) & 0xffff).shuffle(order)
+        ABC.build(order, out, engine="edge")
+        return _publish(out, topic, vi, led, dry)
+
+
     items = list(L.TOPICS[topic]["items"])
     if v["order"] == "reverse":
         items = items[::-1]
@@ -296,6 +338,13 @@ def one(topic, vi, led, dry):
     finally:
         L.TOPICS[topic]["items"] = saved
 
+    return _publish(out, topic, vi, led, dry, items)
+
+
+def _publish(out, topic, vi, led, dry, items=None):
+    """Title it, put it up, give it a thumbnail, file it. Shared by the
+    four original topics and by the alphabet lessons, so a change to how a
+    video is published cannot apply to one and not the other."""
     n = len([x for x in led.get("done", []) if x and x[0] == topic])
     title = "%s | LuluLand Baby" % TITLES[topic][n % len(TITLES[topic])]
     desc = (DESC % {"title": title.split(" |")[0], "what": WHAT[topic]}
@@ -314,11 +363,12 @@ def one(topic, vi, led, dry):
     # grabs is the wobbling question-mark box, which says nothing about what
     # the video teaches and looks identical for every topic.
     try:
-        first = items[0]
-        tp = os.path.join(HERE, "_thumb.jpg")
-        TH.draw(topic, first[0], tp, shape_i=first[2], colour=first[1])
-        set_thumbnail(vid, tp)
-        os.remove(tp)
+        if items:
+            first = items[0]
+            tp = os.path.join(HERE, "_thumb.jpg")
+            TH.draw(topic, first[0], tp, shape_i=first[2], colour=first[1])
+            set_thumbnail(vid, tp)
+            os.remove(tp)
     except Exception as e:
         print("  thumbnail step failed: %s" % str(e)[:140], flush=True)
     add_to_playlist(vid, topic, led)

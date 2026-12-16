@@ -13,7 +13,13 @@ that - a gate would only stop the channel. More lessons can. Twenty-six
 letters against four topics is 104 combinations with the same four hosts, so
 nothing repeats for three weeks instead of three days.
 
-    python babytoons/abc.py --letter A --engine sapi --out _a.mp4
+    python babytoons/alphabet.py --letter A --engine sapi --out _a.mp4
+
+Named alphabet.py, not abc.py. Python ships its own abc module and loads it
+at interpreter start, so with babytoons on sys.path[0] an "import abc" still
+returns the one in the standard library, from sys.modules, and the caller
+gets a module with no LETTERS in it. That fails at publish time, on her
+channel, not here.
 """
 import argparse
 import math
@@ -144,7 +150,7 @@ def _frames(dirpath, idx, secs, paint):
     return n
 
 
-def letter_frames(dirpath, ch, times):
+def letter_frames(dirpath, ch, times, start=0):
     """Draw the whole lesson for one letter. Returns the frame count."""
     word, line = LETTERS[ch]
     obj = OBJ.OBJECTS[ch]
@@ -158,7 +164,7 @@ def letter_frames(dirpath, ch, times):
         size = 420 * (1.0 + 0.06 * math.sin(u * math.pi * 4))
         _letter_card(s, ch, s.w * 0.44, s.h * 0.42 - drop, size)
         _lulu(s, u, "talk" if u > 0.3 else "watch")
-    idx += _frames(dirpath, idx, times["letter"], scene_letter)
+    idx += _frames(dirpath, start + idx, times["letter"], scene_letter)
 
     # 2. "A for Apple" - the letter and the thing, side by side
     def scene_word(s, u):
@@ -169,7 +175,7 @@ def letter_frames(dirpath, ch, times):
         obj(s.d, s.w * 0.66, s.h * 0.40, r, u * times["word"])
         _caption(s, "%s for %s" % (ch, word.title()), s.h * 0.60, 104)
         _lulu(s, u, "talk")
-    idx += _frames(dirpath, idx, times["word"], scene_word)
+    idx += _frames(dirpath, start + idx, times["word"], scene_word)
 
     # 3. the spelling, one letter at a time
     per = times["spell"] / float(len(spell))
@@ -190,7 +196,7 @@ def letter_frames(dirpath, ch, times):
                              (255, 214, 64) if j != k else (255, 150, 40))
             _caption(s, spell[k], s.h * 0.62, 120)
             _lulu(s, u, "talk")
-        idx += _frames(dirpath, idx, per, scene_spell)
+        idx += _frames(dirpath, start + idx, per, scene_spell)
 
     # 4. the whole word
     def scene_full(s, u):
@@ -205,7 +211,7 @@ def letter_frames(dirpath, ch, times):
             _letter_card(s, c, x0 + gap * j, s.h * 0.48 - hop, size)
         _caption(s, word.title() + "!", s.h * 0.62, 120)
         _lulu(s, u, "clap")
-    idx += _frames(dirpath, idx, times["full"], scene_full)
+    idx += _frames(dirpath, start + idx, times["full"], scene_full)
 
     # 5. the line, with a gag where the letter has one
     def scene_fun(s, u):
@@ -236,7 +242,7 @@ def letter_frames(dirpath, ch, times):
         _caption(s, " ".join(words[:half]), s.h * 0.565, 80)
         _caption(s, " ".join(words[half:]), s.h * 0.645, 80)
         _lulu(s, u, "talk")
-    idx += _frames(dirpath, idx, times["fun"], scene_fun)
+    idx += _frames(dirpath, start + idx, times["fun"], scene_fun)
 
     # 6. the cheer
     def scene_cheer(s, u):
@@ -246,64 +252,83 @@ def letter_frames(dirpath, ch, times):
         L.confetti(s, u)
         _caption(s, "%s for %s!" % (ch, word.title()), s.h * 0.61, 100)
         _lulu(s, u, "clap")
-    idx += _frames(dirpath, idx, times["cheer"], scene_cheer)
+    idx += _frames(dirpath, start + idx, times["cheer"], scene_cheer)
     return idx
 
 
 # ------------------------------------------------------------------ building
 
-def build(ch, out, engine="edge"):
-    """One letter, as a vertical video with voice, music and sound effects."""
-    ch = ch.upper()
-    if ch not in LETTERS:
-        raise SystemExit("no letter %r - A to Z" % ch)
-    word, line = LETTERS[ch]
-    spell = [c for c in word if c != " "]
+def _times(ch):
+    spell = [c for c in LETTERS[ch][0] if c != " "]
+    return {"letter": 2.0, "word": 2.8, "spell": 0.78 * len(spell),
+            "full": 1.9, "fun": 4.4, "cheer": 1.7}
 
-    times = {"letter": 2.0, "word": 2.8, "spell": 0.78 * len(spell),
-             "full": 1.9, "fun": 4.4, "cheer": 1.7}
-    total = sum(times.values())
+
+def build(letters, out, engine="edge"):
+    """One letter or a run of them, as a vertical video with voice, music
+    and sound effects.
+
+    A single letter is about seventeen seconds, which is a Short. LuluLand's
+    countable watch time - the only kind that counts toward the 4,000 hours -
+    comes from its videos over three minutes, so a run of letters built as
+    one video is what the channel is actually for. Twelve letters is about
+    three and a half minutes; all twenty-six is about seven.
+    """
+    if isinstance(letters, str):
+        letters = [letters] if len(letters) == 1 else list(letters)
+    letters = [c.upper() for c in letters]
+    for ch in letters:
+        if ch not in LETTERS:
+            raise SystemExit("no letter %r - A to Z" % ch)
 
     saved = (D.W, D.H)
     D.W, D.H = 1080, 1920
     tmp = tempfile.mkdtemp(prefix="abc")
     try:
-        # the voice, laid on the same clock the frames use
-        t = 0.0
-        vo = [(t + 0.35, ch)]
-        t += times["letter"]
-        vo.append((t + 0.25, "%s for %s" % (ch, word.title())))
-        t += times["word"]
-        per = times["spell"] / float(len(spell))
-        for k, c in enumerate(spell):
-            vo.append((t + per * k + 0.12, c))
-        t += times["spell"]
-        vo.append((t + 0.2, word.title() + "!"))
-        t += times["full"]
-        vo.append((t + 0.25, line))
-        t += times["fun"]
-        vo.append((t + 0.2, "%s for %s!" % (ch, word.title())))
+        # Every letter laid end to end on one clock: the voice, the sound
+        # effects and the frames all count from the same zero, so a run of
+        # letters stays in sync without stitching separate files together.
+        vo, ev, idx, t = [], [], 0, 0.0
+        for ch in letters:
+            word, line = LETTERS[ch]
+            spell = [c for c in word if c != " "]
+            times = _times(ch)
+            per = times["spell"] / float(len(spell))
+
+            vo.append((t + 0.35, ch))
+            ev.append((t + 0.5, "boing"))
+            t += times["letter"]
+
+            vo.append((t + 0.25, "%s for %s" % (ch, word.title())))
+            ev.append((t + 0.1, "pop"))
+            t += times["word"]
+
+            for k, c in enumerate(spell):
+                vo.append((t + per * k + 0.12, c))
+                ev.append((t + per * k, "pop"))
+            t += times["spell"]
+
+            vo.append((t + 0.2, word.title() + "!"))
+            ev.append((t + 0.1, "ding"))
+            t += times["full"]
+
+            vo.append((t + 0.25, line))
+            ev.append((t + 0.2, "giggle"))
+            t += times["fun"]
+
+            vo.append((t + 0.2, "%s for %s!" % (ch, word.title())))
+            ev.append((t + 0.1, "sparkle"))
+            t += times["cheer"]
+
+            idx += letter_frames(tmp, ch, times, idx)
+        total = t
 
         voice = os.path.join(tmp, "voice.wav")
         got_voice = L._voice_track(vo, voice, engine)
-
-        ev = [(0.5, "boing"), (times["letter"] + 0.1, "pop")]
-        t2 = times["letter"] + times["word"]
-        for k in range(len(spell)):
-            ev.append((t2 + per * k, "pop"))
-        t2 += times["spell"]
-        ev.append((t2 + 0.1, "ding"))
-        t2 += times["full"]
-        ev.append((t2 + 0.2, "giggle"))
-        t2 += times["fun"]
-        ev.append((t2 + 0.1, "sparkle"))
         fx = os.path.join(tmp, "fx.wav")
         got_fx = FX.render_track(ev, total + 2, fx)
-
         music = os.path.join(tmp, "m.wav")
         SEN.tune(music, max(40.0, total + 4))
-
-        letter_frames(tmp, ch, times)
         silent = os.path.join(tmp, "v.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS),
                         "-i", os.path.join(tmp, "f%05d.png"),
@@ -339,20 +364,32 @@ def build(ch, out, engine="edge"):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
-def title_for(ch):
-    word, _ = LETTERS[ch.upper()]
-    return "%s for %s | Learn the Alphabet | LuluLand Baby" % (ch.upper(),
-                                                               word.title())
+def title_for(letters):
+    """The title names what is in the video. Twenty Shorts once went up all
+    called "What does it say?" - identical titles read as a machine."""
+    if isinstance(letters, str):
+        letters = [letters]
+    letters = [c.upper() for c in letters]
+    if len(letters) == 1:
+        ch = letters[0]
+        return "%s for %s | Learn the Alphabet | LuluLand Baby" % (
+            ch, LETTERS[ch][0].title())
+    if len(letters) >= 26:
+        return "ABC for Babies | A to Z with Lulu | LuluLand Baby"
+    return "Learn %s to %s | ABC for Babies | LuluLand Baby" % (
+        letters[0], letters[-1])
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--letter", default="A")
+    ap.add_argument("--letter", default="A",
+                    help="one letter, several (ABCDEF), or 'all'")
     ap.add_argument("--engine", default="edge", choices=["edge", "sapi"])
     ap.add_argument("--out", default=os.path.join(HERE, "abc.mp4"))
     a = ap.parse_args()
-    out, total = build(a.letter, a.out, a.engine)
-    print("%s  %.1f seconds  %s" % (out, total, title_for(a.letter)))
+    letters = ORDER if a.letter.lower() == "all" else list(a.letter.upper())
+    out, total = build(letters, a.out, a.engine)
+    print("%s  %.1f seconds  %s" % (out, total, title_for(letters)))
     return 0
 
 
