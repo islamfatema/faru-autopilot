@@ -1,4 +1,4 @@
-# The week to 2026-12-15
+# The week to 2026-12-16
 
 Every number here is read from the YouTube Analytics API. Nothing is estimated.
 
@@ -9,14 +9,14 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     Rise With F     193         1        1.46         68,503
     FaRu Fact        45        -1        0.91        110,288
 
-    all three need about 340,504 views a week; they made 7,228.
-    That is 47 times away.
+    all three need about 340,504 views a week; they made 4,689.
+    That is 73 times away.
 
 | channel | subs | published this week | views on them | watch hours |
 |---|---|---|---|---|
-| History That Explains the World | 157 | 65 | 4783 | 6.9 |
-| Rise With Fate | 193 | 63 | 1590 | 1.8 |
-| FaRu Fact | 45 | 63 | 855 | 0.5 |
+| History That Explains the World | 157 | 55 | 3580 | 5.3 |
+| Rise With Fate | 193 | 53 | 357 | 0.2 |
+| FaRu Fact | 45 | 53 | 752 | 0.5 |
 
 ## History That Explains the World
 
@@ -53,7 +53,7 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     Shorts views (90d)        20969 / 10,000,000  gap 9979031
     at the last 28 days' rate: 1738 days to 1,000 subscribers, 111880 days to 4,000 hours
 
-    best     930 views   24s watched  Is Mouth Breathing Keeping You Anxious?
+    best      39 views   21s watched  Your 'Ugly' Is A Feeling, Not A Fact
     worst      0 views    0s watched  Design Your Own Future Blueprint 🗺️
 
 ## FaRu Fact
