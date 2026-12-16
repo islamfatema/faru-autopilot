@@ -1,86 +1,115 @@
 {
  "channel": "LuluLand Baby",
  "key": "baby",
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "subscribers": 16,
  "last_7": {
-  "gained": 9,
+  "gained": 12,
   "lost": 0,
-  "net": 9,
-  "views": 1800,
-  "watch_hours": 10.6
+  "net": 12,
+  "views": 2466,
+  "watch_hours": 15.1
  },
  "last_28": {
-  "gained": 9,
+  "gained": 12,
   "lost": 0,
-  "net": 9,
-  "views": 1821,
-  "watch_hours": 10.7
+  "net": 12,
+  "views": 2487,
+  "watch_hours": 15.2
  },
  "monetisation": {
   "subscribers": 16,
   "subscriber_gap": 984,
-  "watch_hours_365": 10.7,
-  "watch_hour_gap": 3989.3,
-  "shorts_views_90": 14,
-  "shorts_view_gap": 9999986,
-  "days_to_1000_subs_at_this_rate": 3061,
-  "days_to_4000_hours_at_this_rate": 10439,
-  "longform_hours_28d": 10.7
+  "watch_hours_365": 15.1,
+  "watch_hour_gap": 3984.9,
+  "shorts_views_90": 41,
+  "shorts_view_gap": 9999959,
+  "days_to_1000_subs_at_this_rate": 2296,
+  "days_to_4000_hours_at_this_rate": 7389,
+  "longform_hours_28d": 15.1
  },
  "best_converters": [
   {
    "id": "AX7eMkl2XJc",
    "title": "What Does the Cow Say? | LuluLand Baby",
-   "views": 243,
-   "gained": 2,
+   "views": 326,
+   "gained": 3,
    "lost": 0,
-   "net": 2,
-   "per_1k": 8.23,
-   "avg_pct": 5.27
+   "net": 3,
+   "per_1k": 9.2,
+   "avg_pct": 5.36
   },
   {
    "id": "XMg4uhs7NF8",
    "title": "Learn Animal Sounds | LuluLand Baby",
-   "views": 268,
+   "views": 327,
    "gained": 2,
    "lost": 0,
    "net": 2,
-   "per_1k": 7.46,
-   "avg_pct": 7.71
+   "per_1k": 6.12,
+   "avg_pct": 7.75
+  },
+  {
+   "id": "AXW5XFJ81m0",
+   "title": "Farm Animal Sounds for Kids | LuluLand Baby",
+   "views": 165,
+   "gained": 1,
+   "lost": 0,
+   "net": 1,
+   "per_1k": 6.06,
+   "avg_pct": 5.04
   },
   {
    "id": "-AovkE-lOmY",
    "title": "Farm Animal Sounds for Kids | LuluLand Baby",
-   "views": 400,
+   "views": 499,
    "gained": 2,
    "lost": 0,
    "net": 2,
-   "per_1k": 5.0,
-   "avg_pct": 5.81
+   "per_1k": 4.01,
+   "avg_pct": 6.04
+  },
+  {
+   "id": "8XJANe70P0I",
+   "title": "Animal Sounds for Babies | LuluLand Baby",
+   "views": 277,
+   "gained": 1,
+   "lost": 0,
+   "net": 1,
+   "per_1k": 3.61,
+   "avg_pct": 4.04
   },
   {
    "id": "2ZX53rYyWY4",
    "title": "Animal Sounds for Babies | LuluLand Baby",
-   "views": 391,
+   "views": 488,
+   "gained": 1,
+   "lost": 0,
+   "net": 1,
+   "per_1k": 2.05,
+   "avg_pct": 5.61
+  },
+  {
+   "id": "36e4VqsnfZ0",
+   "title": "Learn Animal Sounds | LuluLand Baby",
+   "views": 114,
    "gained": 0,
    "lost": 0,
    "net": 0,
    "per_1k": 0.0,
-   "avg_pct": 4.69
+   "avg_pct": 4.72
+  },
+  {
+   "id": "sKwOP3PU1fY",
+   "title": "Learn Animal Sounds | LuluLand Baby",
+   "views": 92,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 6.329999999999999
   }
  ],
  "subscriber_losing_videos": [],
- "views_without_subscribers": [
-  {
-   "id": "2ZX53rYyWY4",
-   "title": "Animal Sounds for Babies | LuluLand Baby",
-   "views": 391,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 4.69
-  }
- ]
+ "views_without_subscribers": []
 }
