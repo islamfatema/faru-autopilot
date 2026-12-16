@@ -183,18 +183,22 @@ def letter_frames(dirpath, ch, times, start=0):
         def scene_spell(s, u, k=k):
             _ground(s, u)
             obj(s.d, s.w * 0.5, s.h * 0.20, 120, u)
-            span = min(len(spell), 7)
-            size = int(min(190, (s.w * 0.86) / span))
+            # Centre what is on screen, not where the finished word will
+            # sit. Laying the letters out at their final positions left
+            # "F I" of FISH drifting against the left edge with empty space
+            # beside it, which on a baby's screen reads as a mistake.
+            size = int(min(190, (s.w * 0.86) / max(1, len(spell))))
             gap = size * 1.25
-            x0 = s.w * 0.5 - gap * (len(spell) - 1) / 2.0
-            for j, c in enumerate(spell):
-                if j > k:
-                    continue
+            shown = k + 1
+            x0 = s.w * 0.5 - gap * (shown - 1) / 2.0
+            for j in range(shown):
                 grow = 1.0 + (0.5 * (1.0 - min(1.0, u * 3.0)) if j == k else 0)
-                _letter_card(s, c, x0 + gap * j, s.h * 0.46,
+                _letter_card(s, spell[j], x0 + gap * j, s.h * 0.46,
                              int(size * grow),
                              (255, 214, 64) if j != k else (255, 150, 40))
-            _caption(s, spell[k], s.h * 0.62, 120)
+            # big, because this is the letter being said out loud; at
+            # 120 it read as a stray mark under the word
+            _caption(s, spell[k], s.h * 0.60, 190, (255, 232, 32))
             _lulu(s, u, "talk")
         idx += _frames(dirpath, start + idx, per, scene_spell)
 
