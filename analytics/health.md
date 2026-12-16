@@ -6,9 +6,9 @@ Checked 2026-12-16. A green workflow run only means the script exited zero. Thes
 
     data written           2026-12-15 (1 days ago)
     last upload            2026-12-15 (1 days ago)
-    documentary topics     79 left of 133, 7 a week -> 11.3 weeks
+    documentary topics     78 left of 133, 7 a week -> 11.1 weeks
     shorts a day           10
-    subscribe test         391 videos assigned
+    subscribe test         398 videos assigned
     last 7 days            4783 views, 38 likes, 44 comments
 
 ## Rise
@@ -17,7 +17,7 @@ Checked 2026-12-16. A green workflow run only means the script exited zero. Thes
     last upload            2026-12-15 (1 days ago)
     documentary topics     113 left of 159, 4 a week -> 28.2 weeks
     shorts a day           10
-    subscribe test         280 videos assigned
+    subscribe test         286 videos assigned
     last 7 days            1590 views, 18 likes, 26 comments
 
 ## FaRu Fact
@@ -26,7 +26,7 @@ Checked 2026-12-16. A green workflow run only means the script exited zero. Thes
     last upload            2026-12-15 (1 days ago)
     documentary topics     65 left of 108, 4 a week -> 16.2 weeks
     shorts a day           10
-    subscribe test         333 videos assigned
+    subscribe test         340 videos assigned
     last 7 days            855 views, 7 likes, 42 comments
 
 ## Publishable scripts left, after the gate
