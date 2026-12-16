@@ -1,33 +1,33 @@
 {
  "key": "history",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "christianity",
   "armor",
   "fitness",
-  "empire",
   "army",
+  "empire",
   "ancient",
-  "culture"
+  "emperors"
  ],
  "avoid_tags": [
+  "europe",
   "finance",
   "hyperinflation",
   "inflation",
-  "europe",
   "economics"
  ],
  "prefer_title_shapes": [
-  "comparison",
   "correction",
+  "comparison",
   "plain"
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
   "22",
-  "04",
-  "09"
+  "09",
+  "13"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_SUBSCRIBE"
