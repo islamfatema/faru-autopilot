@@ -25,12 +25,18 @@ def apple(d, cx, cy, r, t):
            width=int(r * 0.11))
     d.polygon([(cx + wob, cy - r * 0.88), (cx + r * 0.62, cy - r * 1.08),
                (cx + r * 0.30, cy - r * 0.60)], fill=(84, 196, 96), outline=INK)
-    _o(d, [cx - r * 0.92, cy - r * 0.70, cx + r * 0.08, cy + r * 0.86],
-       (232, 48, 62), 12)
-    _o(d, [cx - r * 0.08, cy - r * 0.70, cx + r * 0.92, cy + r * 0.86],
-       (244, 62, 70), 12)
-    d.ellipse([cx - r * 0.60, cy - r * 0.42, cx - r * 0.26, cy + r * 0.02],
-              fill=(255, 150, 158))
+    # One body, not two. Drawn as two outlined lobes it read on screen as a
+    # pair of red eggs side by side - a baby who cannot read the word is
+    # getting the picture wrong, which is the whole lesson gone.
+    d.ellipse([cx - r * 0.95, cy - r * 0.72, cx + r * 0.95, cy + r * 0.88],
+              fill=(240, 54, 66), outline=INK, width=12)
+    # the dip where the stalk sits: an arc drawn ON the body, not a second
+    # outlined shape stuck to it - that left a seam straight across the fruit
+    d.arc([cx - r * 0.42, cy - r * 0.86, cx + r * 0.42, cy - r * 0.40],
+          200, 340, fill=INK, width=11)
+    # one soft shine, so it reads as round
+    d.ellipse([cx - r * 0.58, cy - r * 0.40, cx - r * 0.20, cy + r * 0.06],
+              fill=(255, 132, 140))
 
 
 def ball(d, cx, cy, r, t):
