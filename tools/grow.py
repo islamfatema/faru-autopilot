@@ -736,7 +736,14 @@ def off_niche(key, d):
         return "never speaks to the viewer: %r" % ((d.get("title") or "")[:48])
     thing = mechanism_title(d.get("title"))
     if thing:
-        return "off-niche: explains a thing (%s), not a life: %r" % (
+        # "queue-only", not "off-niche", and the prefix is load-bearing.
+        # hide_off_niche.py hides any published video whose reason starts with
+        # "off-niche", so the moment this test landed the scheduled sweep made
+        # 17 of Rise's uploads private - 148, 123, 96, 92, 87 and 85 views
+        # among them - while Fatema was still being asked whether to hide
+        # them. A new rule may stop the next upload; it must not rewrite what
+        # is already published without her saying so.
+        return "queue-only: explains a thing (%s), not a life: %r" % (
             thing, (d.get("title") or "")[:48])
     return None
 
