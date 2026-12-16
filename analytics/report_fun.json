@@ -1,85 +1,85 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-15T00:17:37.300524+00:00",
+  "generated": "2026-12-16T16:38:21.846869+00:00",
   "subscribers": "45",
-  "total_views": "41858",
+  "total_views": "43397",
   "videos_analysed": 399,
-  "median_views_per_day": 1.46,
+  "median_views_per_day": 1.55,
   "top_10": [
     {
+      "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
+      "views": 974,
+      "vpd": 651.14,
+      "verdict": "WINNER",
+      "id": "CECQlcBIWq8"
+    },
+    {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
-      "views": 905,
-      "vpd": 508.67,
+      "views": 908,
+      "vpd": 262.55,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
+      "title": "Why Paper Airplane Folds Matter \u2708\ufe0f #facts #science #physics",
+      "views": 47,
+      "vpd": 94.0,
+      "verdict": "TOO_NEW",
+      "id": "hm9J3CdKe8M"
+    },
+    {
       "title": "Why Coins Have Heads & Tails! \ud83e\ude99 #facts #history #money",
-      "views": 205,
-      "vpd": 311.39,
+      "views": 206,
+      "vpd": 87.97,
       "verdict": "WINNER",
       "id": "91yZ1SlDrW8"
     },
     {
-      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
-      "views": 850,
-      "vpd": 88.12,
-      "verdict": "WINNER",
-      "id": "-sJRF5dZFiQ"
-    },
-    {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 87.58,
+      "vpd": 75.53,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
-      "title": "Why Helicopters Have Tail Rotors \ud83d\ude81 #facts #aviation #physics",
-      "views": 72,
-      "vpd": 78.9,
+      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
+      "views": 850,
+      "vpd": 75.06,
       "verdict": "WINNER",
-      "id": "cBKRCJWwnOA"
+      "id": "-sJRF5dZFiQ"
     },
     {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 63.34,
+      "vpd": 55.92,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
     },
     {
       "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
       "views": 845,
-      "vpd": 61.47,
+      "vpd": 54.77,
       "verdict": "WINNER",
       "id": "nbYhHUecJik"
     },
     {
+      "title": "Why Helicopters Have Tail Rotors \ud83d\ude81 #facts #aviation #physics",
+      "views": 117,
+      "vpd": 45.07,
+      "verdict": "WINNER",
+      "id": "cBKRCJWwnOA"
+    },
+    {
       "title": "Your Tongue Doesn't Clean Your Teeth! \ud83e\uddb7 #body #health #facts",
       "views": 450,
-      "vpd": 50.68,
+      "vpd": 42.62,
       "verdict": "WINNER",
       "id": "odiAddAeWEY"
-    },
-    {
-      "title": "Why Violin Bows Are Made of Horsehair \ud83c\udfbb #music #physics #science",
-      "views": 80,
-      "vpd": 49.61,
-      "verdict": "WINNER",
-      "id": "jqS2yrui89Y"
-    },
-    {
-      "title": "Why Giraffes Have Super Long Necks! \ud83e\udd92 #facts #animals #biology",
-      "views": 94,
-      "vpd": 49.37,
-      "verdict": "WINNER",
-      "id": "1bRJBNkwgxU"
     }
   ],
   "bottom_5": [
     {
-      "title": "Your Money Disappears With Hidden Fees! \ud83d\udcb8 #finance #economy",
+      "title": "Why does your money disappear with hidden fees? #finance#economy",
       "views": 0,
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
@@ -93,7 +93,7 @@
       "id": "bpdrtSpAevw"
     },
     {
-      "title": "Paper Can't Be Folded Seven Times \ud83d\udcc4 #facts #shorts #math",
+      "title": "Can paper be folded seven times? #facts#shorts#math",
       "views": 0,
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
@@ -116,28 +116,22 @@
   ],
   "winning_tags": [
     {
-      "tag": "design",
-      "wins": 6,
-      "seen": 7,
-      "rate": 0.86
-    },
-    {
-      "tag": "hygiene",
-      "wins": 12,
-      "seen": 15,
-      "rate": 0.8
-    },
-    {
       "tag": "digestion",
       "wins": 4,
-      "seen": 5,
-      "rate": 0.8
+      "seen": 4,
+      "rate": 1.0
+    },
+    {
+      "tag": "design",
+      "wins": 11,
+      "seen": 12,
+      "rate": 0.92
     },
     {
       "tag": "earth",
       "wins": 6,
-      "seen": 8,
-      "rate": 0.75
+      "seen": 7,
+      "rate": 0.86
     },
     {
       "tag": "mouth",
@@ -152,19 +146,13 @@
       "rate": 0.75
     },
     {
-      "tag": "environment",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
+      "tag": "hygiene",
+      "wins": 11,
+      "seen": 15,
+      "rate": 0.73
     },
     {
-      "tag": "human",
-      "wins": 4,
-      "seen": 6,
-      "rate": 0.67
-    },
-    {
-      "tag": "cleaning",
+      "tag": "geography",
       "wins": 4,
       "seen": 6,
       "rate": 0.67
@@ -176,33 +164,45 @@
       "rate": 0.67
     },
     {
-      "tag": "display",
+      "tag": "culture",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     },
     {
-      "tag": "egypt",
+      "tag": "clouds",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "color",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "display",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 138,
-    "AVERAGE": 115,
-    "UNDERPERFORMER": 146,
-    "TOO_NEW": 0
+    "WINNER": 131,
+    "AVERAGE": 120,
+    "UNDERPERFORMER": 142,
+    "TOO_NEW": 6
   },
   "engagement_top_15": [
     {
       "title": "Why Are Your Closed Eyes Not Pitch Black? \ud83d\udc41\ufe0f #brain #vision #science",
-      "views": 31,
+      "views": 32,
       "likes": 1,
       "comments": 4,
-      "like_rate": 32.26,
-      "comment_rate": 129.03,
-      "engagement": 677.42,
+      "like_rate": 31.25,
+      "comment_rate": 125.0,
+      "engagement": 656.25,
       "id": "bn647XAim-E"
     },
     {
@@ -256,16 +256,6 @@
       "id": "TCV0RXzZjz4"
     },
     {
-      "title": "Why Envelope Flaps Have Sweet Glue! \u2709\ufe0f #facts #history #shorts",
-      "views": 33,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 30.3,
-      "comment_rate": 30.3,
-      "engagement": 181.82,
-      "id": "pG4ojYRy-_U"
-    },
-    {
       "title": "Is Your Window Glass Melting Slowly?",
       "views": 33,
       "likes": 1,
@@ -276,6 +266,16 @@
       "id": "iwnaZ7cP8vc"
     },
     {
+      "title": "Why Envelope Flaps Have Sweet Glue! \u2709\ufe0f #facts #history #shorts",
+      "views": 34,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 29.41,
+      "comment_rate": 29.41,
+      "engagement": 176.47,
+      "id": "pG4ojYRy-_U"
+    },
+    {
       "title": "Why do you feel cold? #body#biology#senses",
       "views": 34,
       "likes": 1,
@@ -284,16 +284,6 @@
       "comment_rate": 29.41,
       "engagement": 176.47,
       "id": "noHoNdceMzA"
-    },
-    {
-      "title": "Why Metals Rust: It's Chemical Corrosion! \u26d3\ufe0f #science #chemistry #materials",
-      "views": 30,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 33.33,
-      "engagement": 166.67,
-      "id": "iQjJCaW39qo"
     },
     {
       "title": "Does your pillow double in weight? #home#science#facts",
@@ -336,14 +326,24 @@
       "id": "4snaOUwo9S0"
     },
     {
-      "title": "Is a watermelon a berry? #facts#shorts#food",
-      "views": 31,
-      "likes": 0,
+      "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
+      "views": 38,
+      "likes": 1,
       "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 32.26,
-      "engagement": 161.29,
-      "id": "j_DrZpYIDfY"
+      "like_rate": 26.32,
+      "comment_rate": 26.32,
+      "engagement": 157.89,
+      "id": "jLaOwfga1rU"
+    },
+    {
+      "title": "How Much Bacteria Is Living Inside Your Mouth Right Now? \ud83e\udda0 #body #science #biology",
+      "views": 38,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 26.32,
+      "comment_rate": 26.32,
+      "engagement": 157.89,
+      "id": "Go19GMVIYkk"
     }
   ],
   "engagement_bottom_10": [
@@ -386,6 +386,16 @@
       "comment_rate": 0.0,
       "engagement": 4.59,
       "id": "UGZKIYdyTnE"
+    },
+    {
+      "title": "Why Paper Airplane Folds Matter \u2708\ufe0f #facts #science #physics",
+      "views": 47,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "hm9J3CdKe8M"
     },
     {
       "title": "Were woolly mammoths alive when pyramids were built? #facts#history#animals",
@@ -436,17 +446,7 @@
       "comment_rate": 0.0,
       "engagement": 0.0,
       "id": "nUYaEa7AvRc"
-    },
-    {
-      "title": "Can your teeth hear sounds? #facts#body#science",
-      "views": 38,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "Cf00h9oNSBo"
     }
   ],
-  "median_engagement": 71.43
+  "median_engagement": 69.44
 }
