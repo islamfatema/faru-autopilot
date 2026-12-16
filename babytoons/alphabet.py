@@ -22,6 +22,7 @@ gets a module with no LETTERS in it. That fails at publish time, on her
 channel, not here.
 """
 import argparse
+import colorsys
 import math
 import os
 import shutil
@@ -79,8 +80,19 @@ ORDER = [c for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"]
 
 # ------------------------------------------------------------------ drawing
 
-def _ground(s, u, warm=0.0):
-    """A bright meadow, not the dark sensory ground the night videos use."""
+# Six backdrops, not one.
+#
+# The first attempt at pacing cut every 1.2 seconds on paper and changed
+# nothing on screen: ffmpeg's own scene detector found ZERO cuts in the
+# finished file at its normal threshold, 9 at a tenth of it, and only found
+# all fourteen when the threshold was dropped to 0.04. Every shot had the
+# same blue sky and the same green hill, so "a new shot" meant the same
+# picture with the apple moved. Fatema saw the same video because it was
+# the same video.
+#
+# A cut is a different picture. These change the whole frame.
+
+def _meadow(s, u, warm=0.0):
     sky = (int(150 + warm * 40), int(206 + warm * 20), 240)
     s.d.rectangle([0, 0, s.w, s.h], fill=sky)
     for i in range(3):
@@ -91,6 +103,79 @@ def _ground(s, u, warm=0.0):
                          cx + dx + rr, cy + dy + rr * 0.7], fill=(255, 255, 255))
     s.d.ellipse([-s.w * 0.3, s.h * 0.74, s.w * 1.3, s.h * 1.5],
                 fill=(126, 206, 110), outline=INK, width=12)
+
+
+def _sunset(s, u, warm=0.0):
+    for i in range(14):
+        a = i / 13.0
+        col = (int(255 - a * 20), int(170 + a * 60), int(90 + a * 120))
+        s.d.rectangle([0, s.h * a / 1.0 * 0.78 - 2, s.w, s.h * (a + 0.09) * 0.78],
+                      fill=col)
+    s.d.ellipse([s.w * 0.58, s.h * 0.10, s.w * 0.92, s.h * 0.29],
+                fill=(255, 226, 120), outline=INK, width=10)
+    s.d.ellipse([-s.w * 0.3, s.h * 0.74, s.w * 1.3, s.h * 1.5],
+                fill=(214, 128, 86), outline=INK, width=12)
+
+
+def _room(s, u, warm=0.0):
+    s.d.rectangle([0, 0, s.w, s.h], fill=(255, 226, 196))
+    for i in range(7):
+        x = s.w * (i / 6.0)
+        s.d.line([x, 0, x, s.h * 0.72], fill=(240, 202, 166), width=10)
+    s.d.rectangle([0, s.h * 0.72, s.w, s.h], fill=(206, 154, 110),
+                  outline=INK, width=12)
+    s.d.rounded_rectangle([s.w * 0.06, s.h * 0.14, s.w * 0.34, s.h * 0.40],
+                          radius=24, fill=(150, 214, 255), outline=INK, width=12)
+
+
+def _night(s, u, warm=0.0):
+    s.d.rectangle([0, 0, s.w, s.h], fill=(38, 44, 96))
+    rnd = 1
+    for i in range(34):
+        rnd = (rnd * 1103515245 + 12345) & 0x7fffffff
+        x = (rnd % 1000) / 1000.0 * s.w
+        rnd = (rnd * 1103515245 + 12345) & 0x7fffffff
+        y = (rnd % 1000) / 1000.0 * s.h * 0.72
+        rr = 5 + (i % 3) * 4
+        tw = 0.6 + 0.4 * math.sin(u * 7 + i)
+        s.d.ellipse([x - rr * tw, y - rr * tw, x + rr * tw, y + rr * tw],
+                    fill=(255, 250, 220))
+    s.d.ellipse([-s.w * 0.3, s.h * 0.76, s.w * 1.3, s.h * 1.5],
+                fill=(64, 92, 96), outline=INK, width=12)
+
+
+def _water(s, u, warm=0.0):
+    s.d.rectangle([0, 0, s.w, s.h], fill=(74, 182, 226))
+    for i in range(9):
+        y = s.h * (0.08 + i * 0.09) + math.sin(u * 5 + i) * 10
+        s.d.arc([-s.w * 0.1, y - 40, s.w * 1.1, y + 40], 200, 340,
+                fill=(126, 210, 240), width=12)
+    s.d.ellipse([-s.w * 0.3, s.h * 0.80, s.w * 1.3, s.h * 1.5],
+                fill=(238, 214, 150), outline=INK, width=12)
+
+
+def _card(s, u, warm=0.0):
+    """A flat colour card. The strongest cut of the six, because nothing of
+    the previous frame survives it."""
+    # Blue through purple, never yellow. The first version picked its hue
+    # from warm and landed on yellow behind a yellow letter block, which made
+    # the letter - the entire point of the shot - nearly invisible.
+    hue = (0.52 + warm * 0.35) % 1.0
+    r, g, b = colorsys.hsv_to_rgb(hue, 0.62, 0.92)
+    s.d.rectangle([0, 0, s.w, s.h], fill=(int(r * 255), int(g * 255), int(b * 255)))
+    for i in range(7):
+        a = (u * 0.4 + i / 7.0) % 1.0
+        x, y = s.w * a, s.h * (0.12 + 0.11 * i)
+        s.d.ellipse([x - 34, y - 34, x + 34, y + 34], fill=(255, 255, 255, 60),
+                    outline=None)
+
+
+BACKDROPS = [_meadow, _card, _room, _sunset, _water, _night]
+
+
+def _ground(s, u, warm=0.0, shot=0):
+    """The backdrop for this shot. Consecutive shots never share one."""
+    BACKDROPS[shot % len(BACKDROPS)](s, u, warm)
 
 
 def _letter_card(s, ch, cx, cy, size, fill=(255, 214, 64)):
@@ -104,6 +189,16 @@ def _letter_card(s, ch, cx, cy, size, fill=(255, 214, 64)):
     w = s.d.textbbox((0, 0), ch, font=f)
     s.d.text((cx - (w[2] - w[0]) / 2.0 - w[0],
               cy - (w[3] - w[1]) / 2.0 - w[1]), ch, font=f, fill=INK)
+
+
+def _card_size(w, n):
+    """Letter size that fits n cards across with their own width counted.
+
+    Sizing on the gaps alone put APPLE's A and E off both edges: five cards
+    at 185 with a 1.25 gap need 1153 pixels in a 1080 frame, because each end
+    card also sticks out by 0.62 of its own size.
+    """
+    return int(min(190, (w * 0.92) / (1.25 * (n - 1) + 1.30)))
 
 
 def _caption(s, text, y, size=96, fill=CREAM):
@@ -163,14 +258,14 @@ def letter_frames(dirpath, ch, times, start=0):
     # Nothing here is a camera move: each shot is the same elements placed
     # differently, which costs nothing and reads as a cut.
     def scene_letter(s, u):
-        _ground(s, u)
+        _ground(s, u, shot=0)
         drop = (1.0 - min(1.0, u * 3.2)) ** 2 * s.h * 0.5
         size = 400 * (1.0 + 0.06 * math.sin(u * math.pi * 4))
         _letter_card(s, ch, s.w * 0.44, s.h * 0.40 - drop, size)
         _lulu(s, u, "watch")
 
     def scene_letter_close(s, u):
-        _ground(s, u, warm=0.1)
+        _ground(s, u, warm=0.1, shot=1)
         size = 620 * (1.0 + 0.05 * math.sin(u * math.pi * 5))
         _letter_card(s, ch, s.w * 0.5, s.h * 0.40, size)
         # no caption here: a 190pt letter under a 620pt one of the same
@@ -181,7 +276,7 @@ def letter_frames(dirpath, ch, times, start=0):
 
     # 2. "A for Apple" - the letter and the thing, side by side
     def scene_word(s, u):
-        _ground(s, u, warm=0.2)
+        _ground(s, u, warm=0.2, shot=2)
         _letter_card(s, ch, s.w * 0.26, s.h * 0.40, 300)
         pop = min(1.0, u * 3.0)
         r = 190 * (0.2 + 0.8 * pop) * (1.0 + 0.08 * math.sin(u * math.pi * 6))
@@ -189,7 +284,7 @@ def letter_frames(dirpath, ch, times, start=0):
         _caption(s, "%s for %s" % (ch, word.title()), s.h * 0.60, 104)
         _lulu(s, u, "talk")
     def scene_word_close(s, u):
-        _ground(s, u, warm=0.25)
+        _ground(s, u, warm=0.25, shot=3)
         r = 330 * (1.0 + 0.05 * math.sin(u * math.pi * 5))
         obj(s.d, s.w * 0.5, s.h * 0.36, r, u * times["word"])
         _caption(s, word.title(), s.h * 0.64, 150)
@@ -202,13 +297,13 @@ def letter_frames(dirpath, ch, times, start=0):
     per = times["spell"] / float(len(spell))
     for k in range(len(spell)):
         def scene_spell(s, u, k=k):
-            _ground(s, u)
+            _ground(s, u, shot=4 + k)
             obj(s.d, s.w * 0.5, s.h * 0.20, 120, u)
             # Centre what is on screen, not where the finished word will
             # sit. Laying the letters out at their final positions left
             # "F I" of FISH drifting against the left edge with empty space
             # beside it, which on a baby's screen reads as a mistake.
-            size = int(min(190, (s.w * 0.86) / max(1, len(spell))))
+            size = _card_size(s.w, len(spell))
             gap = size * 1.25
             shown = k + 1
             x0 = s.w * 0.5 - gap * (shown - 1) / 2.0
@@ -225,10 +320,9 @@ def letter_frames(dirpath, ch, times, start=0):
 
     # 4. the whole word
     def scene_full(s, u):
-        _ground(s, u, warm=0.3)
+        _ground(s, u, warm=0.3, shot=5)
         obj(s.d, s.w * 0.5, s.h * 0.22, 150 * (1 + 0.05 * math.sin(u * 8)), u)
-        span = min(len(spell), 7)
-        size = int(min(190, (s.w * 0.86) / span))
+        size = _card_size(s.w, len(spell))
         gap = size * 1.25
         x0 = s.w * 0.5 - gap * (len(spell) - 1) / 2.0
         for j, c in enumerate(spell):
@@ -240,7 +334,7 @@ def letter_frames(dirpath, ch, times, start=0):
 
     # 5. the line, with a gag where the letter has one
     def scene_fun(s, u):
-        _ground(s, u, warm=0.15)
+        _ground(s, u, warm=0.15, shot=6)
         obj(s.d, s.w * 0.62, s.h * 0.33, 200, u * times["fun"])
         if ch == "A":
             # her line, made literal: the doctor arrives, sees the apple, and
@@ -274,7 +368,7 @@ def letter_frames(dirpath, ch, times, start=0):
     half_w = (len(words) + 1) // 2
 
     def fun_wide(s, u, leaving=False):
-        _ground(s, u, warm=0.15)
+        _ground(s, u, warm=0.15, shot=6)
         obj(s.d, s.w * 0.62, s.h * 0.33, 200, u * times["fun"])
         if ch == "A":
             if leaving:
@@ -288,7 +382,7 @@ def letter_frames(dirpath, ch, times, start=0):
         _lulu(s, u, "talk")
 
     def fun_close(s, u):
-        _ground(s, u, warm=0.2)
+        _ground(s, u, warm=0.2, shot=7)
         obj(s.d, s.w * 0.63, s.h * 0.40, 330 * (1 + 0.04 * math.sin(u * 7)),
             u * times["fun"])
         if ch == "A":
@@ -305,7 +399,7 @@ def letter_frames(dirpath, ch, times, start=0):
 
     # 6. the cheer
     def scene_cheer(s, u):
-        _ground(s, u, warm=0.4)
+        _ground(s, u, warm=0.4, shot=8)
         obj(s.d, s.w * 0.44, s.h * 0.38, 210, u)
         _letter_card(s, ch, s.w * 0.18, s.h * 0.20, 190)
         L.confetti(s, u)
