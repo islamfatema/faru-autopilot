@@ -1,32 +1,32 @@
 {
  "channel": "FaRu Fact",
  "key": "fun",
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "subscribers": 45,
  "last_7": {
   "gained": 0,
-  "lost": 1,
-  "net": -1,
-  "views": 978,
-  "watch_hours": 0.9
+  "lost": 0,
+  "net": 0,
+  "views": 1757,
+  "watch_hours": 1.5
  },
  "last_28": {
-  "gained": 17,
-  "lost": 5,
-  "net": 12,
-  "views": 17812,
-  "watch_hours": 24.2
+  "gained": 15,
+  "lost": 4,
+  "net": 11,
+  "views": 17947,
+  "watch_hours": 23.9
  },
  "monetisation": {
   "subscribers": 45,
   "subscriber_gap": 955,
   "watch_hours_365": 12.1,
   "watch_hour_gap": 3987.9,
-  "shorts_views_90": 26647,
-  "shorts_view_gap": 9973353,
-  "days_to_1000_subs_at_this_rate": 2228,
-  "days_to_4000_hours_at_this_rate": 65683,
-  "longform_hours_28d": 1.7
+  "shorts_views_90": 27168,
+  "shorts_view_gap": 9972832,
+  "days_to_1000_subs_at_this_rate": 2431,
+  "days_to_4000_hours_at_this_rate": 74441,
+  "longform_hours_28d": 1.5
  },
  "best_converters": [
   {
@@ -48,16 +48,6 @@
    "net": 1,
    "per_1k": 11.49,
    "avg_pct": 61.7
-  },
-  {
-   "id": "NKWpo3sG4EQ",
-   "title": "How Long Can You Survive Without Sleep? 😴 #body #science #survival",
-   "views": 247,
-   "gained": 2,
-   "lost": 0,
-   "net": 2,
-   "per_1k": 8.1,
-   "avg_pct": 61.03000000000001
   },
   {
    "id": "92e6sW8-Jg4",
@@ -108,6 +98,16 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 43.37
+  },
+  {
+   "id": "k8-MFKTuStE",
+   "title": "Rubik's Cubes Have 43 Quintillion Combinations 🧩 #facts #math #puzzle",
+   "views": 924,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 56.60000000000001
   }
  ],
  "subscriber_losing_videos": [],
@@ -153,6 +153,16 @@
    "avg_pct": 57.830000000000005
   },
   {
+   "id": "UAcs9fi4O1Y",
+   "title": "Why Golf Flags Have a Wavy Part! ⛳ #facts #sports #design",
+   "views": 763,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 42.72
+  },
+  {
    "id": "_xn2bQK9Tzw",
    "title": "Were the pyramids built in a desert? #facts#history#ancient",
    "views": 367,
@@ -181,16 +191,6 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 41.83
-  },
-  {
-   "id": "UAcs9fi4O1Y",
-   "title": "Why Golf Flags Have a Wavy Part! ⛳ #facts #sports #design",
-   "views": 226,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 44.63
   }
  ]
 }

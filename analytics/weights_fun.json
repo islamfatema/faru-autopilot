@@ -1,23 +1,27 @@
 {
  "key": "fun",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
-  "digestion"
+  "digestion",
+  "astronomy",
+  "eyes"
  ],
  "avoid_tags": [
   "diet",
-  "cooking",
-  "engineering"
+  "cooking"
  ],
  "prefer_title_shapes": [
   "correction"
  ],
- "prefer_length": [],
+ "prefer_length": [
+  "21-35s"
+ ],
  "prefer_hours_utc": [
+  "08",
   "11",
   "21"
  ],
- "recovery_mode": true,
- "biggest_problem": "WEAK_HOOK"
+ "recovery_mode": false,
+ "biggest_problem": "WEAK_SUBSCRIBE"
 }
