@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-16T16:38:21.846869+00:00",
+  "generated": "2026-12-17T12:15:42.348151+00:00",
   "subscribers": "45",
-  "total_views": "43397",
+  "total_views": "43452",
   "videos_analysed": 399,
-  "median_views_per_day": 1.55,
+  "median_views_per_day": 1.49,
   "top_10": [
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 974,
-      "vpd": 651.14,
+      "views": 971,
+      "vpd": 419.89,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 908,
-      "vpd": 262.55,
+      "vpd": 212.19,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
-      "title": "Why Paper Airplane Folds Matter \u2708\ufe0f #facts #science #physics",
-      "views": 47,
-      "vpd": 94.0,
+      "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
+      "views": 96,
+      "vpd": 192.0,
       "verdict": "TOO_NEW",
-      "id": "hm9J3CdKe8M"
-    },
-    {
-      "title": "Why Coins Have Heads & Tails! \ud83e\ude99 #facts #history #money",
-      "views": 206,
-      "vpd": 87.97,
-      "verdict": "WINNER",
-      "id": "91yZ1SlDrW8"
+      "id": "D1xa3PEUqKc"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 75.53,
+      "vpd": 70.8,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
+      "title": "Why Sharks Cannot Swim Backward \ud83e\udd88 #facts #animals #ocean",
+      "views": 35,
+      "vpd": 70.0,
+      "verdict": "TOO_NEW",
+      "id": "IBrzw4YDbKY"
+    },
+    {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 75.06,
+      "vpd": 69.98,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
+      "title": "Why Coins Have Heads & Tails! \ud83e\ude99 #facts #history #money",
+      "views": 209,
+      "vpd": 66.17,
+      "verdict": "WINNER",
+      "id": "91yZ1SlDrW8"
+    },
+    {
+      "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
+      "views": 32,
+      "vpd": 64.0,
+      "verdict": "TOO_NEW",
+      "id": "9_uHlNNQ-tI"
+    },
+    {
+      "title": "Why Soda Bottle Caps Have Rubber Liners! \ud83e\udd64 #facts #science #shorts",
+      "views": 29,
+      "vpd": 58.0,
+      "verdict": "TOO_NEW",
+      "id": "QSXg5odpRlU"
+    },
+    {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 55.92,
+      "vpd": 52.91,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
-    },
-    {
-      "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
-      "views": 845,
-      "vpd": 54.77,
-      "verdict": "WINNER",
-      "id": "nbYhHUecJik"
-    },
-    {
-      "title": "Why Helicopters Have Tail Rotors \ud83d\ude81 #facts #aviation #physics",
-      "views": 117,
-      "vpd": 45.07,
-      "verdict": "WINNER",
-      "id": "cBKRCJWwnOA"
-    },
-    {
-      "title": "Your Tongue Doesn't Clean Your Teeth! \ud83e\uddb7 #body #health #facts",
-      "views": 450,
-      "vpd": 42.62,
-      "verdict": "WINNER",
-      "id": "odiAddAeWEY"
     }
   ],
   "bottom_5": [
@@ -122,16 +122,16 @@
       "rate": 1.0
     },
     {
-      "tag": "design",
-      "wins": 11,
-      "seen": 12,
-      "rate": 0.92
-    },
-    {
       "tag": "earth",
       "wins": 6,
       "seen": 7,
       "rate": 0.86
+    },
+    {
+      "tag": "paper",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
     },
     {
       "tag": "mouth",
@@ -147,9 +147,15 @@
     },
     {
       "tag": "hygiene",
-      "wins": 11,
-      "seen": 15,
-      "rate": 0.73
+      "wins": 10,
+      "seen": 14,
+      "rate": 0.71
+    },
+    {
+      "tag": "aviation",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
     },
     {
       "tag": "geography",
@@ -158,25 +164,13 @@
       "rate": 0.67
     },
     {
-      "tag": "hair",
+      "tag": "myth",
       "wins": 4,
       "seen": 6,
       "rate": 0.67
     },
     {
-      "tag": "culture",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "clouds",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "color",
+      "tag": "aerodynamics",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -186,13 +180,19 @@
       "wins": 2,
       "seen": 3,
       "rate": 0.67
+    },
+    {
+      "tag": "hydration",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 131,
-    "AVERAGE": 120,
-    "UNDERPERFORMER": 142,
-    "TOO_NEW": 6
+    "WINNER": 127,
+    "AVERAGE": 125,
+    "UNDERPERFORMER": 137,
+    "TOO_NEW": 10
   },
   "engagement_top_15": [
     {
@@ -389,13 +389,23 @@
     },
     {
       "title": "Why Paper Airplane Folds Matter \u2708\ufe0f #facts #science #physics",
-      "views": 47,
+      "views": 48,
       "likes": 0,
       "comments": 0,
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "engagement": 0.0,
       "id": "hm9J3CdKe8M"
+    },
+    {
+      "title": "Why Most Pencils Are Painted Yellow \u270f\ufe0f #facts #history #school",
+      "views": 33,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "abGoI2P-x8U"
     },
     {
       "title": "Were woolly mammoths alive when pyramids were built? #facts#history#animals",
@@ -436,17 +446,7 @@
       "comment_rate": 0.0,
       "engagement": 0.0,
       "id": "5CNq1i2m_VA"
-    },
-    {
-      "title": "Is glass a slow moving liquid? #facts#shorts#didyouknow",
-      "views": 41,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "nUYaEa7AvRc"
     }
   ],
-  "median_engagement": 69.44
+  "median_engagement": 70.42
 }
