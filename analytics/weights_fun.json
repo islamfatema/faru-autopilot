@@ -1,16 +1,13 @@
 {
  "key": "fun",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
   "digestion",
-  "astronomy",
+  "ancient",
   "eyes"
  ],
- "avoid_tags": [
-  "diet",
-  "cooking"
- ],
+ "avoid_tags": [],
  "prefer_title_shapes": [
   "correction"
  ],
@@ -18,7 +15,6 @@
   "21-35s"
  ],
  "prefer_hours_utc": [
-  "08",
   "11",
   "21"
  ],
