@@ -1,12 +1,12 @@
 # What the numbers say about Rise With Fate
 
-Measured on 2026-12-17 from 164 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
+Measured on 2026-12-18 from 162 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
 
-    median views per Short      57.0
-    median percent viewed       55.650000000000006
-    median subscribers per 1k   1.59
-    median comments per 1k      16.09
-    median shares per 1k        0.94
+    median views per Short      59.0
+    median percent viewed       55.8
+    median subscribers per 1k   1.61
+    median comments per 1k      16.29
+    median shares per 1k        0.95
 
 ## The one thing to fix now: weak hook
 
@@ -18,18 +18,18 @@ This channel's own numbers prefer **<=20s** Shorts. Write the next batch to that
 
 ## More of this - it is beating the channel median
 
-- hour_utc **11** (4 videos): views 175.5 vs 57.0 median, subs/1k 4.22 vs 1.59
-- tag **comfort** (3 videos): views 105 vs 57.0 median
-- tag **biology** (7 videos): views 104 vs 57.0 median
-- tag **emotions** (7 videos): views 85 vs 57.0 median
-- title **question** (55 videos): views 85 vs 57.0 median
-- hour_utc **20** (5 videos): views 81 vs 57.0 median
-- tag **habits** (33 videos): views 81 vs 57.0 median
-- tag **growth** (91 videos): views 80 vs 57.0 median
+- hour_utc **11** (4 videos): views 175.5 vs 59.0 median, subs/1k 4.22 vs 1.61
+- tag **connection** (15 videos): views 150 vs 59.0 median
+- tag **comfort** (3 videos): views 105 vs 59.0 median
+- tag **biology** (7 videos): views 104 vs 59.0 median
+- tag **emotions** (7 videos): views 85 vs 59.0 median
+- title **question** (55 videos): views 85 vs 59.0 median
+- tag **habits** (32 videos): views 84.0 vs 59.0 median
+- hour_utc **20** (5 videos): views 81 vs 59.0 median
 
 ## Stop making this - it has already been tested and lost
 
-- title **comparison** (3 videos): views 32 vs 57.0 median, 3 of 3 diagnosed as failures
+- title **comparison** (3 videos): views 32 vs 59.0 median, 3 of 3 diagnosed as failures
 
 ## RECOVERY MODE
 
