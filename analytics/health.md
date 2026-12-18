@@ -1,33 +1,33 @@
 # Is anything silently dead?
 
-Checked 2026-12-17. A green workflow run only means the script exited zero. These are the numbers that go quiet instead of loud.
+Checked 2026-12-18. A green workflow run only means the script exited zero. These are the numbers that go quiet instead of loud.
 
 ## History
 
-    data written           2026-12-16 (1 days ago)
-    last upload            2026-12-16 (1 days ago)
-    documentary topics     77 left of 133, 7 a week -> 11.0 weeks
+    data written           2026-12-17 (1 days ago)
+    last upload            2026-12-17 (1 days ago)
+    documentary topics     76 left of 133, 7 a week -> 10.9 weeks
     shorts a day           10
-    subscribe test         408 videos assigned
-    last 7 days            4463 views, 33 likes, 41 comments
+    subscribe test         418 videos assigned
+    last 7 days            2737 views, 13 likes, 39 comments
 
 ## Rise
 
-    data written           2026-12-16 (1 days ago)
-    last upload            2026-12-16 (1 days ago)
+    data written           2026-12-17 (1 days ago)
+    last upload            2026-12-17 (1 days ago)
     documentary topics     112 left of 159, 4 a week -> 28.0 weeks
     shorts a day           10
-    subscribe test         296 videos assigned
-    last 7 days            643 views, 7 likes, 20 comments
+    subscribe test         306 videos assigned
+    last 7 days            867 views, 11 likes, 23 comments
 
 ## FaRu Fact
 
-    data written           2026-12-16 (1 days ago)
-    last upload            2026-12-16 (1 days ago)
-    documentary topics     64 left of 108, 4 a week -> 16.0 weeks
+    data written           2026-12-17 (1 days ago)
+    last upload            2026-12-17 (1 days ago)
+    documentary topics     67 left of 111, 4 a week -> 16.8 weeks
     shorts a day           10
-    subscribe test         350 videos assigned
-    last 7 days            1620 views, 11 likes, 37 comments
+    subscribe test         360 videos assigned
+    last 7 days            2893 views, 17 likes, 39 comments
 
 ## Publishable scripts left, after the gate
 

@@ -1,38 +1,38 @@
-# The week to 2026-12-17
+# The week to 2026-12-18
 
 Every number here is read from the YouTube Analytics API. Nothing is estimated.
 
 ## The target: 100 new subscribers a week, per channel
 
     channel        subs this week subs per 1k   views needed
-    History Tha     157         1        0.64        156,720
-    Rise With F     193         1        1.44         69,387
-    FaRu Fact        45         0        0.79        126,333
+    History Tha     157         1        0.65        154,379
+    Rise With F     193         0        1.42         70,480
+    FaRu Fact        45         0        0.73        137,142
 
-    all three need about 352,440 views a week; they made 4,781.
-    That is 74 times away.
+    all three need about 362,001 views a week; they made 5,922.
+    That is 61 times away.
 
 | channel | subs | published this week | views on them | watch hours |
 |---|---|---|---|---|
-| History That Explains the World | 157 | 67 | 2691 | 3.0 |
-| Rise With Fate | 193 | 60 | 506 | 0.3 |
-| FaRu Fact | 45 | 60 | 1584 | 1.1 |
+| History That Explains the World | 157 | 68 | 2320 | 2.5 |
+| Rise With Fate | 193 | 61 | 796 | 0.4 |
+| FaRu Fact | 45 | 61 | 2806 | 1.9 |
 
 ## History That Explains the World
 
     CURRENT SUBSCRIBERS            157
-    GAINED - LAST 7 DAYS           2
-    LOST   - LAST 7 DAYS           1
+    GAINED - LAST 7 DAYS           1
+    LOST   - LAST 7 DAYS           0
     NET    - LAST 7 DAYS           +1
     GAINED - LAST 28 DAYS          19
     LOST   - LAST 28 DAYS          2
     NET    - LAST 28 DAYS          +17
     subscribers             157 / 1,000        gap 843
     subscribers           157 / 500        gap 343
-    watch hours          24.0 / 3000       gap 2976.0   long-form only
-    watch hours (365d)       24.0 / 4,000      gap 3976.0   long-form only
-    Shorts views (90d)        39638 / 10,000,000  gap 9960362
-    at the last 28 days' rate: 1388 days to 1,000 subscribers, 31808 days to 4,000 hours
+    watch hours          24.2 / 3000       gap 2975.8   long-form only
+    watch hours (365d)       24.2 / 4,000      gap 3975.8   long-form only
+    Shorts views (90d)        39286 / 10,000,000  gap 9960714
+    at the last 28 days' rate: 1388 days to 1,000 subscribers, 30923 days to 4,000 hours
 
     best    1094 views   11s watched  Why Firefighters Wear Red Helmets and Coats 🚒
     worst      0 views    0s watched  Why Books Have Dust Jackets 📚
@@ -40,9 +40,9 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
 ## Rise With Fate
 
     CURRENT SUBSCRIBERS            193
-    GAINED - LAST 7 DAYS           1
+    GAINED - LAST 7 DAYS           0
     LOST   - LAST 7 DAYS           0
-    NET    - LAST 7 DAYS           +1
+    NET    - LAST 7 DAYS           +0
     GAINED - LAST 28 DAYS          18
     LOST   - LAST 28 DAYS          5
     NET    - LAST 28 DAYS          +13
@@ -50,10 +50,10 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     subscribers           193 / 500        gap 307
     watch hours           4.3 / 3000       gap 2995.7   long-form only
     watch hours (365d)        4.3 / 4,000      gap 3995.7   long-form only
-    Shorts views (90d)        19868 / 10,000,000  gap 9980132
+    Shorts views (90d)        20819 / 10,000,000  gap 9979181
     at the last 28 days' rate: 1738 days to 1,000 subscribers, 111880 days to 4,000 hours
 
-    best     191 views   10s watched  Your Goal Is Not The Hardest Part 🎯
+    best     329 views    8s watched  Design Your Own Future Blueprint 🗺️
     worst      0 views    0s watched  Polish Your Inner Edge ✨
 
 ## FaRu Fact
@@ -62,15 +62,15 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     GAINED - LAST 7 DAYS           0
     LOST   - LAST 7 DAYS           0
     NET    - LAST 7 DAYS           +0
-    GAINED - LAST 28 DAYS          15
+    GAINED - LAST 28 DAYS          14
     LOST   - LAST 28 DAYS          4
-    NET    - LAST 28 DAYS          +11
+    NET    - LAST 28 DAYS          +10
     subscribers              45 / 1,000        gap 955
     subscribers            45 / 500        gap 455
     watch hours          12.1 / 3000       gap 2987.9   long-form only
     watch hours (365d)       12.1 / 4,000      gap 3987.9   long-form only
-    Shorts views (90d)        27168 / 10,000,000  gap 9972832
-    at the last 28 days' rate: 2431 days to 1,000 subscribers, 74441 days to 4,000 hours
+    Shorts views (90d)        27097 / 10,000,000  gap 9972903
+    at the last 28 days' rate: 2674 days to 1,000 subscribers, 74441 days to 4,000 hours
 
-    best     763 views    9s watched  Why Golf Flags Have a Wavy Part! ⛳
-    worst      0 views    0s watched  Why Vinegar Can Destroy Real Pearls 🦪
+    best     909 views   11s watched  Why Golf Flags Have a Wavy Part! ⛳
+    worst      0 views    0s watched  Why Movie Screens Have Millions of Tiny Holes 🎬
