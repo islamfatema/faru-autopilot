@@ -1,23 +1,23 @@
 {
  "key": "fun",
  "channel": "FaRu Fact",
- "updated": "2026-12-17",
- "judged_videos": 142,
+ "updated": "2026-12-18",
+ "judged_videos": 144,
  "overall": {
-  "n": 142,
+  "n": 144,
   "wins": 51,
-  "losses": 64,
-  "views": 54.5,
-  "subs_per_1k": 0.79,
-  "comments_per_1k": 19.49,
+  "losses": 65,
+  "views": 53.5,
+  "subs_per_1k": 0.73,
+  "comments_per_1k": 19.81,
   "shares_per_1k": 0.03,
   "avg_pct": 45.650000000000006
  },
  "biggest_problem": "WEAK_SUBSCRIBE",
  "problem_counts": {
   "WEAK_SUBSCRIBE": 33,
-  "WEAK_HOOK": 28,
-  "NO_DISTRIBUTION": 3
+  "WEAK_HOOK": 30,
+  "NO_DISTRIBUTION": 2
  },
  "recovery_mode": false,
  "prefer": [
@@ -27,7 +27,7 @@
    "n": 3,
    "views": 158,
    "subs_per_1k": 0.0,
-   "why": "views 158 vs 54.5 median"
+   "why": "views 158 vs 53.5 median"
   },
   {
    "kind": "tag",
@@ -35,7 +35,15 @@
    "n": 6,
    "views": 134.5,
    "subs_per_1k": 0.0,
-   "why": "views 134.5 vs 54.5 median"
+   "why": "views 134.5 vs 53.5 median"
+  },
+  {
+   "kind": "hour_utc",
+   "value": "08",
+   "n": 11,
+   "views": 125,
+   "subs_per_1k": 0.53,
+   "why": "views 125 vs 53.5 median"
   },
   {
    "kind": "hour_utc",
@@ -43,7 +51,7 @@
    "n": 4,
    "views": 110.0,
    "subs_per_1k": 0.0,
-   "why": "views 110.0 vs 54.5 median"
+   "why": "views 110.0 vs 53.5 median"
   },
   {
    "kind": "hour_utc",
@@ -51,15 +59,15 @@
    "n": 4,
    "views": 106.0,
    "subs_per_1k": 0.0,
-   "why": "views 106.0 vs 54.5 median"
+   "why": "views 106.0 vs 53.5 median"
   },
   {
    "kind": "length",
    "value": "21-35s",
-   "n": 77,
-   "views": 73,
-   "subs_per_1k": 0.35,
-   "why": "views 73 vs 54.5 median"
+   "n": 79,
+   "views": 72,
+   "subs_per_1k": 0.26,
+   "why": "views 72 vs 53.5 median"
   },
   {
    "kind": "title",
@@ -67,7 +75,7 @@
    "n": 21,
    "views": 71,
    "subs_per_1k": 2.54,
-   "why": "views 71 vs 54.5 median, subs/1k 2.54 vs 0.79"
+   "why": "views 71 vs 53.5 median, subs/1k 2.54 vs 0.73"
   },
   {
    "kind": "tag",
@@ -75,18 +83,18 @@
    "n": 6,
    "views": 67.0,
    "subs_per_1k": 1.92,
-   "why": "views 67.0 vs 54.5 median, subs/1k 1.92 vs 0.79"
+   "why": "views 67.0 vs 53.5 median, subs/1k 1.92 vs 0.73"
   }
  ],
  "avoid": [],
  "evidence": {
   "format:bank": {
-   "n": 142,
+   "n": 144,
    "wins": 51,
-   "losses": 64,
-   "views": 54.5,
-   "subs_per_1k": 0.79,
-   "comments_per_1k": 19.49,
+   "losses": 65,
+   "views": 53.5,
+   "subs_per_1k": 0.73,
+   "comments_per_1k": 19.81,
    "shares_per_1k": 0.03,
    "avg_pct": 45.650000000000006
   },
@@ -101,14 +109,14 @@
    "avg_pct": 48.1
   },
   "hour_utc:01": {
-   "n": 19,
-   "wins": 6,
-   "losses": 9,
-   "views": 51,
-   "subs_per_1k": 0.51,
-   "comments_per_1k": 19.24,
+   "n": 18,
+   "wins": 4,
+   "losses": 10,
+   "views": 47.0,
+   "subs_per_1k": 0.19,
+   "comments_per_1k": 19.89,
    "shares_per_1k": 0.0,
-   "avg_pct": 42.6
+   "avg_pct": 41.7
   },
   "hour_utc:02": {
    "n": 14,
@@ -131,22 +139,22 @@
    "avg_pct": 41.8
   },
   "hour_utc:04": {
-   "n": 15,
-   "wins": 4,
-   "losses": 8,
+   "n": 17,
+   "wins": 5,
+   "losses": 9,
    "views": 44,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 21.1,
+   "comments_per_1k": 21.82,
    "shares_per_1k": 0.0,
-   "avg_pct": 51.1
+   "avg_pct": 49.3
   },
   "hour_utc:05": {
    "n": 8,
    "wins": 2,
-   "losses": 4,
+   "losses": 3,
    "views": 66.5,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 16.61,
+   "comments_per_1k": 16.45,
    "shares_per_1k": 0.0,
    "avg_pct": 41.1
   },
@@ -154,21 +162,21 @@
    "n": 6,
    "wins": 4,
    "losses": 2,
-   "views": 63.0,
+   "views": 62.5,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 15.2,
+   "comments_per_1k": 14.75,
    "shares_per_1k": 0.0,
    "avg_pct": 55.55
   },
   "hour_utc:08": {
-   "n": 10,
-   "wins": 5,
+   "n": 11,
+   "wins": 6,
    "losses": 5,
-   "views": 165.5,
-   "subs_per_1k": 0.59,
-   "comments_per_1k": 8.53,
-   "shares_per_1k": 0.48,
-   "avg_pct": 43.25
+   "views": 125,
+   "subs_per_1k": 0.53,
+   "comments_per_1k": 10.11,
+   "shares_per_1k": 0.43,
+   "avg_pct": 47.5
   },
   "hour_utc:09": {
    "n": 12,
@@ -178,7 +186,7 @@
    "subs_per_1k": 1.94,
    "comments_per_1k": 23.26,
    "shares_per_1k": 0.0,
-   "avg_pct": 51.15
+   "avg_pct": 51.7
   },
   "hour_utc:11": {
    "n": 4,
@@ -221,42 +229,42 @@
    "avg_pct": 37.900000000000006
   },
   "length:21-35s": {
-   "n": 77,
+   "n": 79,
    "wins": 28,
    "losses": 37,
-   "views": 73,
-   "subs_per_1k": 0.35,
-   "comments_per_1k": 15.68,
+   "views": 72,
+   "subs_per_1k": 0.26,
+   "comments_per_1k": 16.1,
    "shares_per_1k": 0.0,
    "avg_pct": 48.2
   },
   "length:36-60s": {
-   "n": 47,
+   "n": 48,
    "wins": 15,
-   "losses": 23,
-   "views": 43,
-   "subs_per_1k": 1.81,
-   "comments_per_1k": 23.66,
+   "losses": 24,
+   "views": 43.0,
+   "subs_per_1k": 1.77,
+   "comments_per_1k": 24.18,
    "shares_per_1k": 0.1,
-   "avg_pct": 36.9
+   "avg_pct": 36.15
   },
   "length:<=20s": {
-   "n": 18,
+   "n": 17,
    "wins": 8,
    "losses": 4,
-   "views": 40.0,
+   "views": 44,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 24.94,
+   "comments_per_1k": 24.68,
    "shares_per_1k": 0.0,
-   "avg_pct": 52.35
+   "avg_pct": 51.2
   },
   "tag:amazingfacts": {
-   "n": 138,
+   "n": 140,
    "wins": 49,
-   "losses": 64,
-   "views": 58.5,
-   "subs_per_1k": 0.81,
-   "comments_per_1k": 19.28,
+   "losses": 65,
+   "views": 56.5,
+   "subs_per_1k": 0.76,
+   "comments_per_1k": 19.6,
    "shares_per_1k": 0.03,
    "avg_pct": 45.2
   },
@@ -266,7 +274,7 @@
    "losses": 5,
    "views": 62.0,
    "subs_per_1k": 0.14,
-   "comments_per_1k": 16.95,
+   "comments_per_1k": 16.86,
    "shares_per_1k": 0.3,
    "avg_pct": 36.15
   },
@@ -281,14 +289,14 @@
    "avg_pct": 44.65
   },
   "tag:animals": {
-   "n": 9,
+   "n": 10,
    "wins": 3,
    "losses": 4,
-   "views": 63,
+   "views": 61.5,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 18.76,
+   "comments_per_1k": 21.89,
    "shares_per_1k": 0.0,
-   "avg_pct": 39.6
+   "avg_pct": 43.35
   },
   "tag:astronomy": {
    "n": 4,
@@ -304,41 +312,41 @@
    "n": 3,
    "wins": 1,
    "losses": 2,
-   "views": 92,
+   "views": 117,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 8.52,
+   "comments_per_1k": 7.75,
    "shares_per_1k": 0.0,
    "avg_pct": 43.4
   },
   "tag:bacteria": {
-   "n": 3,
+   "n": 4,
    "wins": 0,
-   "losses": 3,
-   "views": 81,
+   "losses": 4,
+   "views": 54.0,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 18.9,
+   "comments_per_1k": 26.67,
    "shares_per_1k": 0.0,
-   "avg_pct": 33.6
+   "avg_pct": 22.4
   },
   "tag:biology": {
-   "n": 61,
-   "wins": 24,
-   "losses": 25,
-   "views": 65,
-   "subs_per_1k": 0.71,
-   "comments_per_1k": 17.41,
+   "n": 60,
+   "wins": 22,
+   "losses": 26,
+   "views": 62.5,
+   "subs_per_1k": 0.62,
+   "comments_per_1k": 17.84,
    "shares_per_1k": 0.08,
-   "avg_pct": 43.2
+   "avg_pct": 43.1
   },
   "tag:body": {
-   "n": 47,
-   "wins": 17,
-   "losses": 20,
+   "n": 45,
+   "wins": 15,
+   "losses": 21,
    "views": 65,
-   "subs_per_1k": 0.92,
-   "comments_per_1k": 16.75,
+   "subs_per_1k": 0.82,
+   "comments_per_1k": 16.62,
    "shares_per_1k": 0.0,
-   "avg_pct": 46.6
+   "avg_pct": 44.5
   },
   "tag:brain": {
    "n": 11,
@@ -346,9 +354,9 @@
    "losses": 4,
    "views": 38,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 28.38,
+   "comments_per_1k": 28.6,
    "shares_per_1k": 0.0,
-   "avg_pct": 37.4
+   "avg_pct": 36.9
   },
   "tag:cars": {
    "n": 3,
@@ -361,34 +369,34 @@
    "avg_pct": 58.5
   },
   "tag:chemistry": {
-   "n": 9,
-   "wins": 3,
-   "losses": 5,
-   "views": 38,
+   "n": 10,
+   "wins": 4,
+   "losses": 4,
+   "views": 43.5,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 26.19,
+   "comments_per_1k": 23.22,
    "shares_per_1k": 0.0,
-   "avg_pct": 45.7
+   "avg_pct": 44.3
   },
   "tag:cleaning": {
-   "n": 5,
+   "n": 6,
    "wins": 3,
-   "losses": 2,
-   "views": 50,
+   "losses": 3,
+   "views": 47.0,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 22.09,
+   "comments_per_1k": 26.74,
    "shares_per_1k": 0.0,
-   "avg_pct": 66.0
+   "avg_pct": 59.75
   },
   "tag:cooking": {
-   "n": 6,
-   "wins": 1,
+   "n": 7,
+   "wins": 2,
    "losses": 2,
-   "views": 33.0,
+   "views": 37,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 30.44,
+   "comments_per_1k": 29.76,
    "shares_per_1k": 0.0,
-   "avg_pct": 40.65
+   "avg_pct": 42.9
   },
   "tag:design": {
    "n": 6,
@@ -396,17 +404,17 @@
    "losses": 1,
    "views": 37.5,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 20.96,
+   "comments_per_1k": 21.51,
    "shares_per_1k": 0.0,
    "avg_pct": 43.75
   },
   "tag:didyouknow": {
-   "n": 141,
+   "n": 143,
    "wins": 50,
-   "losses": 64,
-   "views": 54,
-   "subs_per_1k": 0.79,
-   "comments_per_1k": 19.6,
+   "losses": 65,
+   "views": 53,
+   "subs_per_1k": 0.74,
+   "comments_per_1k": 19.91,
    "shares_per_1k": 0.03,
    "avg_pct": 45.6
   },
@@ -446,9 +454,9 @@
    "losses": 4,
    "views": 49.0,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 21.02,
+   "comments_per_1k": 20.89,
    "shares_per_1k": 0.0,
-   "avg_pct": 48.95
+   "avg_pct": 48.55
   },
   "tag:environment": {
    "n": 4,
@@ -461,14 +469,14 @@
    "avg_pct": 48.55
   },
   "tag:everyday": {
-   "n": 4,
+   "n": 5,
    "wins": 0,
-   "losses": 2,
-   "views": 56.5,
+   "losses": 3,
+   "views": 36,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 22.0,
+   "comments_per_1k": 27.6,
    "shares_per_1k": 0.0,
-   "avg_pct": 43.900000000000006
+   "avg_pct": 43.2
   },
   "tag:evolution": {
    "n": 4,
@@ -491,14 +499,14 @@
    "avg_pct": 44.8
   },
   "tag:facts": {
-   "n": 124,
+   "n": 125,
    "wins": 43,
    "losses": 57,
-   "views": 48.5,
-   "subs_per_1k": 0.9,
-   "comments_per_1k": 20.22,
+   "views": 47,
+   "subs_per_1k": 0.85,
+   "comments_per_1k": 20.34,
    "shares_per_1k": 0.04,
-   "avg_pct": 45.2
+   "avg_pct": 44.8
   },
   "tag:food": {
    "n": 13,
@@ -506,49 +514,49 @@
    "losses": 4,
    "views": 43,
    "subs_per_1k": 0.0,
-   "comments_per_1k": 23.19,
+   "comments_per_1k": 25.16,
    "shares_per_1k": 0.0,
    "avg_pct": 44.0
   },
   "tag:funfacts": {
-   "n": 68,
-   "wins": 19,
-   "losses": 38,
-   "views": 44.5,
-   "subs_per_1k": 1.31,
-   "comments_per_1k": 21.88,
+   "n": 69,
+   "wins": 20,
+   "losses": 37,
+   "views": 44,
+   "subs_per_1k": 1.2,
+   "comments_per_1k": 21.33,
    "shares_per_1k": 0.07,
-   "avg_pct": 43.9
+   "avg_pct": 44.0
   },
   "tag:interesting": {
    "n": 9,
    "wins": 2,
-   "losses": 7,
+   "losses": 6,
    "views": 75,
    "subs_per_1k": 6.61,
-   "comments_per_1k": 22.11,
+   "comments_per_1k": 21.96,
    "shares_per_1k": 0.0,
    "avg_pct": 45.7
   },
   "title:about_you": {
-   "n": 83,
-   "wins": 30,
-   "losses": 34,
-   "views": 50,
-   "subs_per_1k": 0.52,
-   "comments_per_1k": 20.31,
+   "n": 82,
+   "wins": 28,
+   "losses": 36,
+   "views": 48.5,
+   "subs_per_1k": 0.45,
+   "comments_per_1k": 20.68,
    "shares_per_1k": 0.06,
-   "avg_pct": 48.4
+   "avg_pct": 46.35
   },
   "title:comparison": {
-   "n": 14,
+   "n": 15,
    "wins": 5,
-   "losses": 8,
-   "views": 68.5,
-   "subs_per_1k": 0.42,
-   "comments_per_1k": 18.08,
+   "losses": 9,
+   "views": 65,
+   "subs_per_1k": 0.39,
+   "comments_per_1k": 20.21,
    "shares_per_1k": 0.0,
-   "avg_pct": 46.1
+   "avg_pct": 45.6
   },
   "title:correction": {
    "n": 21,
@@ -571,17 +579,90 @@
    "avg_pct": 48.2
   },
   "title:question": {
-   "n": 80,
-   "wins": 28,
-   "losses": 34,
-   "views": 45.0,
-   "subs_per_1k": 1.03,
-   "comments_per_1k": 20.88,
+   "n": 81,
+   "wins": 29,
+   "losses": 33,
+   "views": 45,
+   "subs_per_1k": 1.02,
+   "comments_per_1k": 21.13,
    "shares_per_1k": 0.0,
-   "avg_pct": 49.2
+   "avg_pct": 49.1
   }
  },
  "history": [
+  {
+   "updated": "2026-12-17",
+   "biggest_problem": "WEAK_SUBSCRIBE",
+   "overall": {
+    "n": 142,
+    "wins": 51,
+    "losses": 64,
+    "views": 54.5,
+    "subs_per_1k": 0.79,
+    "comments_per_1k": 19.49,
+    "shares_per_1k": 0.03,
+    "avg_pct": 45.650000000000006
+   },
+   "prefer": [
+    {
+     "kind": "tag",
+     "value": "digestion",
+     "n": 3,
+     "views": 158,
+     "subs_per_1k": 0.0,
+     "why": "views 158 vs 54.5 median"
+    },
+    {
+     "kind": "tag",
+     "value": "ancient",
+     "n": 6,
+     "views": 134.5,
+     "subs_per_1k": 0.0,
+     "why": "views 134.5 vs 54.5 median"
+    },
+    {
+     "kind": "hour_utc",
+     "value": "11",
+     "n": 4,
+     "views": 110.0,
+     "subs_per_1k": 0.0,
+     "why": "views 110.0 vs 54.5 median"
+    },
+    {
+     "kind": "hour_utc",
+     "value": "21",
+     "n": 4,
+     "views": 106.0,
+     "subs_per_1k": 0.0,
+     "why": "views 106.0 vs 54.5 median"
+    },
+    {
+     "kind": "length",
+     "value": "21-35s",
+     "n": 77,
+     "views": 73,
+     "subs_per_1k": 0.35,
+     "why": "views 73 vs 54.5 median"
+    },
+    {
+     "kind": "title",
+     "value": "correction",
+     "n": 21,
+     "views": 71,
+     "subs_per_1k": 2.54,
+     "why": "views 71 vs 54.5 median, subs/1k 2.54 vs 0.79"
+    },
+    {
+     "kind": "tag",
+     "value": "eyes",
+     "n": 6,
+     "views": 67.0,
+     "subs_per_1k": 1.92,
+     "why": "views 67.0 vs 54.5 median, subs/1k 1.92 vs 0.79"
+    }
+   ],
+   "avoid": []
+  },
   {
    "updated": "2026-12-16",
    "biggest_problem": "WEAK_SUBSCRIBE",
@@ -1286,71 +1367,6 @@
      "why": "views 32 vs 64 median, 2 of 3 diagnosed as failures"
     }
    ]
-  },
-  {
-   "updated": "2026-12-06",
-   "biggest_problem": "WEAK_HOOK",
-   "overall": {
-    "n": 117,
-    "wins": 38,
-    "losses": 56,
-    "views": 62,
-    "subs_per_1k": 1.2,
-    "comments_per_1k": 17.47,
-    "shares_per_1k": 0.02,
-    "avg_pct": 48.1
-   },
-   "prefer": [
-    {
-     "kind": "hour_utc",
-     "value": "21",
-     "n": 5,
-     "views": 133,
-     "subs_per_1k": 0.92,
-     "why": "views 133 vs 62 median"
-    },
-    {
-     "kind": "tag",
-     "value": "food",
-     "n": 14,
-     "views": 82.0,
-     "subs_per_1k": 0.65,
-     "why": "views 82.0 vs 62 median"
-    },
-    {
-     "kind": "tag",
-     "value": "brain",
-     "n": 13,
-     "views": 73,
-     "subs_per_1k": 2.69,
-     "why": "views 73 vs 62 median, subs/1k 2.69 vs 1.2"
-    },
-    {
-     "kind": "tag",
-     "value": "body",
-     "n": 50,
-     "views": 72.5,
-     "subs_per_1k": 1.7,
-     "why": "views 72.5 vs 62 median, subs/1k 1.7 vs 1.2"
-    },
-    {
-     "kind": "tag",
-     "value": "biology",
-     "n": 47,
-     "views": 70,
-     "subs_per_1k": 1.71,
-     "why": "views 70 vs 62 median, subs/1k 1.71 vs 1.2"
-    },
-    {
-     "kind": "title",
-     "value": "correction",
-     "n": 20,
-     "views": 57.0,
-     "subs_per_1k": 4.21,
-     "why": "views 57.0 vs 62 median, subs/1k 4.21 vs 1.2"
-    }
-   ],
-   "avoid": []
   }
  ]
 }
