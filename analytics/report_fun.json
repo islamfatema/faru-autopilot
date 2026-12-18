@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-17T12:15:42.348151+00:00",
-  "subscribers": "45",
-  "total_views": "43452",
+  "generated": "2026-12-18T11:54:25.175597+00:00",
+  "subscribers": "46",
+  "total_views": "44053",
   "videos_analysed": 399,
-  "median_views_per_day": 1.49,
+  "median_views_per_day": 1.4449999999999998,
   "top_10": [
+    {
+      "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
+      "views": 755,
+      "vpd": 1510.0,
+      "verdict": "TOO_NEW",
+      "id": "HAkC0H5cOe4"
+    },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 971,
-      "vpd": 419.89,
+      "vpd": 294.61,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
+      "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
+      "views": 400,
+      "vpd": 285.71,
+      "verdict": "WINNER",
+      "id": "D1xa3PEUqKc"
+    },
+    {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 908,
-      "vpd": 212.19,
+      "vpd": 172.54,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
-      "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
-      "views": 96,
-      "vpd": 192.0,
+      "title": "Why Boomerangs Always Come Back! \ud83e\udd2f #facts #physics #aerodynamics",
+      "views": 45,
+      "vpd": 90.0,
       "verdict": "TOO_NEW",
-      "id": "D1xa3PEUqKc"
+      "id": "RmApRFfTqa4"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 70.8,
+      "vpd": 65.84,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
-      "title": "Why Sharks Cannot Swim Backward \ud83e\udd88 #facts #animals #ocean",
-      "views": 35,
-      "vpd": 70.0,
-      "verdict": "TOO_NEW",
-      "id": "IBrzw4YDbKY"
-    },
-    {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 69.98,
+      "vpd": 64.74,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
       "title": "Why Coins Have Heads & Tails! \ud83e\ude99 #facts #history #money",
       "views": 209,
-      "vpd": 66.17,
+      "vpd": 50.46,
       "verdict": "WINNER",
       "id": "91yZ1SlDrW8"
     },
     {
-      "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
-      "views": 32,
-      "vpd": 64.0,
-      "verdict": "TOO_NEW",
-      "id": "9_uHlNNQ-tI"
-    },
-    {
-      "title": "Why Soda Bottle Caps Have Rubber Liners! \ud83e\udd64 #facts #science #shorts",
-      "views": 29,
-      "vpd": 58.0,
-      "verdict": "TOO_NEW",
-      "id": "QSXg5odpRlU"
-    },
-    {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 52.91,
+      "vpd": 49.67,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
+    },
+    {
+      "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
+      "views": 845,
+      "vpd": 49.04,
+      "verdict": "WINNER",
+      "id": "nbYhHUecJik"
     }
   ],
   "bottom_5": [
@@ -128,6 +128,12 @@
       "rate": 0.86
     },
     {
+      "tag": "aerodynamics",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
+    },
+    {
       "tag": "paper",
       "wins": 3,
       "seen": 4,
@@ -152,13 +158,19 @@
       "rate": 0.71
     },
     {
-      "tag": "aviation",
-      "wins": 4,
-      "seen": 6,
-      "rate": 0.67
+      "tag": "animals",
+      "wins": 11,
+      "seen": 16,
+      "rate": 0.69
     },
     {
-      "tag": "geography",
+      "tag": "design",
+      "wins": 13,
+      "seen": 19,
+      "rate": 0.68
+    },
+    {
+      "tag": "aviation",
       "wins": 4,
       "seen": 6,
       "rate": 0.67
@@ -170,29 +182,17 @@
       "rate": 0.67
     },
     {
-      "tag": "aerodynamics",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "display",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "hydration",
+      "tag": "archaeology",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 127,
-    "AVERAGE": 125,
-    "UNDERPERFORMER": 137,
-    "TOO_NEW": 10
+    "WINNER": 130,
+    "AVERAGE": 124,
+    "UNDERPERFORMER": 136,
+    "TOO_NEW": 9
   },
   "engagement_top_15": [
     {
@@ -204,16 +204,6 @@
       "comment_rate": 125.0,
       "engagement": 656.25,
       "id": "bn647XAim-E"
-    },
-    {
-      "title": "Why Is Your Voice Deeper In The Morning? \ud83d\udde3\ufe0f #body #science #facts",
-      "views": 53,
-      "likes": 0,
-      "comments": 6,
-      "like_rate": 0.0,
-      "comment_rate": 113.21,
-      "engagement": 566.04,
-      "id": "2_4hIKt5WaQ"
     },
     {
       "title": "Why Does Your Skin Shed Millions of Cells Daily?",
@@ -244,16 +234,6 @@
       "comment_rate": 31.25,
       "engagement": 187.5,
       "id": "_BLTIpBzxKA"
-    },
-    {
-      "title": "What Causes Sleep Paralysis In Your Brain? \ud83d\ude34 #sleep #brain #facts",
-      "views": 32,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 31.25,
-      "comment_rate": 31.25,
-      "engagement": 187.5,
-      "id": "TCV0RXzZjz4"
     },
     {
       "title": "Is Your Window Glass Melting Slowly?",
@@ -344,9 +324,59 @@
       "comment_rate": 26.32,
       "engagement": 157.89,
       "id": "Go19GMVIYkk"
+    },
+    {
+      "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
+      "views": 32,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 31.25,
+      "engagement": 156.25,
+      "id": "9_uHlNNQ-tI"
+    },
+    {
+      "title": "Why Does Your Phone Die Fast At 20 Percent? \ud83d\udcf1 #tech #phone #science",
+      "views": 32,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 31.25,
+      "engagement": 156.25,
+      "id": "9APZk4QmZ28"
     }
   ],
   "engagement_bottom_10": [
+    {
+      "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
+      "views": 755,
+      "likes": 3,
+      "comments": 1,
+      "like_rate": 3.97,
+      "comment_rate": 1.32,
+      "engagement": 10.6,
+      "id": "HAkC0H5cOe4"
+    },
+    {
+      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
+      "views": 850,
+      "likes": 9,
+      "comments": 0,
+      "like_rate": 10.59,
+      "comment_rate": 0.0,
+      "engagement": 10.59,
+      "id": "-sJRF5dZFiQ"
+    },
+    {
+      "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
+      "views": 971,
+      "likes": 5,
+      "comments": 1,
+      "like_rate": 5.15,
+      "comment_rate": 1.03,
+      "engagement": 10.3,
+      "id": "CECQlcBIWq8"
+    },
     {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
@@ -388,26 +418,6 @@
       "id": "UGZKIYdyTnE"
     },
     {
-      "title": "Why Paper Airplane Folds Matter \u2708\ufe0f #facts #science #physics",
-      "views": 48,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "hm9J3CdKe8M"
-    },
-    {
-      "title": "Why Most Pencils Are Painted Yellow \u270f\ufe0f #facts #history #school",
-      "views": 33,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "abGoI2P-x8U"
-    },
-    {
       "title": "Were woolly mammoths alive when pyramids were built? #facts#history#animals",
       "views": 63,
       "likes": 0,
@@ -436,17 +446,7 @@
       "comment_rate": 0.0,
       "engagement": 0.0,
       "id": "4QXdtF7g8lQ"
-    },
-    {
-      "title": "Why Does Your Left Lung Smaller Than Your Right? \ud83e\udec1 #facts #biology #science",
-      "views": 110,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "5CNq1i2m_VA"
     }
   ],
-  "median_engagement": 70.42
+  "median_engagement": 71.43
 }
