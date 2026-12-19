@@ -1,31 +1,32 @@
 {
  "key": "history",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "art",
   "armor",
-  "christianity",
   "fitness",
   "army",
   "empire",
-  "ancient"
+  "ancient",
+  "emperors"
  ],
  "avoid_tags": [
   "finance",
   "hyperinflation",
   "inflation",
-  "economics"
+  "economics",
+  "business"
  ],
  "prefer_title_shapes": [
-  "comparison",
   "correction",
+  "comparison",
   "plain"
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
-  "22",
   "09",
+  "22",
   "13"
  ],
  "recovery_mode": false,
