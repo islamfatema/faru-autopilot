@@ -1,41 +1,31 @@
 {
  "channel": "FaRu Fact",
- "start": "2026-11-20",
- "end": "2026-12-17",
+ "start": "2026-11-21",
+ "end": "2026-12-18",
  "channel_totals": {
-  "views": 18212,
-  "estimatedMinutesWatched": 1429,
-  "averageViewDuration": 17,
-  "averageViewPercentage": 52.96999999999999,
+  "views": 17190,
+  "estimatedMinutesWatched": 1326,
+  "averageViewDuration": 18,
+  "averageViewPercentage": 52.44,
   "subscribersGained": 13,
   "subscribersLost": 4,
-  "likes": 143,
-  "comments": 217,
-  "shares": 1
+  "likes": 132,
+  "comments": 223,
+  "shares": 4
  },
  "impressions": 0,
  "ctr": 0,
- "subs_per_1k": 0.71,
+ "subs_per_1k": 0.76,
  "videos": [
-  {
-   "id": "H5wkIPZSiwU",
-   "title": "Why Airplane Black Boxes Are Actually Orange \u2708\ufe0f #facts #aviation #engineering",
-   "views": 997,
-   "pct_viewed": 43.37,
-   "avg_duration": 10,
-   "subs_gained": 0,
-   "subs_per_1k": 0.0,
-   "minutes_watched": 85
-  },
   {
    "id": "CECQlcBIWq8",
    "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-   "views": 961,
-   "pct_viewed": 40.04,
+   "views": 973,
+   "pct_viewed": 39.48,
    "avg_duration": 10,
    "subs_gained": 0,
    "subs_per_1k": 0.0,
-   "minutes_watched": 40
+   "minutes_watched": 41
   },
   {
    "id": "k8-MFKTuStE",
@@ -136,6 +126,16 @@
    "subs_gained": 0,
    "subs_per_1k": 0.0,
    "minutes_watched": 19
+  },
+  {
+   "id": "YUjn-RJfbdc",
+   "title": "Are cameras older than photography? #facts#history#technology",
+   "views": 267,
+   "pct_viewed": 41.83,
+   "avg_duration": 10,
+   "subs_gained": 0,
+   "subs_per_1k": 0.0,
+   "minutes_watched": 14
   }
  ]
 }
