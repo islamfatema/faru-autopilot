@@ -1,80 +1,80 @@
 {
   "channel": "History That Explains the World",
-  "generated": "2026-12-18T11:54:21.281489+00:00",
+  "generated": "2026-12-19T11:24:13.717903+00:00",
   "subscribers": "157",
-  "total_views": "112340",
+  "total_views": "112462",
   "videos_analysed": 400,
-  "median_views_per_day": 3.0549999999999997,
+  "median_views_per_day": 2.96,
   "top_10": [
     {
       "title": "Why Firefighters Wear Red Helmets and Coats \ud83d\ude92 #history #shorts #safety",
       "views": 1096,
-      "vpd": 170.03,
+      "vpd": 147.61,
       "verdict": "WINNER",
       "id": "F5fENQWcfPk"
     },
     {
+      "title": "Roman Legions Used Interchangeable Weapons Two Millennia Ago \ud83d\udee1\ufe0f #history #rome #military",
+      "views": 70,
+      "vpd": 140.0,
+      "verdict": "TOO_NEW",
+      "id": "kW5jZuM3LlU"
+    },
+    {
+      "title": "Samurai Armor Was Tied Together With Raw Silk \ud83d\udc58 #history #japan #armor",
+      "views": 69,
+      "vpd": 138.0,
+      "verdict": "TOO_NEW",
+      "id": "oEIFCxxsclg"
+    },
+    {
+      "title": "Why Buttons Are on Different Sides \ud83d\udc54 #history #fashion #design",
+      "views": 60,
+      "vpd": 120.0,
+      "verdict": "TOO_NEW",
+      "id": "gg6U4Qn-sXo"
+    },
+    {
       "title": "Ancient Romans Taxed Urine to Fund the Treasury \ud83e\ude99 #history #rome #economy",
       "views": 1006,
-      "vpd": 118.88,
+      "vpd": 106.55,
       "verdict": "WINNER",
       "id": "6lpoTEFySKI"
     },
     {
+      "title": "Did the Romans Reach America \ud83c\udfdb\ufe0f #history #rome #america",
+      "views": 40,
+      "vpd": 80.0,
+      "verdict": "TOO_NEW",
+      "id": "HeLC9RPBOmA"
+    },
+    {
       "title": "Ancient Romans Drank Wine Mixed With Melted Snow \ud83c\udf77 #history #rome #food",
       "views": 491,
-      "vpd": 93.82,
+      "vpd": 79.03,
       "verdict": "WINNER",
       "id": "-Gr_7xDrco0"
     },
     {
       "title": "Ancient Babies Wore No Disposable Diapers \ud83d\udc76 #history #parenting #innovation",
-      "views": 1160,
-      "vpd": 61.46,
+      "views": 1162,
+      "vpd": 58.53,
       "verdict": "WINNER",
       "id": "VoqgXQ1QFvU"
     },
     {
+      "title": "Ancient Romans Kept Pet Mullet Fish With Jewels \ud83d\udc1f #history #rome #pets",
+      "views": 26,
+      "vpd": 52.0,
+      "verdict": "TOO_NEW",
+      "id": "rhKLi_SXjAQ"
+    },
+    {
       "title": "Why Wedding Dresses Are Traditionally White \ud83d\udc70 #history #shorts",
       "views": 477,
-      "vpd": 57.91,
+      "vpd": 51.75,
       "verdict": "WINNER",
       "id": "8I6CBOFoHJw"
-    },
-    {
-      "title": "Why Escalators Have Side Brushes \ud83e\ude9c #history #safety #engineering",
-      "views": 703,
-      "vpd": 54.3,
-      "verdict": "WINNER",
-      "id": "7TzKogc-9H8"
-    },
-    {
-      "title": "Ancient Roman Doctors Used Surgical Scalpels \ud83e\ude7a #history #rome #medicine",
-      "views": 157,
-      "vpd": 49.45,
-      "verdict": "WINNER",
-      "id": "JusLG-Agqso"
-    },
-    {
-      "title": "Ancient Romans Wore Fake Hair Made From Enemy Captives \ud83d\udc87 #history #rome #fashion",
-      "views": 451,
-      "vpd": 37.31,
-      "verdict": "WINNER",
-      "id": "1PSYO0og_Sg"
-    },
-    {
-      "title": "Roman Soldiers Trained With 6 Pound Wooden Swords \u2694\ufe0f #history #rome #fitness",
-      "views": 338,
-      "vpd": 35.67,
-      "verdict": "WINNER",
-      "id": "5Zv3kFL0N7E"
-    },
-    {
-      "title": "How Long Did It Take to Paint the Mona Lisa \ud83c\udfa8 #history #art #france",
-      "views": 601,
-      "vpd": 32.92,
-      "verdict": "WINNER",
-      "id": "Opd9zalhEoE"
     }
   ],
   "bottom_5": [
@@ -140,6 +140,18 @@
       "rate": 0.75
     },
     {
+      "tag": "gaming",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
+    },
+    {
+      "tag": "greece",
+      "wins": 7,
+      "seen": 10,
+      "rate": 0.7
+    },
+    {
       "tag": "army",
       "wins": 6,
       "seen": 9,
@@ -164,35 +176,23 @@
       "rate": 0.67
     },
     {
-      "tag": "greece",
+      "tag": "industry",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "geography",
       "wins": 6,
-      "seen": 10,
-      "rate": 0.6
-    },
-    {
-      "tag": "metal",
-      "wins": 3,
-      "seen": 5,
-      "rate": 0.6
-    },
-    {
-      "tag": "gaming",
-      "wins": 3,
-      "seen": 5,
-      "rate": 0.6
-    },
-    {
-      "tag": "armor",
-      "wins": 3,
-      "seen": 5,
-      "rate": 0.6
+      "seen": 11,
+      "rate": 0.55
     }
   ],
   "counts": {
-    "WINNER": 115,
-    "AVERAGE": 128,
+    "WINNER": 120,
+    "AVERAGE": 124,
     "UNDERPERFORMER": 147,
-    "TOO_NEW": 10
+    "TOO_NEW": 9
   },
   "engagement_top_15": [
     {
@@ -204,6 +204,16 @@
       "comment_rate": 31.25,
       "engagement": 187.5,
       "id": "tGXuXymgOmI"
+    },
+    {
+      "title": "Why the Alphabet Ends with XYZ \ud83d\udd24 #history #language #education",
+      "views": 34,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 29.41,
+      "comment_rate": 29.41,
+      "engagement": 176.47,
+      "id": "jo2cVgwxc4E"
     },
     {
       "title": "Medieval Castles Had Indoor Flush Toilets \ud83c\udff0 #history #medieval #architecture",
@@ -256,16 +266,6 @@
       "id": "FUxZtp1J4xc"
     },
     {
-      "title": "Ancient Romans Made Plywood Before Modern Industry \ud83c\udfdb\ufe0f #history #rome #technology",
-      "views": 38,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 26.32,
-      "comment_rate": 26.32,
-      "engagement": 157.89,
-      "id": "m152x3b5U4o"
-    },
-    {
       "title": "Ancient Romans Drank Warm Wine With Hot Ash Inside \ud83c\udf77 #history #rome #food",
       "views": 32,
       "likes": 0,
@@ -296,16 +296,6 @@
       "id": "K9lWF4jWuxA"
     },
     {
-      "title": "Air Conditioning Was Invented for Paper Not People \u2744\ufe0f #history #tech #1900s",
-      "views": 39,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 25.64,
-      "comment_rate": 25.64,
-      "engagement": 153.85,
-      "id": "B0-l_LUG0Ko"
-    },
-    {
       "title": "Ancient Romans Used Poisonous Cinnabar Paint on Their Walls \ud83c\udfa8 #history #rome #art",
       "views": 33,
       "likes": 0,
@@ -326,24 +316,34 @@
       "id": "9G0cAPDRbZs"
     },
     {
-      "title": "Why Professional Tennis Balls Are Yellow \ud83c\udfbe #history #shorts",
+      "title": "An Emperor's Day Was Pure Admin #history #rome #politics",
       "views": 34,
       "likes": 0,
       "comments": 1,
       "like_rate": 0.0,
       "comment_rate": 29.41,
       "engagement": 147.06,
-      "id": "NeGblwGV0RY"
+      "id": "v0tWWaz23kI"
     },
     {
-      "title": "Why Most Songs Are Three Minutes Long \ud83c\udfb5 #history #music #shorts",
+      "title": "The Idea of the Internet Is Older Than Your Grandparents \ud83c\udf10 #history #tech #internet",
       "views": 34,
       "likes": 0,
       "comments": 1,
       "like_rate": 0.0,
       "comment_rate": 29.41,
       "engagement": 147.06,
-      "id": "6V-OK3zJU8E"
+      "id": "eounTsMFjnM"
+    },
+    {
+      "title": "Ancient Romans Had Multi-Story Subways Built for Freight \ud83d\ude87 #history #rome #engineering",
+      "views": 41,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 24.39,
+      "comment_rate": 24.39,
+      "engagement": 146.34,
+      "id": "K4lMfPA1DB0"
     }
   ],
   "engagement_bottom_10": [
@@ -448,5 +448,5 @@
       "id": "LK-tv2TiYV0"
     }
   ],
-  "median_engagement": 51.55
+  "median_engagement": 50.51
 }
