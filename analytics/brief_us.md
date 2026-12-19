@@ -1,12 +1,12 @@
 # What the numbers say about Rise With Fate
 
-Measured on 2026-12-18 from 162 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
+Measured on 2026-12-19 from 164 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
 
     median views per Short      59.0
-    median percent viewed       55.8
-    median subscribers per 1k   1.61
-    median comments per 1k      16.29
-    median shares per 1k        0.95
+    median percent viewed       56.0
+    median subscribers per 1k   1.59
+    median comments per 1k      16.2
+    median shares per 1k        1.02
 
 ## The one thing to fix now: weak hook
 
@@ -18,13 +18,13 @@ This channel's own numbers prefer **<=20s** Shorts. Write the next batch to that
 
 ## More of this - it is beating the channel median
 
-- hour_utc **11** (4 videos): views 175.5 vs 59.0 median, subs/1k 4.22 vs 1.61
+- hour_utc **11** (4 videos): views 175.5 vs 59.0 median, subs/1k 4.22 vs 1.59
 - tag **connection** (15 videos): views 150 vs 59.0 median
 - tag **comfort** (3 videos): views 105 vs 59.0 median
 - tag **biology** (7 videos): views 104 vs 59.0 median
 - tag **emotions** (7 videos): views 85 vs 59.0 median
-- title **question** (55 videos): views 85 vs 59.0 median
 - tag **habits** (32 videos): views 84.0 vs 59.0 median
+- title **question** (56 videos): views 83.0 vs 59.0 median
 - hour_utc **20** (5 videos): views 81 vs 59.0 median
 
 ## Stop making this - it has already been tested and lost
@@ -37,12 +37,12 @@ Recent uploads are doing materially worse than this channel's own earlier normal
 
 ## What won, and what to build from it
 
+- **Why Your Ears Keep Ringing #health #mindfulness #awareness** - 132% viewed vs 56% median
+- **Waking Up To Pee Isn't A Weak Bladder #health #sleep #mindset** - 71% viewed vs 56% median
 - **Design Your Own Future Blueprint 🗺️ #vision #creation #clarity** - views 329 - above this channel's best fifth (148)
 - **Your Goal Is Not The Hardest Part 🎯 #action #process #shorts** - views 191 - above this channel's best fifth (148)
 - **Apologizing Too Much Erodes Your Worth #selfrespect #boundaries #coura** - 112% viewed vs 56% median
 - **Your 'Ugly' Is A Feeling, Not A Fact #selfworth #authenticity #mindset** - 97% viewed vs 56% median
-- **Why You Keep Biting Your Cheek #health #mindset #awareness** - 192% viewed vs 56% median
-- **Why You Keep Attracting The Same Toxic People** - 6.7 subs/1k vs 1.6 median; 82% viewed vs 56% median
 
 Scale the principle, not the video: the same shape and length on a new subject in the same family, and a long-form on the subject that won.
 
