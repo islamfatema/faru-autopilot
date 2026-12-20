@@ -1,15 +1,20 @@
 {
  "key": "fun",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
   "digestion",
   "ancient",
-  "eyes"
+  "astronomy",
+  "eyes",
+  "anatomy",
+  "animals",
+  "biology"
  ],
  "avoid_tags": [],
  "prefer_title_shapes": [
-  "correction"
+  "correction",
+  "comparison"
  ],
  "prefer_length": [
   "21-35s"
@@ -17,7 +22,7 @@
  "prefer_hours_utc": [
   "08",
   "11",
-  "21"
+  "05"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_SUBSCRIBE"
