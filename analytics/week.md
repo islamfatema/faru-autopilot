@@ -1,22 +1,22 @@
-# The week to 2026-12-19
+# The week to 2026-12-20
 
 Every number here is read from the YouTube Analytics API. Nothing is estimated.
 
 ## The target: 100 new subscribers a week, per channel
 
     channel        subs this week subs per 1k   views needed
-    History Tha     157         1        0.65        154,225
-    Rise With F     193         0        1.41         70,909
-    FaRu Fact        46         0        0.68        148,000
+    History Tha     157         1        0.60        166,300
+    Rise With F     193         0        1.41         71,129
+    FaRu Fact        46         0        0.71        140,100
 
-    all three need about 373,134 views a week; they made 5,086.
-    That is 73 times away.
+    all three need about 377,529 views a week; they made 3,068.
+    That is 123 times away.
 
 | channel | subs | published this week | views on them | watch hours |
 |---|---|---|---|---|
-| History That Explains the World | 157 | 67 | 1313 | 1.1 |
-| Rise With Fate | 193 | 61 | 811 | 0.3 |
-| FaRu Fact | 46 | 61 | 2962 | 2.0 |
+| History That Explains the World | 157 | 68 | 389 | 0.6 |
+| Rise With Fate | 193 | 62 | 818 | 0.5 |
+| FaRu Fact | 46 | 62 | 1861 | 1.2 |
 
 ## History That Explains the World
 
@@ -24,18 +24,18 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     GAINED - LAST 7 DAYS           1
     LOST   - LAST 7 DAYS           0
     NET    - LAST 7 DAYS           +1
-    GAINED - LAST 28 DAYS          19
+    GAINED - LAST 28 DAYS          17
     LOST   - LAST 28 DAYS          2
-    NET    - LAST 28 DAYS          +17
+    NET    - LAST 28 DAYS          +15
     subscribers             157 / 1,000        gap 843
     subscribers           157 / 500        gap 343
-    watch hours          24.2 / 3000       gap 2975.8   long-form only
-    watch hours (365d)       24.2 / 4,000      gap 3975.8   long-form only
-    Shorts views (90d)        39180 / 10,000,000  gap 9960820
-    at the last 28 days' rate: 1388 days to 1,000 subscribers, 31806 days to 4,000 hours
+    watch hours          24.3 / 3000       gap 2975.7   long-form only
+    watch hours (365d)       24.3 / 4,000      gap 3975.7   long-form only
+    Shorts views (90d)        38970 / 10,000,000  gap 9961030
+    at the last 28 days' rate: 1574 days to 1,000 subscribers, 31806 days to 4,000 hours
 
-    best     491 views    9s watched  Ancient Romans Drank Wine Mixed With Melted Snow 🍷
-    worst      0 views    0s watched  Why Books Have Dust Jackets 📚
+    best     157 views   31s watched  Ancient Roman Doctors Used Surgical Scalpels 🩺
+    worst      0 views    0s watched  Ancient Romans Used Wheeled Cranes on Sites 🏗️
 
 ## Rise With Fate
 
@@ -48,13 +48,13 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     NET    - LAST 28 DAYS          +13
     subscribers             193 / 1,000        gap 807
     subscribers           193 / 500        gap 307
-    watch hours           4.3 / 3000       gap 2995.7   long-form only
-    watch hours (365d)        4.3 / 4,000      gap 3995.7   long-form only
-    Shorts views (90d)        20804 / 10,000,000  gap 9979196
-    at the last 28 days' rate: 1738 days to 1,000 subscribers, 111880 days to 4,000 hours
+    watch hours           4.4 / 3000       gap 2995.6   long-form only
+    watch hours (365d)        4.4 / 4,000      gap 3995.6   long-form only
+    Shorts views (90d)        20794 / 10,000,000  gap 9979206
+    at the last 28 days' rate: 1738 days to 1,000 subscribers, 124308 days to 4,000 hours
 
     best     329 views    8s watched  Design Your Own Future Blueprint 🗺️
-    worst      0 views    0s watched  More People Live In One Circle Than Outside It 🌎
+    worst      0 views    0s watched  How To Stop Worrying And Start Living? Start First.
 
 ## FaRu Fact
 
@@ -67,10 +67,10 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     NET    - LAST 28 DAYS          +9
     subscribers              46 / 1,000        gap 954
     subscribers            46 / 500        gap 454
-    watch hours          12.1 / 3000       gap 2987.9   long-form only
-    watch hours (365d)       12.1 / 4,000      gap 3987.9   long-form only
-    Shorts views (90d)        26063 / 10,000,000  gap 9973937
-    at the last 28 days' rate: 2968 days to 1,000 subscribers, 74441 days to 4,000 hours
+    watch hours          12.2 / 3000       gap 2987.8   long-form only
+    watch hours (365d)       12.2 / 4,000      gap 3987.8   long-form only
+    Shorts views (90d)        25641 / 10,000,000  gap 9974359
+    at the last 28 days' rate: 2968 days to 1,000 subscribers, 69786 days to 4,000 hours
 
-    best     961 views   10s watched  Why Old Paper Books Turn Yellow Over Time 📚
-    worst      0 views    0s watched  Why Time Passes Slower in Orbit 🛰️
+    best     973 views   10s watched  Why Old Paper Books Turn Yellow Over Time 📚
+    worst      0 views    0s watched  Why Guitars Have Circular Sound Holes 🎸
