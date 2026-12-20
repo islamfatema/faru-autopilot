@@ -1,80 +1,80 @@
 {
   "channel": "Rise With Fate",
-  "generated": "2026-12-19T11:24:21.371182+00:00",
+  "generated": "2026-12-20T11:31:35.066690+00:00",
   "subscribers": "193",
-  "total_views": "41049",
+  "total_views": "41341",
   "videos_analysed": 400,
-  "median_views_per_day": 1.245,
+  "median_views_per_day": 1.24,
   "top_10": [
-    {
-      "title": "Listen For The Echo Of Your Kindness \ud83d\udc96 #connection #impact #generosity",
-      "views": 81,
-      "vpd": 162.0,
-      "verdict": "TOO_NEW",
-      "id": "mFRYQngT13M"
-    },
     {
       "title": "Is Mouth Breathing Keeping You Anxious? #health #mindset #focus",
       "views": 930,
-      "vpd": 89.0,
+      "vpd": 81.16,
       "verdict": "WINNER",
       "id": "DPP02L4fGL0"
     },
     {
+      "title": "Listen For The Echo Of Your Kindness \ud83d\udc96 #connection #impact #generosity",
+      "views": 105,
+      "vpd": 71.39,
+      "verdict": "WINNER",
+      "id": "mFRYQngT13M"
+    },
+    {
       "title": "Design Your Own Future Blueprint \ud83d\uddfa\ufe0f #vision #creation #clarity",
       "views": 329,
-      "vpd": 64.2,
+      "vpd": 53.68,
       "verdict": "WINNER",
       "id": "-EV6aFCve2A"
     },
     {
-      "title": "Hold Your Own Stillness \ud83e\uddd8\u200d\u2642\ufe0f #presence #selfcare #peace",
-      "views": 29,
-      "vpd": 58.0,
-      "verdict": "TOO_NEW",
-      "id": "NIoEY-Qea3c"
-    },
-    {
-      "title": "You Spend Three Years Waiting At Red Lights",
-      "views": 20,
-      "vpd": 40.0,
-      "verdict": "TOO_NEW",
-      "id": "NzCiQt6sdb8"
-    },
-    {
-      "title": "Concrete Doesn't Dry, It Cures \ud83e\uddf1 #foundation #process #strength",
-      "views": 20,
-      "vpd": 40.0,
-      "verdict": "TOO_NEW",
-      "id": "XpKKhpXDOXs"
-    },
-    {
       "title": "Your Goal Is Not The Hardest Part \ud83c\udfaf #action #process #shorts",
       "views": 191,
-      "vpd": 35.32,
+      "vpd": 29.79,
       "verdict": "WINNER",
       "id": "JFBifP_T7wo"
     },
     {
-      "title": "Tune To Your Own Drum \ud83e\udd41 #authenticity #rhythm #pace",
-      "views": 16,
-      "vpd": 32.0,
-      "verdict": "TOO_NEW",
-      "id": "m-QrMQKjrWE"
+      "title": "Hold Your Own Stillness \ud83e\uddd8\u200d\u2642\ufe0f #presence #selfcare #peace",
+      "views": 39,
+      "vpd": 29.07,
+      "verdict": "WINNER",
+      "id": "NIoEY-Qea3c"
     },
     {
-      "title": "Missing Someone Isn't Love Returning #healing #mindset #growth",
-      "views": 397,
-      "vpd": 27.55,
+      "title": "Your Uncommonness Is Your Edge \u2728 #uniqueness #authenticity #power",
+      "views": 28,
+      "vpd": 26.88,
       "verdict": "WINNER",
-      "id": "ENfXtnD723s"
+      "id": "MqBiRqUQivA"
+    },
+    {
+      "title": "Build Your Tower Of Self-Trust \ud83d\udee1\ufe0f #selftrust #intuition #confidence",
+      "views": 27,
+      "vpd": 26.02,
+      "verdict": "WINNER",
+      "id": "U9h1Vm6fVGI"
     },
     {
       "title": "Is It Too Late To Say Sorry? It's For You. #peace #growth #release",
       "views": 500,
-      "vpd": 27.34,
+      "vpd": 25.92,
       "verdict": "WINNER",
       "id": "n_I0xmmIFV8"
+    },
+    {
+      "title": "Missing Someone Isn't Love Returning #healing #mindset #growth",
+      "views": 397,
+      "vpd": 25.76,
+      "verdict": "WINNER",
+      "id": "ENfXtnD723s"
+    },
+    {
+      "title": "You Spend Three Years Waiting At Red Lights",
+      "views": 26,
+      "vpd": 22.45,
+      "verdict": "WINNER",
+      "id": "NzCiQt6sdb8"
     }
   ],
   "bottom_5": [
@@ -128,12 +128,6 @@
       "rate": 0.75
     },
     {
-      "tag": "selfawareness",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
-    },
-    {
       "tag": "closure",
       "wins": 3,
       "seen": 4,
@@ -141,14 +135,32 @@
     },
     {
       "tag": "healing",
-      "wins": 19,
+      "wins": 18,
       "seen": 26,
-      "rate": 0.73
+      "rate": 0.69
+    },
+    {
+      "tag": "peace",
+      "wins": 11,
+      "seen": 16,
+      "rate": 0.69
     },
     {
       "tag": "communication",
       "wins": 6,
       "seen": 9,
+      "rate": 0.67
+    },
+    {
+      "tag": "patience",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
+    },
+    {
+      "tag": "protection",
+      "wins": 4,
+      "seen": 6,
       "rate": 0.67
     },
     {
@@ -158,13 +170,13 @@
       "rate": 0.67
     },
     {
-      "tag": "perfectionism",
+      "tag": "journey",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     },
     {
-      "tag": "overthinking",
+      "tag": "breathing",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -174,25 +186,13 @@
       "wins": 2,
       "seen": 3,
       "rate": 0.67
-    },
-    {
-      "tag": "mind",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "comparison",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 124,
-    "AVERAGE": 129,
+    "WINNER": 126,
+    "AVERAGE": 128,
     "UNDERPERFORMER": 137,
-    "TOO_NEW": 10
+    "TOO_NEW": 9
   },
   "engagement_top_15": [
     {

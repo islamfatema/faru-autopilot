@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-19T11:24:17.579610+00:00",
+  "generated": "2026-12-20T11:31:30.030716+00:00",
   "subscribers": "46",
-  "total_views": "44883",
+  "total_views": "45295",
   "videos_analysed": 399,
-  "median_views_per_day": 1.375,
+  "median_views_per_day": 1.3450000000000002,
   "top_10": [
     {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
       "views": 715,
-      "vpd": 589.69,
+      "vpd": 321.95,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 971,
-      "vpd": 227.13,
+      "vpd": 183.93,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
-      "title": "Why Guitars Have Circular Sound Holes \ud83c\udfb8 #facts #physics #music",
-      "views": 113,
-      "vpd": 226.0,
-      "verdict": "TOO_NEW",
-      "id": "08uOF_1JuJk"
-    },
-    {
-      "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
-      "views": 401,
-      "vpd": 168.55,
-      "verdict": "WINNER",
-      "id": "D1xa3PEUqKc"
-    },
-    {
-      "title": "Why Tornado Sirens Sound Like They're Wailing \ud83d\udea8 #facts #shorts #physics",
-      "views": 73,
-      "vpd": 146.0,
-      "verdict": "TOO_NEW",
-      "id": "mVbYQw1lq_s"
-    },
-    {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 908,
-      "vpd": 145.47,
+      "vpd": 125.31,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
-      "title": "How Military Rations Heat Up Without Fire \ud83c\udf72 #facts #science #military",
-      "views": 60,
-      "vpd": 120.0,
-      "verdict": "TOO_NEW",
-      "id": "Dt2p7dWzFQc"
+      "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
+      "views": 401,
+      "vpd": 118.52,
+      "verdict": "WINNER",
+      "id": "D1xa3PEUqKc"
+    },
+    {
+      "title": "Why Guitars Have Circular Sound Holes \ud83c\udfb8 #facts #physics #music",
+      "views": 158,
+      "vpd": 110.55,
+      "verdict": "WINNER",
+      "id": "08uOF_1JuJk"
+    },
+    {
+      "title": "Why Tornado Sirens Sound Like They're Wailing \ud83d\udea8 #facts #shorts #physics",
+      "views": 105,
+      "vpd": 73.47,
+      "verdict": "WINNER",
+      "id": "mVbYQw1lq_s"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 61.55,
+      "vpd": 57.69,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 60.25,
+      "vpd": 56.24,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
-      "title": "Why Boomerangs Always Come Back! \ud83e\udd2f #facts #physics #aerodynamics",
-      "views": 58,
-      "vpd": 52.73,
+      "title": "How Military Rations Heat Up Without Fire \ud83c\udf72 #facts #science #military",
+      "views": 70,
+      "vpd": 49.12,
       "verdict": "WINNER",
-      "id": "RmApRFfTqa4"
+      "id": "Dt2p7dWzFQc"
+    },
+    {
+      "title": "Why Your Tongue Doesn't Rest Where You Think!",
+      "views": 802,
+      "vpd": 44.24,
+      "verdict": "WINNER",
+      "id": "4VT0qlBq1eY"
     }
   ],
   "bottom_5": [
@@ -128,6 +128,18 @@
       "rate": 1.0
     },
     {
+      "tag": "mountains",
+      "wins": 3,
+      "seen": 3,
+      "rate": 1.0
+    },
+    {
+      "tag": "music",
+      "wins": 3,
+      "seen": 3,
+      "rate": 1.0
+    },
+    {
       "tag": "aviation",
       "wins": 4,
       "seen": 5,
@@ -158,25 +170,13 @@
       "rate": 0.75
     },
     {
-      "tag": "animals",
-      "wins": 11,
-      "seen": 16,
-      "rate": 0.69
-    },
-    {
-      "tag": "design",
-      "wins": 13,
-      "seen": 19,
-      "rate": 0.68
-    },
-    {
-      "tag": "myth",
+      "tag": "clouds",
       "wins": 4,
       "seen": 6,
       "rate": 0.67
     },
     {
-      "tag": "currency",
+      "tag": "sky",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -189,9 +189,9 @@
     }
   ],
   "counts": {
-    "WINNER": 125,
-    "AVERAGE": 131,
-    "UNDERPERFORMER": 134,
+    "WINNER": 123,
+    "AVERAGE": 135,
+    "UNDERPERFORMER": 132,
     "TOO_NEW": 9
   },
   "engagement_top_15": [
@@ -296,6 +296,16 @@
       "id": "W1IcvUDpNE0"
     },
     {
+      "title": "Why the Colosseum is Covered in Holes \ud83c\udfdb\ufe0f #history #rome #facts",
+      "views": 31,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 32.26,
+      "engagement": 161.29,
+      "id": "2Imhfe8FNpg"
+    },
+    {
       "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
       "views": 38,
       "likes": 1,
@@ -334,16 +344,6 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "9APZk4QmZ28"
-    },
-    {
-      "title": "Why Credit Cards Have Raised Numbers \ud83d\udcb3 #facts #history #money",
-      "views": 33,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 30.3,
-      "engagement": 151.52,
-      "id": "4snaOUwo9S0"
     }
   ],
   "engagement_bottom_10": [
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 71.43
+  "median_engagement": 73.53
 }
