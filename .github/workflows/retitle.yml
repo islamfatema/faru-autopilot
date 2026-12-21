@@ -1,0 +1,71 @@
+name: Rise - turn half the queued titles into questions
+
+# Measured 2026-12-21, inside each month separately: a question title takes
+# about twice the views of a statement on Rise (x2.3 in November, x1.8 in
+# December), and only 9% of the queue asks one.
+#
+# Half, deliberately. FaRu Fact is 68% questions and there the effect is gone
+# entirely - x1.0, x1.0, x0.6, x0.7 across four months. The shape works while
+# it is scarce. The unconverted half stays as the control the growth loop
+# reads.
+
+on:
+  workflow_dispatch:
+    inputs:
+      requests:
+        description: "Gemini requests (25 titles each)"
+        required: false
+        default: "8"
+      share:
+        description: "fraction of the queue that should ask a question"
+        required: false
+        default: "0.5"
+      dry_run:
+        description: "true to print the rewrites without keeping them"
+        required: false
+        default: "false"
+  schedule:
+    # 09:20 UTC: after the growth loop at 07:40 and the quota reset, and well
+    # clear of the generator's own slice of the shared Gemini key.
+    - cron: "20 9 * * 2,5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retitle-us
+  cancel-in-progress: false
+
+jobs:
+  retitle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Rewrite
+        env:
+          OWNER_GEMINI_KEY: ${{ secrets.OWNER_GEMINI_KEY }}
+          # Its own slice, so it can never eat the script generator's.
+          GEMINI_REQUEST_BUDGET: ${{ github.event.inputs.requests || '8' }}
+        run: |
+          python tools/retitle.py --key us \
+            --share "${{ github.event.inputs.share || '0.5' }}" \
+            --requests "${{ github.event.inputs.requests || '8' }}" \
+            ${{ github.event.inputs.dry_run == 'true' && '' || '--apply' }}
+      - name: Keep the result
+        run: |
+          git config user.name "Fatema Islam"
+          git config user.email "islamfatema04@gmail.com"
+          git add autopilot_us/scripts_us.json
+          if git diff --cached --quiet; then
+            echo "no titles changed"
+          else
+            git commit -q -m "Rise: question titles for half the queue (measured 2x)"
+            for i in 1 2 3; do
+              git pull --rebase --autostash --quiet origin main \
+                && git push --quiet origin main && break
+              sleep 5
+            done
+          fi

@@ -1,176 +1,179 @@
-# -*- coding: utf-8 -*-
-"""Retitle documentaries that are already published.
+"""Turn half of Rise's queued titles into questions, and leave half alone.
 
-Four documentaries exist across the channels. Their view counts three days in:
+Measured 2026-12-21, inside each month separately so a time trend cannot be
+read as a lever:
 
-    The Empire That Ruled a Quarter of the World and Vanished in 30 Years   64
-    Why Rome Actually Fell (It Is Not What You Were Taught)                  6
-    What Happens When You Start Over at 40                                   2
-    The Truth About Motivation Nobody Sells                                  0
+    Rise With Fate, question titles against statement titles
+        November  x2.3        December  x1.8        ahead in 2 of 2 months
 
-The bodies are the same quality. What separates them is that the first title
-names something a person can picture and count - a quarter of the world, thirty
-years - and the others name a category. On long-form the title and the thumbnail
-are the entire click decision, and a title can be changed after publishing.
+Only 51 of 620 published Rise videos ask a question, and 135 of 1,546 queued
+ones do. There is a lot of room.
 
-So this rewrites them in place. The replacement for each video is grounded in
-what that video actually says; nothing here claims anything new.
+**Half, not all, and the half is the whole point.** FaRu Fact is the warning:
+445 of its 653 videos are questions, and there the effect is GONE - x1.0,
+x1.0, x0.6, x0.7, ahead in 0 of 4 months. A question title is a scarce shape
+that stands out in a feed of statements; when it becomes the house style it
+stops being either. So this converts every other script and leaves the rest
+as a running control, and the growth loop can keep reading the difference.
 
-    python tools/retitle.py --check     # show what would change
-    python tools/retitle.py --apply
-
-Env: REFRESH_TOKEN with the editing scope (via /api/yt-auth?manage=1). A token
-for one channel can only edit that channel's videos; the others are skipped.
+Nothing published is touched. Each rewrite is checked before it is kept: it
+has to be a question, it has to keep the number the old title carried, and it
+has to fit YouTube's 100-character line.
 """
+
 import argparse
+import io
 import json
 import os
+import re
 import sys
-import time
-import urllib.error
-import urllib.request
 
-TOKEN_URL = "https://faru-pwa.vercel.app/api/yt-token"
-API = "https://www.googleapis.com/youtube/v3"
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
 
-# videoId -> the new title. Every one is taken from that episode's own script.
-NEW_TITLES = {
-    # Rise With Fate
-    "E18o3PorTsY": "Telling People Your Goal Makes You Less Likely To Do It",
-    "y1QHU4mZZ_M": "Founders Over 40 Succeed More Often Than Founders in Their 20s",
-    # History That Explains the World - "Why Rome Actually Fell" is the single
-    # most written headline on the internet, so it competes with everything.
-    "ZFohrZG4DKM": "Rome Did Not Fall in a Year. It Took 300.",
-    # FaRu Fact. The title said the signal "isn't invisible" - but it is
-    # invisible; the script's actual claim is that it is physical and can be
-    # blocked by water, metal and your own body. A title a viewer can prove
-    # false in one second is worse than a dull one on a facts channel.
-    "vz7fn4f1l6c": "Your Body Blocks Your Wi-Fi. So Does a Fish Tank. 📡 #tech #wifi #physics",
-}
+import grow  # noqa: E402  - for gemini() and its shared request budget
 
+BATCH = 25
+MAX_TITLE = 100          # YouTube's limit, hashtags included
+TAGS = re.compile(r"(\s+#\S+)+\s*$")
+NUMS = re.compile(r"\d[\d,.]*")
 
-def _open(req, timeout=120):
-    try:
-        return urllib.request.urlopen(req, timeout=timeout)
-    except urllib.error.HTTPError as e:
-        raise RuntimeError("HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:300]))
+PROMPT = """Rewrite each of these YouTube Short titles as a question.
 
+The channel is a motivation and psychology channel for a US audience. Every
+title states a research finding. A question title has measured about twice the
+views on this channel, because it makes a viewer want the answer instead of
+handing it to them.
 
-def access_token():
-    d = json.dumps({"refresh_token": os.environ["REFRESH_TOKEN"].strip()}).encode()
-    r = urllib.request.Request(TOKEN_URL, data=d, headers={"Content-Type": "application/json"})
-    return json.loads(_open(r).read())["access_token"]
+Rules, all of them required:
+- Keep the exact fact. Keep every number, study name and percentage.
+- The question must be the one the video answers, not a vague tease.
+- No clickbait, no "you won't believe", no ALL CAPS, no emoji.
+- 70 characters or fewer, before hashtags.
+- End with a question mark.
+- Plain US English. Say "you" where it is natural.
 
+Return a JSON array of strings, the rewrites in the same order as the input,
+and nothing else.
 
-def get(url, tok):
-    return json.loads(_open(urllib.request.Request(
-        url, headers={"Authorization": "Bearer " + tok})).read())
+Titles:
+%s
+"""
 
 
-def mine(tok):
-    """The video ids this token is actually allowed to edit."""
-    ch = get(API + "/channels?part=snippet,contentDetails&mine=true", tok)
-    if not ch.get("items"):
-        raise SystemExit("no channel for this token")
-    c = ch["items"][0]
-    print("channel: %s" % c["snippet"]["title"], flush=True)
-    check_channel(c["snippet"]["title"], EXPECT)
-    up = c["contentDetails"]["relatedPlaylists"]["uploads"]
-    ids, page = set(), None
-    while True:
-        u = API + "/playlistItems?part=contentDetails&maxResults=50&playlistId=" + up
-        if page:
-            u += "&pageToken=" + page
-        for attempt in (1, 2, 3):
-            try:
-                j = get(u, tok)
-                break
-            except Exception as e:
-                # A single page occasionally comes back 404 for the uploads
-                # playlist itself. Retrying works; giving up loses every video
-                # after that point.
-                if attempt == 3:
-                    print("  page failed after 3 tries (%s) - continuing with "
-                          "the %d found so far" % (str(e)[:90], len(ids)), flush=True)
-                    j = None
-                    break
-                time.sleep(3)
-        if j is None:
-            break
-        ids |= {it["contentDetails"]["videoId"] for it in j.get("items", [])}
-        page = j.get("nextPageToken")
-        if not page:
-            break
-    # Outside the loop, so the retry path that breaks early still returns what
-    # it found. Returning None there made the caller crash on "v in owned".
-    return ids
+def parts(title):
+    """(text, hashtag suffix). The hashtags are kept exactly as they were."""
+    m = TAGS.search(title)
+    if not m:
+        return title.strip(), ""
+    return title[:m.start()].strip(), m.group(0).rstrip()
 
 
-EXPECT = os.environ.get("EXPECT_CHANNEL", "")
-
-
-def check_channel(actual, expected):
-    """Stop before writing if the token is not the channel we were told."""
-    if not expected:
-        return
-    if actual.strip().lower() != expected.strip().lower():
-        raise SystemExit(
-            "REFUSING TO WRITE."
-            "\n  this run is for : %s"
-            "\n  the token is    : %s"
-            "\nA swapped secret would edit the wrong channel. Fix the secret "
-            "rather than removing this check." % (expected, actual))
+def acceptable(old_text, new_text):
+    """Is this rewrite good enough to keep?"""
+    if not new_text or len(new_text) > 70:
+        return False
+    if not new_text.rstrip().endswith("?"):
+        return False
+    if new_text.strip().lower() == old_text.strip().lower():
+        return False
+    # The number is the reason the video is watchable. A rewrite that drops
+    # "about 60%" or "23 minutes" has thrown away the claim and kept the mood.
+    had = set(NUMS.findall(old_text))
+    if had and not had & set(NUMS.findall(new_text)):
+        return False
+    if re.search(r"\b(you won'?t believe|shocking|insane|this one weird)\b",
+                 new_text, re.I):
+        return False
+    return True
 
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--key", default="us", choices=["us", "fun", "history"])
+    ap.add_argument("--share", type=float, default=0.5,
+                    help="fraction of statement titles to convert (the rest "
+                         "stay as the control)")
+    ap.add_argument("--requests", type=int, default=8,
+                    help="Gemini requests this run; each carries %d titles"
+                         % BATCH)
     ap.add_argument("--apply", action="store_true")
-    ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
 
-    tok = access_token()
-    owned = mine(tok)
-    todo = [v for v in NEW_TITLES if v in owned]
-    if not todo:
-        print("none of the videos to retitle belong to this channel")
+    gkey = (os.environ.get("OWNER_GEMINI_KEY") or "").strip()
+    if not gkey:
+        print("no OWNER_GEMINI_KEY - nothing to do")
+        return 0
+    grow._cap = min(grow._cap, a.requests)
+
+    path = os.path.join(ROOT, "autopilot_%s" % a.key, "scripts_%s.json" % a.key)
+    pub = os.path.join(ROOT, "autopilot_%s" % a.key, "published_%s.json" % a.key)
+    bank = json.load(io.open(path, encoding="utf-8"))
+    items = bank if isinstance(bank, list) else bank.get("items")
+    published = set(json.load(io.open(pub, encoding="utf-8")))
+
+    queued = [s for s in items if s.get("title") not in published]
+    asked = sum(1 for s in queued if "?" in (s.get("title") or ""))
+    plain = [s for s in queued if "?" not in (s.get("title") or "")]
+    want = int(len(queued) * a.share) - asked
+    if want <= 0:
+        print("%s: %d of %d queued already ask a question (%.0f%%) - at or "
+              "over the %.0f%% target, nothing to do"
+              % (a.key, asked, len(queued), 100.0 * asked / max(1, len(queued)),
+                 100.0 * a.share))
         return 0
 
-    changed = 0
-    for vid in todo:
-        # The update replaces the whole snippet, so the existing one has to be
-        # read first - posting a partial snippet wipes the description, the tags
-        # and the category, which is a far worse outcome than a weak title.
-        j = get(API + "/videos?part=snippet&id=" + vid, tok)
-        if not j.get("items"):
-            print("%s: not found" % vid)
-            continue
-        snip = j["items"][0]["snippet"]
-        old, new = snip.get("title", ""), NEW_TITLES[vid]
-        if old == new:
-            print("%s: already correct" % vid)
-            continue
-        print("\n%s\n  from: %s\n  to:   %s" % (vid, old, new), flush=True)
-        if not a.apply:
-            continue
-        snip["title"] = new
-        body = json.dumps({"id": vid, "snippet": snip}).encode("utf-8")
-        req = urllib.request.Request(
-            API + "/videos?part=snippet", data=body, method="PUT",
-            headers={"Authorization": "Bearer " + tok,
-                     "Content-Type": "application/json"})
-        try:
-            _open(req)
-            print("  RETITLED", flush=True)
-            changed += 1
-        except Exception as e:
-            msg = str(e)
-            if "quotaExceeded" in msg or "exceeded your" in msg:
-                print("  STOPPED - daily API quota spent, shared with the uploads. "
-                      "Resets midnight Pacific.", flush=True)
-                return 2
-            print("  failed: %s" % msg[:200], flush=True)
+    # Every other one, by position in the queue, so the converted and the
+    # control halves publish interleaved and share their weather.
+    pick = plain[::2][:want][:a.requests * BATCH]
+    print("%s: %d queued, %d already questions. Converting %d this run, "
+          "leaving %d as the control."
+          % (a.key, len(queued), asked, len(pick), len(plain) - len(pick)))
 
-    print("\nretitled: %d%s" % (changed, "" if a.apply else "  (check only)"))
+    kept = rejected = 0
+    for i in range(0, len(pick), BATCH):
+        chunk = pick[i:i + BATCH]
+        listing = "\n".join("%d. %s" % (n + 1, parts(s["title"])[0])
+                            for n, s in enumerate(chunk))
+        try:
+            raw = grow.gemini(PROMPT % listing, gkey)
+        except Exception as e:
+            print("  stopping: %s" % str(e)[:120])
+            break
+        m = re.search(r"\[.*\]", raw or "", re.S)
+        if not m:
+            print("  batch %d: no JSON array came back" % (i // BATCH + 1))
+            continue
+        try:
+            out = json.loads(m.group(0))
+        except Exception:
+            print("  batch %d: the array did not parse" % (i // BATCH + 1))
+            continue
+        for s, new_text in zip(chunk, out):
+            old_text, tags = parts(s["title"])
+            new_text = str(new_text).strip().strip('"')
+            if not acceptable(old_text, new_text):
+                rejected += 1
+                continue
+            title = (new_text + (" " + tags if tags else "")).strip()
+            if len(title) > MAX_TITLE:
+                rejected += 1
+                continue
+            if a.apply:
+                s["title"] = title
+            kept += 1
+            if kept <= 6:
+                print("    %s\n    -> %s" % (old_text, new_text))
+
+    print("%s: %d rewritten, %d rejected by the checks, %d Gemini requests used"
+          % (a.key, kept, rejected, grow._spent))
+    if a.apply and kept:
+        io.open(path, "w", encoding="utf-8", newline="\n").write(
+            json.dumps(bank, ensure_ascii=False, indent=1))
+        print("written: %s" % path)
+    elif not a.apply:
+        print("(dry run - nothing written; pass --apply)")
     return 0
 
 
