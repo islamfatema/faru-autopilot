@@ -6,25 +6,25 @@ The question changed on 2026-11-24. Placement was the old one and it is answered
 
 ## History That Explains the World
 
-    ends with the four-word ask  n=114   13000 views   7 subs   0.54 per 1k    50% watched
-    no ask, next-video card only n=114   14341 views   8 subs   0.56 per 1k    51% watched
+    ends with the four-word ask  n=116   13030 views   7 subs   0.54 per 1k    49% watched
+    no ask, next-video card only n=123   14370 views   8 subs   0.56 per 1k    48% watched
 
-    Too early to read. Needs 15 videos, 1500 views and 10 subscribers in each half; has 114/114 videos, 13000/14341 views and 7/8 subscribers.
-    The subscribers are what is short. At this channel's rate that is about 5,468 more views an arm.
+    Too early to read. Needs 15 videos, 1500 views and 10 subscribers in each half; has 116/123 videos, 13030/14370 views and 7/8 subscribers.
+    The subscribers are what is short. At this channel's rate that is about 5,479 more views an arm.
 
 ## Rise With Fate
 
-    ends with the four-word ask  n=108    9677 views   9 subs   0.93 per 1k    52% watched
-    no ask, next-video card only n=112    5915 views   7 subs   1.18 per 1k    48% watched
+    ends with the four-word ask  n=111    9681 views   9 subs   0.93 per 1k    51% watched
+    no ask, next-video card only n=117    5944 views   7 subs   1.18 per 1k    46% watched
 
-    Too early to read. Needs 15 videos, 1500 views and 10 subscribers in each half; has 108/112 videos, 9677/5915 views and 9/7 subscribers.
-    The subscribers are what is short. At this channel's rate that is about 2,923 more views an arm.
+    Too early to read. Needs 15 videos, 1500 views and 10 subscribers in each half; has 111/117 videos, 9681/5944 views and 9/7 subscribers.
+    The subscribers are what is short. At this channel's rate that is about 2,929 more views an arm.
 
 ## FaRu Fact
 
-    ends with the four-word ask  n=115    8470 views   8 subs   0.94 per 1k    43% watched
-    no ask, next-video card only n=115    7410 views   3 subs   0.40 per 1k    42% watched
+    ends with the four-word ask  n=119    9450 views   9 subs   0.95 per 1k    42% watched
+    no ask, next-video card only n=118    7470 views   3 subs   0.40 per 1k    43% watched
 
-    Too early to read. Needs 15 videos, 1500 views and 10 subscribers in each half; has 115/115 videos, 8470/7410 views and 8/3 subscribers.
-    The subscribers are what is short. At this channel's rate that is about 10,105 more views an arm.
+    Too early to read. Needs 15 videos, 1500 views and 10 subscribers in each half; has 119/118 videos, 9450/7470 views and 9/3 subscribers.
+    The subscribers are what is short. At this channel's rate that is about 9,870 more views an arm.
 
