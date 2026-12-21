@@ -126,6 +126,21 @@ def face(d, x, y, r, open_mouth=0.5):
 
 
 def shape(d, kind, x, y, r, col, spin, mouth):
+    """Draw the thing being taught.
+
+    `kind` is one of five abstract forms, or the NAME of one of the 26 real
+    drawings in objects.py. The abstract ones came first and are still right
+    for a shapes lesson, but they were being used for everything: the animal
+    lesson taught "COW" over a plain red circle and "DUCK" over a green one.
+    A baby has no way to tell those apart, and nothing to look at either.
+    """
+    if isinstance(kind, str):
+        import objects as _OBJ
+        fn = _OBJ.BY_NAME.get(kind)
+        if fn is not None:
+            fn(d, x, y, r, (spin / 3.0) % 1.0)
+            return
+        kind = 0
     if kind == 0:        # ball
         d.ellipse([x - r, y - r, x + r, y + r], fill=col)
     elif kind == 1:      # square, tilted

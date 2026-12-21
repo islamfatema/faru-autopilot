@@ -59,6 +59,19 @@ TITLES = {
                 "Learn Animal Sounds", "Farm Animal Sounds for Kids"],
     "shapes": ["Learn Shapes for Babies", "Shapes for Toddlers",
                "Baby Learns Shapes", "Fun Shapes for Kids"],
+    # Added 2026-12-21 with the lessons that use the real drawings rather
+    # than five abstract forms. Four titles each, one per variant, so no two
+    # uploads of the same lesson sit on the channel page under one name.
+    "fruit": ["Learn Fruit for Babies", "Fruit Names for Toddlers",
+              "Baby Learns Fruit", "First Fruits for Kids"],
+    "sky": ["What's in the Sky? for Babies", "Sun Moon and Rainbow for Toddlers",
+            "Baby Looks at the Sky", "Sky Words for Kids"],
+    "food": ["Yummy Food for Babies", "First Food Words for Toddlers",
+             "Baby Learns Food", "Food Names for Kids"],
+    "things": ["First Words for Babies", "Everyday Things for Toddlers",
+               "Baby Learns First Words", "Things We Know for Kids"],
+    "garden": ["In the Garden for Babies", "Garden Words for Toddlers",
+               "Baby Learns the Garden", "Nature Words for Kids"],
 }
 
 # The alphabet, as lessons long enough to count. A single letter is about
@@ -97,8 +110,13 @@ DESC = (
 WHAT = {
     "colours": "In this one: red, yellow, blue, green, pink, orange, purple and white.",
     "numbers": "In this one: counting from one, with the right number of things on screen every time.",
-    "animals": "In this one: the cow, the cat, the dog, the duck, the sheep and the bee - and the sound each one makes.",
+    "animals": "In this one: the cat, the duck, the fish and the zebra - and the sound each one makes.",
     "shapes": "In this one: circle, square, star, heart and flower.",
+    "fruit": "In this one: apple, orange, grapes and watermelon.",
+    "sky": "In this one: the sun, the moon, a rainbow and a kite.",
+    "food": "In this one: pizza, ice cream, an egg and a jar of honey.",
+    "things": "In this one: a ball, a van, a yoyo and a crown.",
+    "garden": "In this one: a tree, a leaf, a nest and an umbrella.",
 }
 
 WHAT.update({
@@ -506,7 +524,13 @@ def main():
     ap.add_argument("--variant", type=int)
     ap.add_argument("--target", type=int, default=5,
                     help="how many this channel owes for the day")
-    ap.add_argument("--no-shorts", action="store_true")
+    # Shorts are off by default now; --shorts turns them back on. Measured
+    # 2026-12-21 over the whole channel: 34 Shorts took 167 views between them,
+    # best 27, while 48 lessons took 3,466, best 588. See one_short().
+    ap.add_argument("--no-shorts", action="store_true",
+                    default=True, help=argparse.SUPPRESS)
+    ap.add_argument("--shorts", dest="no_shorts", action="store_false",
+                    help="also post a Short after each lesson (measured worse)")
     ap.add_argument("--cap", type=int, default=2,
                     help="most this one run will make up")
     a = ap.parse_args()
@@ -533,10 +557,20 @@ def main():
         one(topic, vi, led, a.dry)
         if a.dry:
             break
-        # One Short after each lesson. On a channel this new the long video
-        # gets almost no impressions - YouTube has nothing to judge it on -
-        # while a Short is handed a seed audience because that costs YouTube
-        # nothing. The Short is the door; the lesson is the room.
+        # The Short was meant to be the door and the lesson the room: a new
+        # channel's long video gets no impressions, a Short is handed a seed
+        # audience because that costs YouTube nothing.
+        #
+        # Measured 2026-12-21, the whole channel, and the theory is wrong here:
+        #
+        #     Shorts  (<60s)   n=34   167 views in total, best  27
+        #     lessons (>180s)  n=48  3,466 views in total, best 588
+        #
+        # The door brings 21 times fewer people than the room. The Shorts also
+        # took half the upload slots, repeated one title eight times on the
+        # channel page, and contributed 0.4 estimated watch hours against 182 -
+        # and watch hours are the only thing this channel is for. Off by
+        # default; --shorts brings them back if that ever changes.
         if not a.no_shorts:
             try:
                 one_short(topic, led.get("short_n", 0), led, a.dry)

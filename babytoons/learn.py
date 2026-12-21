@@ -79,16 +79,69 @@ TOPICS = {
             ("SIX", (120, 110, 255), 0, "Six! Wow, so many!"),
         ],
     },
+    # Until 2026-12-21 this taught "COW" over a plain red circle, "DOG" over a
+    # yellow one and "SHEEP" over a white one, because the only pictures the
+    # renderer had were five abstract forms. A baby cannot tell a cow from a
+    # dog when both are a coloured ball, and there is nothing there to look
+    # at either. These four are the animals that are actually drawn.
     "animals": {
         "title": "Animal Sounds",
-        "ask": "Who says this?",
+        "ask": "Who is this?",
         "items": [
-            ("COW", (255, 59, 83), 0, "Moo! Moo! The cow says moo!"),
-            ("CAT", (255, 170, 20), 3, "Meow! Meow! The cat says meow!"),
-            ("DOG", (255, 232, 32), 0, "Woof! Woof! The dog says woof!"),
-            ("DUCK", (54, 212, 110), 2, "Quack! Quack! The duck says quack!"),
-            ("SHEEP", (255, 255, 255), 3, "Baa! Baa! The sheep says baa!"),
-            ("BEE", (255, 232, 32), 2, "Bzzz! Bzzz! The busy little bee!"),
+            ("CAT", (255, 170, 20), "cat", "Meow! Meow! The cat says meow!"),
+            ("DUCK", (255, 232, 32), "duck", "Quack! Quack! The duck says quack!"),
+            ("FISH", (255, 150, 40), "fish", "The fish goes blub, blub, blub!"),
+            ("ZEBRA", (250, 250, 244), "zebra", "Stripy zebra! Black and white!"),
+        ],
+    },
+    "fruit": {
+        "title": "Learn Fruit",
+        "ask": "What fruit is this?",
+        "items": [
+            ("APPLE", (240, 54, 66), "apple", "A shiny red apple. Crunch!"),
+            ("ORANGE", (255, 150, 40), "orange", "A round orange. So juicy!"),
+            ("GRAPES", (150, 120, 230), "grapes", "Little purple grapes. Pop, pop!"),
+            ("MELON", (240, 54, 66), "watermelon", "Watermelon! Sweet and pink!"),
+        ],
+    },
+    "sky": {
+        "title": "Look at the Sky",
+        "ask": "What is in the sky?",
+        "items": [
+            ("SUN", (255, 214, 64), "sun", "The sun! Warm and bright!"),
+            ("MOON", (255, 226, 108), "moon", "The moon. Time to sleep!"),
+            ("RAINBOW", (120, 110, 255), "rainbow", "A rainbow! So many colours!"),
+            ("KITE", (255, 92, 190), "kite", "A kite, way up high!"),
+        ],
+    },
+    "food": {
+        "title": "Yummy Food",
+        "ask": "What is this?",
+        "items": [
+            ("PIZZA", (255, 170, 20), "pizza", "Pizza! Yum, yum, yum!"),
+            ("ICE CREAM", (255, 92, 190), "icecream", "Ice cream! Cold and sweet!"),
+            ("EGG", (255, 255, 255), "egg", "An egg for breakfast!"),
+            ("HONEY", (255, 170, 20), "jar", "A jar of sticky honey!"),
+        ],
+    },
+    "things": {
+        "title": "Things We Know",
+        "ask": "What is this?",
+        "items": [
+            ("BALL", (255, 59, 83), "ball", "A bouncy ball. Boing, boing!"),
+            ("VAN", (32, 190, 235), "van", "A little van. Beep, beep!"),
+            ("YOYO", (255, 92, 190), "yoyo", "A yoyo, up and down!"),
+            ("CROWN", (255, 214, 64), "crown", "A golden crown for you!"),
+        ],
+    },
+    "garden": {
+        "title": "In the Garden",
+        "ask": "What is in the garden?",
+        "items": [
+            ("TREE", (54, 212, 110), "tree", "A big green tree!"),
+            ("LEAF", (84, 196, 96), "leaf", "One little leaf. It fell down!"),
+            ("NEST", (180, 130, 80), "nest", "A nest with three tiny eggs!"),
+            ("UMBRELLA", (255, 59, 83), "umbrella", "An umbrella. Pitter, patter!"),
         ],
     },
     "shapes": {

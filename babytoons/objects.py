@@ -69,16 +69,29 @@ def cat(d, cx, cy, r, t):
 
 
 def duck(d, cx, cy, r, t):
-    _o(d, [cx - r * 1.02, cy - r * 0.18, cx + r * 0.72, cy + r * 0.92],
-       (255, 214, 64), 12)
-    _o(d, [cx + r * 0.10, cy - r * 0.96, cx + r * 1.02, cy - r * 0.04],
-       (255, 214, 64), 12)
-    d.ellipse([cx + r * 0.66, cy - r * 0.68, cx + r * 0.82, cy - r * 0.50],
-              fill=INK)
-    d.polygon([(cx + r * 0.92, cy - r * 0.54), (cx + r * 1.42, cy - r * 0.40),
-               (cx + r * 0.92, cy - r * 0.24)], fill=(255, 150, 40),
-              outline=INK)
+    """A duck in the shape a bath duck is: one body, head sunk into it.
 
+    Head and body as two separate outlined ellipses left the head floating,
+    and adding a neck between them drew a ring. Overlapping them and filling
+    the join is what makes one animal out of two circles.
+    """
+    body = (255, 214, 64)
+    d.polygon([(cx - r * 0.56, cy + r * 0.10), (cx - r * 1.16, cy - r * 0.34),
+               (cx - r * 0.46, cy - r * 0.26)], fill=body, outline=INK)
+    _o(d, [cx - r * 0.86, cy - r * 0.04, cx + r * 0.78, cy + r * 0.84],
+       body, 12)
+    _o(d, [cx + r * 0.04, cy - r * 0.92, cx + r * 0.84, cy - r * 0.12],
+       body, 12)
+    # the join: fill across both outlines so there is no seam between them
+    d.ellipse([cx + r * 0.10, cy - r * 0.60, cx + r * 0.74, cy + r * 0.30],
+              fill=body)
+    d.ellipse([cx + r * 0.46, cy - r * 0.70, cx + r * 0.64, cy - r * 0.52],
+              fill=INK)
+    d.polygon([(cx + r * 0.74, cy - r * 0.62), (cx + r * 1.22, cy - r * 0.46),
+               (cx + r * 0.74, cy - r * 0.30)], fill=(255, 150, 40),
+              outline=INK)
+    d.arc([cx - r * 0.56, cy + r * 0.10, cx + r * 0.20, cy + r * 0.66],
+          20, 160, fill=INK, width=8)            # a wing, drawn on the body
 
 def egg(d, cx, cy, r, t):
     _o(d, [cx - r * 0.78, cy - r * 1.0, cx + r * 0.78, cy + r * 0.96],
@@ -89,16 +102,24 @@ def egg(d, cx, cy, r, t):
 
 def fish(d, cx, cy, r, t):
     sw = math.sin(t * 4.0) * r * 0.10
-    d.polygon([(cx + r * 0.42, cy), (cx + r * 1.12, cy - r * 0.52 + sw),
+    d.polygon([(cx + r * 0.58, cy), (cx + r * 1.12, cy - r * 0.52 + sw),
                (cx + r * 1.12, cy + r * 0.52 + sw)],
               fill=(255, 150, 40), outline=INK)
-    _o(d, [cx - r * 1.04, cy - r * 0.62, cx + r * 0.56, cy + r * 0.62],
+    d.polygon([(cx - r * 0.30, cy - r * 0.54), (cx + r * 0.02, cy - r * 1.00),
+               (cx + r * 0.26, cy - r * 0.46)], fill=(255, 150, 40),
+              outline=INK)
+    _o(d, [cx - r * 1.10, cy - r * 0.60, cx + r * 0.66, cy + r * 0.60],
        (255, 170, 40), 12)
-    _o(d, [cx - r * 0.84, cy - r * 0.34, cx - r * 0.44, cy + r * 0.06],
+    # a small eye. The first one was a 0.22r pupil inside a 0.42r white ring,
+    # which on the contact sheet read as a hole in the fish.
+    _o(d, [cx - r * 0.84, cy - r * 0.30, cx - r * 0.54, cy + r * 0.00],
        WHITE, 7)
-    d.ellipse([cx - r * 0.74, cy - r * 0.24, cx - r * 0.54, cy - r * 0.04],
+    d.ellipse([cx - r * 0.76, cy - r * 0.22, cx - r * 0.62, cy - r * 0.08],
               fill=INK)
-
+    # The gill. Drawn across the middle of the body it came out as a large
+    # letter C sitting on the fish; it belongs just behind the head.
+    d.arc([cx - r * 0.56, cy - r * 0.46, cx - r * 0.22, cy + r * 0.46],
+          250, 110, fill=INK, width=7)
 
 def grapes(d, cx, cy, r, t):
     d.line([cx, cy - r * 0.72, cx, cy - r * 1.06], fill=(104, 70, 46),
@@ -153,24 +174,51 @@ def kite(d, cx, cy, r, t):
 
 
 def leaf(d, cx, cy, r, t):
-    d.polygon([(cx - r * 0.86, cy + r * 0.72), (cx - r * 0.20, cy - r * 0.94),
-               (cx + r * 0.86, cy - r * 0.10), (cx + r * 0.10, cy + r * 0.92)],
-              fill=(84, 196, 96), outline=INK)
-    d.line([cx - r * 0.80, cy + r * 0.68, cx + r * 0.60, cy - r * 0.34],
-           fill=(44, 136, 62), width=8)
+    """A leaf: two arcs meeting at a tip and a stalk.
 
+    The first one was a four-point polygon, which came out as a green rhombus
+    - on the contact sheet it read as a kite, and K is already a kite.
+    """
+    pts = []
+    n = 26
+    for i in range(n + 1):                       # right edge, tip to base
+        u = i / float(n)
+        y = -0.92 + 1.84 * u
+        pts.append((cx + r * (0.74 * math.sin(math.pi * u)), cy + r * y))
+    for i in range(n + 1):                       # left edge, base to tip
+        u = 1.0 - i / float(n)
+        y = -0.92 + 1.84 * u
+        pts.append((cx - r * (0.74 * math.sin(math.pi * u)), cy + r * y))
+    d.polygon(pts, fill=(84, 196, 96), outline=INK)
+    d.line([cx, cy - r * 0.86, cx, cy + r * 0.86], fill=(44, 136, 62), width=9)
+    for k in (-0.5, -0.15, 0.2, 0.55):           # veins
+        d.line([cx, cy + r * k, cx + r * 0.46, cy + r * (k - 0.26)],
+               fill=(44, 136, 62), width=6)
+        d.line([cx, cy + r * k, cx - r * 0.46, cy + r * (k - 0.26)],
+               fill=(44, 136, 62), width=6)
 
 def moon(d, cx, cy, r, t):
-    _o(d, [cx - r * 0.92, cy - r * 0.92, cx + r * 0.92, cy + r * 0.92],
-       (255, 226, 108), 12)
-    d.ellipse([cx - r * 0.36, cy - r * 1.04, cx + r * 1.30, cy + r * 0.80],
-              fill=(10, 14, 36))
-    for sx, sy, rr in ((-0.50, -0.30, 0.16), (-0.30, 0.28, 0.11),
-                       (-0.62, 0.22, 0.08)):
+    """A crescent drawn as one shape, so it needs no background to cut it out.
+
+    The first one laid a circle of night colour (10, 14, 36) over a yellow
+    disc. That works on the night backdrop it was written for and nowhere
+    else: on the lesson's own background it was a black hole with a yellow
+    rim, and on the contact sheet it read as an eclipse.
+    """
+    R, IR, off = r * 0.92, r * 0.86, r * 0.46
+    pts, n = [], 40
+    for i in range(n + 1):                       # outer rim, the long way
+        a = math.pi * (0.5 + i / float(n))
+        pts.append((cx + math.cos(a) * R, cy + math.sin(a) * R))
+    for i in range(n + 1):                       # inner bite, back again
+        a = math.pi * (1.5 - i / float(n))
+        pts.append((cx + off + math.cos(a) * IR, cy + math.sin(a) * IR))
+    d.polygon(pts, fill=(255, 226, 108), outline=INK)
+    for sx, sy, rr in ((-0.46, -0.26, 0.15), (-0.30, 0.30, 0.10),
+                       (-0.58, 0.14, 0.07)):
         d.ellipse([cx + sx * r - rr * r, cy + sy * r - rr * r,
                    cx + sx * r + rr * r, cy + sy * r + rr * r],
                   fill=(234, 198, 86))
-
 
 def nest(d, cx, cy, r, t):
     _o(d, [cx - r * 1.0, cy - r * 0.20, cx + r * 1.0, cy + r * 0.88],
@@ -307,27 +355,45 @@ def yoyo(d, cx, cy, r, t):
 
 
 def zebra(d, cx, cy, r, t):
-    _o(d, [cx - r * 0.98, cy - r * 0.30, cx + r * 0.54, cy + r * 0.62],
-       (250, 250, 244), 12)
-    _o(d, [cx + r * 0.26, cy - r * 0.98, cx + r * 1.06, cy - r * 0.18],
-       (250, 250, 244), 12)
-    for sx in (-1, 1):
-        d.polygon([(cx + r * 0.52 + sx * r * 0.12, cy - r * 0.88),
-                   (cx + r * 0.62 + sx * r * 0.12, cy - r * 1.22),
-                   (cx + r * 0.74 + sx * r * 0.12, cy - r * 0.84)],
-                  fill=(250, 250, 244), outline=INK)
-    for i in range(4):
-        x = cx - r * 0.74 + i * r * 0.34
-        d.line([x, cy - r * 0.26, x - r * 0.08, cy + r * 0.58], fill=INK,
-               width=int(r * 0.12))
-    d.ellipse([cx + r * 0.80, cy - r * 0.76, cx + r * 0.94, cy - r * 0.62],
-              fill=INK)
-    for sx in (-0.74, -0.30, 0.10, 0.42):
-        d.line([cx + sx * r, cy + r * 0.52, cx + sx * r, cy + r * 1.00],
-               fill=(250, 250, 244), width=int(r * 0.16))
-        d.line([cx + sx * r, cy + r * 0.52, cx + sx * r, cy + r * 1.00],
-               fill=INK, width=6)
+    """A zebra's face, not a zebra's body.
 
+    Two attempts at the whole animal failed the same way: a flat ellipse with
+    a head floating off one corner and four long rectangles under it, which
+    reads as a cage. The cat on this sheet is a face and is recognised at a
+    glance, so the zebra is one too - a stripe pattern on a muzzle is the
+    thing a child actually names.
+    """
+    white = (250, 250, 244)
+    for sx in (-0.52, 0.52):                     # ears, behind the head
+        d.polygon([(cx + r * sx - r * 0.22, cy - r * 0.58),
+                   (cx + r * sx, cy - r * 1.18),
+                   (cx + r * sx + r * 0.22, cy - r * 0.58)],
+                  fill=white, outline=INK)
+        d.polygon([(cx + r * sx - r * 0.10, cy - r * 0.62),
+                   (cx + r * sx, cy - r * 0.98),
+                   (cx + r * sx + r * 0.10, cy - r * 0.62)],
+                  fill=(255, 180, 180))
+    hx0, hy0, hx1, hy1 = (cx - r * 0.78, cy - r * 0.82,
+                          cx + r * 0.78, cy + r * 0.96)
+    d.ellipse([hx0, hy0, hx1, hy1], fill=white, outline=INK, width=12)
+    # the mane, and three stripes down the forehead, cut to the head
+    mx, my = cx, (hy0 + hy1) / 2.0
+    ax, ay = (hx1 - hx0) / 2.0, (hy1 - hy0) / 2.0
+    for sx in (-0.42, 0.0, 0.42):
+        x = cx + r * sx
+        u = (x - mx) / ax
+        h = ay * math.sqrt(max(0.0, 1.0 - u * u))
+        d.line([x, my - h + 6, x, my - h + r * 0.52], fill=INK,
+               width=int(r * 0.14))
+    d.ellipse([cx - r * 0.50, cy - r * 0.28, cx - r * 0.18, cy + r * 0.04],
+              fill=INK)
+    d.ellipse([cx + r * 0.18, cy - r * 0.28, cx + r * 0.50, cy + r * 0.04],
+              fill=INK)
+    _o(d, [cx - r * 0.46, cy + r * 0.24, cx + r * 0.46, cy + r * 0.92],
+       (210, 206, 196), 10)                      # muzzle
+    for sx in (-0.18, 0.18):
+        d.ellipse([cx + r * sx - r * 0.09, cy + r * 0.44,
+                   cx + r * sx + r * 0.09, cy + r * 0.64], fill=INK)
 
 def doctor(d, cx, cy, r, t):
     """The joke in 'an apple a day'. He arrives, sees the apple, and goes."""
@@ -355,3 +421,8 @@ OBJECTS = {
     "S": sun, "T": tree, "U": umbrella, "V": van, "W": watermelon,
     "X": xylophone, "Y": yoyo, "Z": zebra,
 }
+
+
+# The same 26 drawings addressed by what they are rather than by the letter
+# they start with, so a lesson can ask for a duck without going through "D".
+BY_NAME = {f.__name__: f for f in OBJECTS.values()}
