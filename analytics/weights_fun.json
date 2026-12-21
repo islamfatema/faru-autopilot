@@ -1,29 +1,27 @@
 {
  "key": "fun",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
+  "cities",
   "digestion",
   "ancient",
+  "earth",
   "astronomy",
-  "eyes",
-  "anatomy",
-  "animals",
-  "biology"
+  "eyes"
  ],
  "avoid_tags": [],
  "prefer_title_shapes": [
   "correction",
-  "comparison"
+  "plain",
+  "question"
  ],
- "prefer_length": [
-  "21-35s"
- ],
+ "prefer_length": [],
  "prefer_hours_utc": [
   "08",
   "11",
-  "05"
+  "06"
  ],
  "recovery_mode": false,
- "biggest_problem": "WEAK_SUBSCRIBE"
+ "biggest_problem": "WEAK_HOOK"
 }

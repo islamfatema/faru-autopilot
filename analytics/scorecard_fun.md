@@ -1,6 +1,6 @@
 # Subscriber scorecard - FaRu Fact
 
-Measured 2026-12-20 from YouTube Analytics. Gained and lost are both real; net is what matters.
+Measured 2026-12-21 from YouTube Analytics. Gained and lost are both real; net is what matters.
 
     CURRENT SUBSCRIBERS            46
     GAINED - LAST 7 DAYS           1
@@ -18,13 +18,13 @@ Measured 2026-12-20 from YouTube Analytics. Gained and lost are both real; net i
     subscribers              46 / 1,000        gap 954
     FAN FUNDING (the nearer gate - memberships, Super Thanks, Shopping; not ad revenue)
     subscribers            46 / 500        gap 454
-    watch hours          12.2 / 3000       gap 2987.8   long-form only
-    or Shorts views     24850 / 3000000    gap 2975150   (90 days, public count - the qualified one is roughly a quarter)
+    watch hours          12.3 / 3000       gap 2987.7   long-form only
+    or Shorts views     25215 / 3000000    gap 2974785   (90 days, public count - the qualified one is roughly a quarter)
 
     AD REVENUE (the far gate; its bar rises 1 Feb 2027)
-    watch hours (365d)       12.2 / 4,000      gap 3987.8   long-form only
-    of a 87.6 hour channel total - Shorts do not count toward this threshold
-    Shorts views (90d)        24850 / 10,000,000  gap 9975150
+    watch hours (365d)       12.3 / 4,000      gap 3987.7   long-form only
+    of a 88.4 hour channel total - Shorts do not count toward this threshold
+    Shorts views (90d)        25215 / 10,000,000  gap 9974785
 
-    at the last 28 days' rate: 2671 days to 1,000 subscribers, 69786 days to 4,000 hours
+    at the last 28 days' rate: 2671 days to 1,000 subscribers, 65680 days to 4,000 hours
 
