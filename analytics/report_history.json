@@ -1,80 +1,80 @@
 {
   "channel": "History That Explains the World",
-  "generated": "2026-12-20T11:31:25.595690+00:00",
+  "generated": "2026-12-21T14:02:36.221098+00:00",
   "subscribers": "158",
-  "total_views": "113054",
+  "total_views": "113396",
   "videos_analysed": 400,
-  "median_views_per_day": 3.05,
+  "median_views_per_day": 2.8899999999999997,
   "top_10": [
     {
       "title": "Samurai Armor Was Tied Together With Raw Silk \ud83d\udc58 #history #japan #armor",
-      "views": 235,
-      "vpd": 200.0,
+      "views": 287,
+      "vpd": 125.92,
       "verdict": "WINNER",
       "id": "oEIFCxxsclg"
     },
     {
       "title": "Why Firefighters Wear Red Helmets and Coats \ud83d\ude92 #history #shorts #safety",
       "views": 1096,
-      "vpd": 130.02,
+      "vpd": 114.91,
       "verdict": "WINNER",
       "id": "F5fENQWcfPk"
     },
     {
       "title": "Ancient Romans Taxed Urine to Fund the Treasury \ud83e\ude99 #history #rome #economy",
       "views": 1006,
-      "vpd": 96.31,
+      "vpd": 87.07,
       "verdict": "WINNER",
       "id": "6lpoTEFySKI"
     },
     {
-      "title": "Roman Legions Used Interchangeable Weapons Two Millennia Ago \ud83d\udee1\ufe0f #history #rome #military",
-      "views": 102,
-      "vpd": 76.74,
-      "verdict": "WINNER",
-      "id": "kW5jZuM3LlU"
-    },
-    {
       "title": "Ancient Romans Drank Wine Mixed With Melted Snow \ud83c\udf77 #history #rome #food",
-      "views": 491,
-      "vpd": 68.04,
+      "views": 492,
+      "vpd": 59.1,
       "verdict": "WINNER",
       "id": "-Gr_7xDrco0"
     },
     {
-      "title": "Did the Romans Reach America \ud83c\udfdb\ufe0f #history #rome #america",
-      "views": 68,
-      "vpd": 57.67,
-      "verdict": "WINNER",
-      "id": "HeLC9RPBOmA"
+      "title": "Aztec Warriors Wore Quilted Cotton Armor That Stopped Steel \ud83d\udee1\ufe0f #history #aztec #war",
+      "views": 28,
+      "vpd": 56.0,
+      "verdict": "TOO_NEW",
+      "id": "SdkF5gIQx7c"
     },
     {
       "title": "Ancient Babies Wore No Disposable Diapers \ud83d\udc76 #history #parenting #innovation",
-      "views": 1163,
-      "vpd": 55.76,
+      "views": 1164,
+      "vpd": 53.0,
       "verdict": "WINNER",
       "id": "VoqgXQ1QFvU"
     },
     {
-      "title": "Why the Alphabet Ends with XYZ \ud83d\udd24 #history #language #education",
-      "views": 101,
-      "vpd": 49.47,
-      "verdict": "WINNER",
-      "id": "jo2cVgwxc4E"
-    },
-    {
       "title": "Why Escalators Have Side Brushes \ud83e\ude9c #history #safety #engineering",
       "views": 703,
-      "vpd": 47.09,
+      "vpd": 43.85,
       "verdict": "WINNER",
       "id": "7TzKogc-9H8"
     },
     {
+      "title": "Roman Legions Used Interchangeable Weapons Two Millennia Ago \ud83d\udee1\ufe0f #history #rome #military",
+      "views": 106,
+      "vpd": 43.56,
+      "verdict": "WINNER",
+      "id": "kW5jZuM3LlU"
+    },
+    {
       "title": "Why Wedding Dresses Are Traditionally White \ud83d\udc70 #history #shorts",
       "views": 477,
-      "vpd": 46.67,
+      "vpd": 42.1,
       "verdict": "WINNER",
       "id": "8I6CBOFoHJw"
+    },
+    {
+      "title": "Aztec Warriors Wore Wooden Armor Into Battle \ud83d\udee1\ufe0f #history #aztec #war",
+      "views": 19,
+      "vpd": 38.0,
+      "verdict": "TOO_NEW",
+      "id": "QKwdJiFYcgA"
     }
   ],
   "bottom_5": [
@@ -134,22 +134,10 @@
       "rate": 1.0
     },
     {
-      "tag": "christianity",
-      "wins": 5,
-      "seen": 6,
-      "rate": 0.83
-    },
-    {
       "tag": "fitness",
       "wins": 5,
       "seen": 6,
       "rate": 0.83
-    },
-    {
-      "tag": "armor",
-      "wins": 6,
-      "seen": 8,
-      "rate": 0.75
     },
     {
       "tag": "religion",
@@ -158,7 +146,19 @@
       "rate": 0.75
     },
     {
-      "tag": "luxury",
+      "tag": "christianity",
+      "wins": 5,
+      "seen": 7,
+      "rate": 0.71
+    },
+    {
+      "tag": "exploration",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
+    },
+    {
+      "tag": "italy",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -176,33 +176,33 @@
       "rate": 0.67
     },
     {
-      "tag": "exploration",
-      "wins": 3,
-      "seen": 5,
+      "tag": "armor",
+      "wins": 6,
+      "seen": 10,
       "rate": 0.6
     },
     {
-      "tag": "army",
-      "wins": 5,
-      "seen": 9,
-      "rate": 0.56
+      "tag": "dining",
+      "wins": 3,
+      "seen": 5,
+      "rate": 0.6
     }
   ],
   "counts": {
-    "WINNER": 112,
+    "WINNER": 115,
     "AVERAGE": 133,
-    "UNDERPERFORMER": 145,
+    "UNDERPERFORMER": 142,
     "TOO_NEW": 10
   },
   "engagement_top_15": [
     {
       "title": "Ancient Romans Kept Pet Geese as Guard Dogs \ud83e\udda2 #history #rome #pets",
-      "views": 32,
+      "views": 34,
       "likes": 1,
       "comments": 1,
-      "like_rate": 31.25,
-      "comment_rate": 31.25,
-      "engagement": 187.5,
+      "like_rate": 29.41,
+      "comment_rate": 29.41,
+      "engagement": 176.47,
       "id": "tGXuXymgOmI"
     },
     {
@@ -276,16 +276,6 @@
       "id": "0kr1nQJlvxU"
     },
     {
-      "title": "Roman Roads Are Still In Use 2,000 Years Later \ud83d\ude97 #history #rome #engineering",
-      "views": 32,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 31.25,
-      "engagement": 156.25,
-      "id": "K9lWF4jWuxA"
-    },
-    {
       "title": "Ancient Romans Used Poisonous Cinnabar Paint on Their Walls \ud83c\udfa8 #history #rome #art",
       "views": 33,
       "likes": 0,
@@ -344,6 +334,16 @@
       "comment_rate": 24.39,
       "engagement": 146.34,
       "id": "K4lMfPA1DB0"
+    },
+    {
+      "title": "Why Professional Tennis Balls Are Yellow \ud83c\udfbe #history #shorts",
+      "views": 35,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 28.57,
+      "engagement": 142.86,
+      "id": "NeGblwGV0RY"
     }
   ],
   "engagement_bottom_10": [
@@ -448,5 +448,5 @@
       "id": "fV78Iq7Ix3M"
     }
   ],
-  "median_engagement": 50.51
+  "median_engagement": 49.69
 }

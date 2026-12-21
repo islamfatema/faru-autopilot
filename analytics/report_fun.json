@@ -1,78 +1,78 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-20T11:31:30.030716+00:00",
+  "generated": "2026-12-21T14:02:40.395610+00:00",
   "subscribers": "46",
-  "total_views": "45295",
+  "total_views": "45532",
   "videos_analysed": 399,
-  "median_views_per_day": 1.3450000000000002,
+  "median_views_per_day": 1.4,
   "top_10": [
     {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
-      "views": 715,
-      "vpd": 321.95,
+      "views": 710,
+      "vpd": 213.53,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 971,
-      "vpd": 183.93,
+      "views": 972,
+      "vpd": 152.17,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
-      "views": 908,
-      "vpd": 125.31,
+      "views": 909,
+      "vpd": 108.86,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
       "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
-      "views": 401,
-      "vpd": 118.52,
+      "views": 403,
+      "vpd": 89.72,
       "verdict": "WINNER",
       "id": "D1xa3PEUqKc"
     },
     {
+      "title": "Why Tennis Nets Have a Center Strap! \ud83c\udfbe #facts #sports #shorts",
+      "views": 83,
+      "vpd": 68.45,
+      "verdict": "WINNER",
+      "id": "zaaaINn61ZQ"
+    },
+    {
       "title": "Why Guitars Have Circular Sound Holes \ud83c\udfb8 #facts #physics #music",
-      "views": 158,
-      "vpd": 110.55,
+      "views": 165,
+      "vpd": 65.13,
       "verdict": "WINNER",
       "id": "08uOF_1JuJk"
     },
     {
-      "title": "Why Tornado Sirens Sound Like They're Wailing \ud83d\udea8 #facts #shorts #physics",
-      "views": 105,
-      "vpd": 73.47,
-      "verdict": "WINNER",
-      "id": "mVbYQw1lq_s"
-    },
-    {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 57.69,
+      "vpd": 53.96,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 56.24,
+      "vpd": 52.4,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
-      "title": "How Military Rations Heat Up Without Fire \ud83c\udf72 #facts #science #military",
-      "views": 70,
-      "vpd": 49.12,
+      "title": "Why Tornado Sirens Sound Like They're Wailing \ud83d\udea8 #facts #shorts #physics",
+      "views": 109,
+      "vpd": 43.03,
       "verdict": "WINNER",
-      "id": "Dt2p7dWzFQc"
+      "id": "mVbYQw1lq_s"
     },
     {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 802,
-      "vpd": 44.24,
+      "vpd": 41.7,
       "verdict": "WINNER",
       "id": "4VT0qlBq1eY"
     }
@@ -116,12 +116,6 @@
   ],
   "winning_tags": [
     {
-      "tag": "aerodynamics",
-      "wins": 4,
-      "seen": 4,
-      "rate": 1.0
-    },
-    {
       "tag": "digestion",
       "wins": 4,
       "seen": 4,
@@ -134,16 +128,10 @@
       "rate": 1.0
     },
     {
-      "tag": "music",
-      "wins": 3,
-      "seen": 3,
-      "rate": 1.0
-    },
-    {
-      "tag": "aviation",
-      "wins": 4,
-      "seen": 5,
-      "rate": 0.8
+      "tag": "aerodynamics",
+      "wins": 5,
+      "seen": 6,
+      "rate": 0.83
     },
     {
       "tag": "earth",
@@ -158,41 +146,53 @@
       "rate": 0.75
     },
     {
-      "tag": "mouth",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
-    },
-    {
       "tag": "nutrition",
       "wins": 3,
       "seen": 4,
       "rate": 0.75
     },
     {
-      "tag": "clouds",
+      "tag": "flight",
       "wins": 4,
       "seen": 6,
       "rate": 0.67
     },
     {
-      "tag": "sky",
+      "tag": "aviation",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
+    },
+    {
+      "tag": "condensation",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     },
     {
-      "tag": "flight",
+      "tag": "metal",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "music",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "egypt",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 123,
-    "AVERAGE": 135,
-    "UNDERPERFORMER": 132,
-    "TOO_NEW": 9
+    "WINNER": 113,
+    "AVERAGE": 143,
+    "UNDERPERFORMER": 137,
+    "TOO_NEW": 6
   },
   "engagement_top_15": [
     {
@@ -296,14 +296,14 @@
       "id": "W1IcvUDpNE0"
     },
     {
-      "title": "Why the Colosseum is Covered in Holes \ud83c\udfdb\ufe0f #history #rome #facts",
+      "title": "Why These Clouds Look Like UFOs \u2601\ufe0f #facts #shorts #weather",
       "views": 31,
       "likes": 0,
       "comments": 1,
       "like_rate": 0.0,
       "comment_rate": 32.26,
       "engagement": 161.29,
-      "id": "2Imhfe8FNpg"
+      "id": "QSvUGyM2bDI"
     },
     {
       "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
@@ -314,16 +314,6 @@
       "comment_rate": 26.32,
       "engagement": 157.89,
       "id": "jLaOwfga1rU"
-    },
-    {
-      "title": "How Much Bacteria Is Living Inside Your Mouth Right Now? \ud83e\udda0 #body #science #biology",
-      "views": 38,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 26.32,
-      "comment_rate": 26.32,
-      "engagement": 157.89,
-      "id": "Go19GMVIYkk"
     },
     {
       "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
@@ -344,17 +334,27 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "9APZk4QmZ28"
+    },
+    {
+      "title": "Why Credit Cards Have Raised Numbers \ud83d\udcb3 #facts #history #money",
+      "views": 33,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 30.3,
+      "engagement": 151.52,
+      "id": "4snaOUwo9S0"
     }
   ],
   "engagement_bottom_10": [
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
-      "views": 908,
+      "views": 909,
       "likes": 5,
       "comments": 1,
-      "like_rate": 5.51,
+      "like_rate": 5.5,
       "comment_rate": 1.1,
-      "engagement": 11.01,
+      "engagement": 11.0,
       "id": "UAcs9fi4O1Y"
     },
     {
@@ -369,12 +369,12 @@
     },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 971,
+      "views": 972,
       "likes": 5,
       "comments": 1,
-      "like_rate": 5.15,
+      "like_rate": 5.14,
       "comment_rate": 1.03,
-      "engagement": 10.3,
+      "engagement": 10.29,
       "id": "CECQlcBIWq8"
     },
     {
