@@ -50,7 +50,7 @@ jobs:
           # Its own slice, so it can never eat the script generator's.
           GEMINI_REQUEST_BUDGET: ${{ github.event.inputs.requests || '8' }}
         run: |
-          python tools/retitle.py --key us \
+          python tools/queue_questions.py --key us \
             --share "${{ github.event.inputs.share || '0.5' }}" \
             --requests "${{ github.event.inputs.requests || '8' }}" \
             ${{ github.event.inputs.dry_run == 'true' && '' || '--apply' }}
