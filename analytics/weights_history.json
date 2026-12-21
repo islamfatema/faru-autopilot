@@ -1,6 +1,6 @@
 {
  "key": "history",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "art",
@@ -9,8 +9,7 @@
   "army",
   "empire",
   "christianity",
-  "ancient",
-  "emperors"
+  "ancient"
  ],
  "avoid_tags": [
   "finance",
@@ -26,9 +25,10 @@
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
+  "09",
   "13",
-  "07"
+  "22"
  ],
  "recovery_mode": false,
- "biggest_problem": "WEAK_HOOK"
+ "biggest_problem": "WEAK_SUBSCRIBE"
 }
