@@ -16,9 +16,37 @@ on:
   # newly added schedule, and a workflow that never runs is the same as one
   # that does not exist. The growth loop runs every day and has for weeks, so
   # this follows it.
-  workflow_run:
-    workflows: ["Growth loop - collect, diagnose, learn, apply"]
-    types: [completed]
+  # Automatic running is OFF as of 2026-12-21. It stays dispatchable so the
+  # decision can be reversed in one click, and tools/retitle_questions.py is
+  # untouched.
+  #
+  # The premise was measured at n=15: question-titled Shorts took 22 views
+  # against 4. At n=445 that is gone - x1.0, x1.0, x0.6, x0.7 across four
+  # months, ahead in none of them, and it stays gone when the 304 videos this
+  # job itself retitled are excluded, so the job is not what erased it.
+  #
+  # Tested directly, on the 631 videos it had already retitled by 7 December
+  # against the ones it had not, matched on the views each had on that day:
+  #
+  #     views on 12-07   search views in the two weeks after
+  #                        retitled        never retitled
+  #        10-30         median  6.5        median  27.0
+  #        30-60         median  0.0        median  58.5
+  #        60+           median 75.0        median 119.0
+  #
+  #     all views gained: 235 retitled videos took 294 between them,
+  #                       241 untouched ones took 639.
+  #
+  # Behind in every band. The matching is not perfect - this job picks the
+  # weakest video in a band on purpose - so this is not proof that changing a
+  # title does harm, and there is a mechanism by which it might: a retitled
+  # video loses whatever search ranking the old words had earned. What it
+  # does rule out is the claimed benefit. It was spending 50 quota units a
+  # video, 15 a day, out of a pool shared with the uploads of three channels.
+  #
+  # workflow_run:
+  #   workflows: ["Growth loop - collect, diagnose, learn, apply"]
+  #   types: [completed]
   workflow_dispatch:
     inputs:
       channel:
