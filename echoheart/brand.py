@@ -197,7 +197,9 @@ def banner(W=2048, H=1152, with_portrait=False):
     f = _font(SCRIPT, 470)
     while f.size > 120:
         box = d.textbbox((0, 0), text, font=f)
-        if box[2] - box[0] <= 920 - shift and box[3] - box[1] <= 212:
+        # 170, not 212. The band is 338 tall and has to hold three rows:
+        # title, waveform, subtitle. At 212 the subtitle had nowhere to go.
+        if box[2] - box[0] <= 920 - shift and box[3] - box[1] <= 170:
             break
         f = _font(SCRIPT, f.size - 10)
     box = d.textbbox((0, 0), text, font=f)
@@ -211,12 +213,10 @@ def banner(W=2048, H=1152, with_portrait=False):
     d.text((tx, ty), text, font=f, fill=GOLD)
 
     # One unbroken waveform. The gap in the middle read as a missing piece.
-    base = bottom - 118
+    base = top + 223
     for i in range(54):
         fr = (i - 26.5) / 26.5
-        hgt = (16 + 52 * abs(math.sin(i * 1.63)) * (1.0 - abs(fr) ** 2 * 0.80))
-        if shift:
-            hgt = min(hgt, 46)
+        hgt = (9 + 15 * abs(math.sin(i * 1.63)) * (1.0 - abs(fr) ** 2 * 0.80))
         # With her portrait in the frame the waveform cannot stay centred on
         # the title: it ran straight across her chin. It spans from clear of
         # her disc to the heart instead.
@@ -230,12 +230,17 @@ def banner(W=2048, H=1152, with_portrait=False):
     fs = _font(SANS, 54)
     sub = "M U S I C   C H A N N E L"
     sw = d.textlength(sub, font=fs)
-    sy = bottom - 56
+    # PIL draws text from its TOP-LEFT. Taking sy as the baseline put a
+    # 54px face 70px lower than intended and YouTube cut the letters in half
+    # on the live channel page. Placed by its own box now.
+    sbox = d.textbbox((0, 0), sub, font=fs)
+    sy = (bottom - 21) - sbox[3]
     scx = cx + shift * 0.62
     d.text((scx - sw / 2, sy), sub, font=fs, fill=(246, 232, 238))
+    rule = sy + (sbox[1] + sbox[3]) / 2
     for side in (-1, 1):
-        d.line([scx + side * (sw / 2 + 34), sy + 30,
-                scx + side * (sw / 2 + 118), sy + 30],
+        d.line([scx + side * (sw / 2 + 34), rule,
+                scx + side * (sw / 2 + 118), rule],
                fill=GOLD_DEEP, width=5)
     return img
 
