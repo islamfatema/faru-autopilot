@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-21T14:02:40.395610+00:00",
+  "generated": "2026-12-22T13:22:38.396779+00:00",
   "subscribers": "46",
-  "total_views": "45532",
+  "total_views": "45693",
   "videos_analysed": 399,
-  "median_views_per_day": 1.4,
+  "median_views_per_day": 1.3450000000000002,
   "top_10": [
+    {
+      "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
+      "views": 271,
+      "vpd": 533.11,
+      "verdict": "WINNER",
+      "id": "IUxRjtYr42s"
+    },
     {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
       "views": 710,
-      "vpd": 213.53,
+      "vpd": 165.28,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 972,
-      "vpd": 152.17,
+      "views": 974,
+      "vpd": 132.37,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 909,
-      "vpd": 108.86,
+      "vpd": 97.48,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
       "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
       "views": 403,
-      "vpd": 89.72,
+      "vpd": 73.78,
       "verdict": "WINNER",
       "id": "D1xa3PEUqKc"
     },
     {
-      "title": "Why Tennis Nets Have a Center Strap! \ud83c\udfbe #facts #sports #shorts",
-      "views": 83,
-      "vpd": 68.45,
-      "verdict": "WINNER",
-      "id": "zaaaINn61ZQ"
-    },
-    {
-      "title": "Why Guitars Have Circular Sound Holes \ud83c\udfb8 #facts #physics #music",
-      "views": 165,
-      "vpd": 65.13,
-      "verdict": "WINNER",
-      "id": "08uOF_1JuJk"
-    },
-    {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 53.96,
+      "vpd": 51.06,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 52.4,
+      "vpd": 49.44,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
-      "title": "Why Tornado Sirens Sound Like They're Wailing \ud83d\udea8 #facts #shorts #physics",
-      "views": 109,
-      "vpd": 43.03,
-      "verdict": "WINNER",
-      "id": "mVbYQw1lq_s"
+      "title": "Why Cardboard Boxes Have Wavy Centers \ud83d\udce6 #facts #shorts #science",
+      "views": 24,
+      "vpd": 48.0,
+      "verdict": "TOO_NEW",
+      "id": "7ZPwYUUmj0M"
     },
     {
-      "title": "Why Your Tongue Doesn't Rest Where You Think!",
-      "views": 802,
-      "vpd": 41.7,
+      "title": "Why Guitars Have Circular Sound Holes \ud83c\udfb8 #facts #physics #music",
+      "views": 165,
+      "vpd": 47.09,
       "verdict": "WINNER",
-      "id": "4VT0qlBq1eY"
+      "id": "08uOF_1JuJk"
+    },
+    {
+      "title": "Why Tennis Nets Have a Center Strap! \ud83c\udfbe #facts #sports #shorts",
+      "views": 90,
+      "vpd": 41.22,
+      "verdict": "WINNER",
+      "id": "zaaaINn61ZQ"
     }
   ],
   "bottom_5": [
@@ -116,6 +116,12 @@
   ],
   "winning_tags": [
     {
+      "tag": "aerodynamics",
+      "wins": 6,
+      "seen": 6,
+      "rate": 1.0
+    },
+    {
       "tag": "digestion",
       "wins": 4,
       "seen": 4,
@@ -128,16 +134,16 @@
       "rate": 1.0
     },
     {
-      "tag": "aerodynamics",
+      "tag": "aviation",
       "wins": 5,
       "seen": 6,
       "rate": 0.83
     },
     {
-      "tag": "earth",
-      "wins": 6,
-      "seen": 8,
-      "rate": 0.75
+      "tag": "flight",
+      "wins": 5,
+      "seen": 6,
+      "rate": 0.83
     },
     {
       "tag": "paper",
@@ -152,15 +158,9 @@
       "rate": 0.75
     },
     {
-      "tag": "flight",
-      "wins": 4,
-      "seen": 6,
-      "rate": 0.67
-    },
-    {
-      "tag": "aviation",
-      "wins": 4,
-      "seen": 6,
+      "tag": "animals",
+      "wins": 12,
+      "seen": 18,
       "rate": 0.67
     },
     {
@@ -189,10 +189,10 @@
     }
   ],
   "counts": {
-    "WINNER": 113,
-    "AVERAGE": 143,
-    "UNDERPERFORMER": 137,
-    "TOO_NEW": 6
+    "WINNER": 119,
+    "AVERAGE": 144,
+    "UNDERPERFORMER": 129,
+    "TOO_NEW": 7
   },
   "engagement_top_15": [
     {
@@ -246,16 +246,6 @@
       "id": "iwnaZ7cP8vc"
     },
     {
-      "title": "Why Envelope Flaps Have Sweet Glue! \u2709\ufe0f #facts #history #shorts",
-      "views": 34,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 29.41,
-      "comment_rate": 29.41,
-      "engagement": 176.47,
-      "id": "pG4ojYRy-_U"
-    },
-    {
       "title": "Why do you feel cold? #body#biology#senses",
       "views": 34,
       "likes": 1,
@@ -264,6 +254,16 @@
       "comment_rate": 29.41,
       "engagement": 176.47,
       "id": "noHoNdceMzA"
+    },
+    {
+      "title": "Why Envelope Flaps Have Sweet Glue! \u2709\ufe0f #facts #history #shorts",
+      "views": 35,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 28.57,
+      "comment_rate": 28.57,
+      "engagement": 171.43,
+      "id": "pG4ojYRy-_U"
     },
     {
       "title": "Does your pillow double in weight? #home#science#facts",
@@ -316,6 +316,16 @@
       "id": "jLaOwfga1rU"
     },
     {
+      "title": "Why Rubber Bands Snap Back Into Shape \ud83e\udea2 #facts #shorts #science",
+      "views": 32,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 31.25,
+      "engagement": 156.25,
+      "id": "7stqlrMKfXA"
+    },
+    {
       "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
       "views": 32,
       "likes": 0,
@@ -334,16 +344,6 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "9APZk4QmZ28"
-    },
-    {
-      "title": "Why Credit Cards Have Raised Numbers \ud83d\udcb3 #facts #history #money",
-      "views": 33,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 30.3,
-      "engagement": 151.52,
-      "id": "4snaOUwo9S0"
     }
   ],
   "engagement_bottom_10": [
@@ -369,12 +369,12 @@
     },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 972,
+      "views": 974,
       "likes": 5,
       "comments": 1,
-      "like_rate": 5.14,
+      "like_rate": 5.13,
       "comment_rate": 1.03,
-      "engagement": 10.29,
+      "engagement": 10.27,
       "id": "CECQlcBIWq8"
     },
     {
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 73.53
+  "median_engagement": 71.43
 }
