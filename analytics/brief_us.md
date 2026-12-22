@@ -1,12 +1,12 @@
 # What the numbers say about Rise With Fate
 
-Measured on 2026-12-21 from 161 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
+Measured on 2026-12-22 from 167 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
 
-    median views per Short      60
+    median views per Short      55
     median percent viewed       56.0
-    median subscribers per 1k   1.62
-    median comments per 1k      16.06
-    median shares per 1k        1.05
+    median subscribers per 1k   1.56
+    median comments per 1k      16.18
+    median shares per 1k        1.01
 
 ## The one thing to fix now: weak hook
 
@@ -18,31 +18,27 @@ This channel's own numbers prefer **<=20s** Shorts. Write the next batch to that
 
 ## More of this - it is beating the channel median
 
-- hour_utc **11** (4 videos): views 175.5 vs 60 median, subs/1k 4.22 vs 1.62
-- tag **connection** (15 videos): views 150 vs 60 median
-- tag **comfort** (3 videos): views 105 vs 60 median
-- tag **biology** (7 videos): views 104 vs 60 median
-- tag **healing** (17 videos): views 96 vs 60 median
-- tag **emotions** (7 videos): views 86 vs 60 median
-- tag **habits** (32 videos): views 84.0 vs 60 median
-- title **question** (54 videos): views 83.0 vs 60 median
+- hour_utc **11** (4 videos): views 175.5 vs 55 median, subs/1k 4.22 vs 1.56
+- tag **comfort** (3 videos): views 105 vs 55 median
+- tag **biology** (7 videos): views 104 vs 55 median
+- tag **healing** (17 videos): views 96 vs 55 median
+- tag **emotions** (7 videos): views 86 vs 55 median
+- tag **habits** (32 videos): views 84.0 vs 55 median
+- hour_utc **20** (5 videos): views 81 vs 55 median
+- title **question** (54 videos): views 80.5 vs 55 median
 
 ## Stop making this - it has already been tested and lost
 
-- title **comparison** (3 videos): views 32 vs 60 median, 3 of 3 diagnosed as failures
-
-## RECOVERY MODE
-
-Recent uploads are doing materially worse than this channel's own earlier normal. Do not produce more of the same shape. Write the next batch changing the weakest variable named above - a different subject family, a different opening, a different length - and keep the batch small enough to read the result within a week.
+- title **comparison** (3 videos): views 32 vs 55 median, 3 of 3 diagnosed as failures
 
 ## What won, and what to build from it
 
+- **Hold Your Own Stillness 🧘‍♂️ #presence #selfcare #peace** - 99% viewed vs 56% median
 - **Why Your Ears Keep Ringing #health #mindfulness #awareness** - 127% viewed vs 56% median
 - **Waking Up To Pee Isn't A Weak Bladder #health #sleep #mindset** - 71% viewed vs 56% median
 - **Design Your Own Future Blueprint 🗺️ #vision #creation #clarity** - views 329 - above this channel's best fifth (148)
 - **Your Goal Is Not The Hardest Part 🎯 #action #process #shorts** - views 191 - above this channel's best fifth (148)
 - **Apologizing Too Much Erodes Your Worth #selfrespect #boundaries #coura** - 112% viewed vs 56% median
-- **Your 'Ugly' Is A Feeling, Not A Fact #selfworth #authenticity #mindset** - 97% viewed vs 56% median
 
 Scale the principle, not the video: the same shape and length on a new subject in the same family, and a long-form on the subject that won.
 
