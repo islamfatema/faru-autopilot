@@ -55,8 +55,10 @@ TITLES = {
                 "Baby Learns Colours", "Colour Song for Kids"],
     "numbers": ["Learn to Count 1 to 5", "Counting for Babies",
                 "Numbers for Toddlers", "Count With Me"],
-    "animals": ["Animal Sounds for Babies", "What Does the Cow Say?",
-                "Learn Animal Sounds", "Farm Animal Sounds for Kids"],
+    # No cow and no farm: this lesson is a cat, a duck, a fish and a zebra.
+    # Two of these titles promised an animal that is not in the video.
+    "animals": ["Animal Sounds for Babies", "What Does the Duck Say?",
+                "Learn Animal Sounds", "Cat Duck Fish and Zebra for Kids"],
     "shapes": ["Learn Shapes for Babies", "Shapes for Toddlers",
                "Baby Learns Shapes", "Fun Shapes for Kids"],
     # Added 2026-12-21 with the lessons that use the real drawings rather
@@ -72,6 +74,13 @@ TITLES = {
                "Baby Learns First Words", "Things We Know for Kids"],
     "garden": ["In the Garden for Babies", "Garden Words for Toddlers",
                "Baby Learns the Garden", "Nature Words for Kids"],
+    # Added 2026-12-21 with twelve new drawings.
+    "vehicles": ["Things That Go for Babies", "Car Bus Train and Boat",
+                 "Baby Learns Vehicles", "Transport Words for Toddlers"],
+    "flying": ["Little Flyers for Babies", "Bird Butterfly Bee and Ladybug",
+               "Baby Learns Bugs and Birds", "Flying Friends for Toddlers"],
+    "weather": ["What Is the Weather? for Babies", "Cloud Rain Snow and Star",
+                "Baby Learns the Weather", "Weather Words for Toddlers"],
 }
 
 # The alphabet, as lessons long enough to count. A single letter is about
@@ -108,8 +117,8 @@ DESC = (
 )
 
 WHAT = {
-    "colours": "In this one: red, yellow, blue, green, pink, orange, purple and white.",
-    "numbers": "In this one: counting from one, with the right number of things on screen every time.",
+    "colours": "In this one: red, yellow, blue, green, pink, orange, purple and white - each one on a real thing a baby already knows.",
+    "numbers": "In this one: counting from one to six - balls, ducks, apples, stars, fish and bees, the right number on screen every time.",
     "animals": "In this one: the cat, the duck, the fish and the zebra - and the sound each one makes.",
     "shapes": "In this one: circle, square, star, heart and flower.",
     "fruit": "In this one: apple, orange, grapes and watermelon.",
@@ -117,6 +126,9 @@ WHAT = {
     "food": "In this one: pizza, ice cream, an egg and a jar of honey.",
     "things": "In this one: a ball, a van, a yoyo and a crown.",
     "garden": "In this one: a tree, a leaf, a nest and an umbrella.",
+    "vehicles": "In this one: a car, a bus, a train and a boat - with the sound each one makes.",
+    "flying": "In this one: a bird, a butterfly, a bee and a ladybug.",
+    "weather": "In this one: a cloud, the rain, the snow and a star.",
 }
 
 WHAT.update({

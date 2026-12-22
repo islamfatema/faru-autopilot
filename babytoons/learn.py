@@ -57,26 +57,26 @@ TOPICS = {
         "title": "Learn Colours",
         "ask": "What colour is this?",
         "items": [
-            ("RED", (255, 59, 83), 0, "Red like a big round apple!"),
-            ("YELLOW", (255, 232, 32), 2, "Yellow like the sunshine!"),
-            ("BLUE", (32, 190, 235), 4, "Blue like the deep blue sea!"),
-            ("GREEN", (54, 212, 110), 3, "Green like the grass outside!"),
-            ("PINK", (255, 92, 190), 4, "Pink like a tiny piggy!"),
-            ("ORANGE", (255, 170, 20), 1, "Orange like a juicy orange!"),
-            ("PURPLE", (120, 110, 255), 2, "Purple like a sweet grape!"),
-            ("WHITE", (255, 255, 255), 0, "White like fluffy fresh snow!"),
+            ("RED", (255, 59, 83), "apple", "Red like a big round apple!"),
+            ("YELLOW", (255, 232, 32), "sun", "Yellow like the sunshine!"),
+            ("BLUE", (32, 190, 235), "raindrop", "Blue like a raindrop falling down!"),
+            ("GREEN", (54, 212, 110), "leaf", "Green like a leaf on the tree!"),
+            ("PINK", (255, 92, 190), "butterfly", "Pink like a butterfly's wings!"),
+            ("ORANGE", (255, 170, 20), "orange", "Orange like a juicy orange!"),
+            ("PURPLE", (120, 110, 255), "grapes", "Purple like a sweet grape!"),
+            ("WHITE", (255, 255, 255), "cloud", "White like a fluffy cloud!"),
         ],
     },
     "numbers": {
         "title": "Learn to Count",
         "ask": "How many can you see?",
         "items": [
-            ("ONE", (255, 59, 83), 0, "One little ball. Just one!"),
-            ("TWO", (255, 170, 20), 1, "Two! One and one makes two!"),
-            ("THREE", (255, 232, 32), 2, "Three! Can you count them?"),
-            ("FOUR", (54, 212, 110), 3, "Four! That is a lot!"),
-            ("FIVE", (32, 190, 235), 4, "Five! Like fingers on your hand!"),
-            ("SIX", (120, 110, 255), 0, "Six! Wow, so many!"),
+            ("ONE", (255, 59, 83), "ball", "One little ball. Just one!"),
+            ("TWO", (255, 170, 20), "duck", "Two ducks! One and one makes two!"),
+            ("THREE", (255, 232, 32), "apple", "Three apples! Can you count them?"),
+            ("FOUR", (54, 212, 110), "star", "Four stars! That is a lot!"),
+            ("FIVE", (32, 190, 235), "fish", "Five fish! Like fingers on your hand!"),
+            ("SIX", (120, 110, 255), "bee", "Six busy bees! Wow, so many!"),
         ],
     },
     # Until 2026-12-21 this taught "COW" over a plain red circle, "DOG" over a
@@ -150,12 +150,52 @@ TOPICS = {
         "items": [
             ("CIRCLE", (255, 59, 83), 0, "A circle! Round and round!"),
             ("SQUARE", (32, 190, 235), 1, "A square! Four straight sides!"),
-            ("STAR", (255, 232, 32), 2, "A star! It shines up high!"),
-            ("HEART", (255, 92, 190), 4, "A heart! I love you too!"),
+            ("STAR", (255, 232, 32), "star", "A star! It shines up high!"),
+            ("HEART", (255, 92, 190), "heart", "A heart! I love you too!"),
             ("FLOWER", (54, 212, 110), 3, "A flower! It smells so sweet!"),
         ],
     },
+    # Added 2026-12-21 with twelve new drawings. LuluLand converts 4.4
+    # subscribers per thousand views where the three Shorts channels manage
+    # 0.6 to 1.4, and it had ten days of material left.
+    "vehicles": {
+        "title": "Things That Go",
+        "ask": "What is this?",
+        "items": [
+            ("CAR", (255, 76, 92), "car", "Beep beep! The car goes beep!"),
+            ("BUS", (255, 196, 32), "bus", "The big bus goes round and round!"),
+            ("TRAIN", (72, 148, 255), "train", "Choo choo! Here comes the train!"),
+            ("BOAT", (188, 108, 62), "boat", "The boat floats on the water!"),
+        ],
+    },
+    "flying": {
+        "title": "Little Flyers",
+        "ask": "Who is flying?",
+        "items": [
+            ("BIRD", (72, 158, 255), "bird", "Tweet tweet! The bird can fly!"),
+            ("BUTTERFLY", (255, 120, 190), "butterfly", "A butterfly! Flutter, flutter!"),
+            ("BEE", (255, 206, 36), "bee", "Buzz buzz! The busy little bee!"),
+            ("LADYBUG", (255, 62, 74), "ladybug", "A ladybug! Count the spots!"),
+        ],
+    },
+    "weather": {
+        "title": "What Is the Weather?",
+        "ask": "What is the weather?",
+        "items": [
+            ("CLOUD", (255, 255, 255), "cloud", "A fluffy white cloud up high!"),
+            ("RAIN", (72, 180, 255), "raindrop", "Drip drop! The rain comes down!"),
+            ("SNOW", (146, 220, 255), "snowflake", "Snow! So cold and so soft!"),
+            ("STAR", (255, 224, 56), "star", "A star! It comes out at night!"),
+        ],
+    },
 }
+
+
+# The ground the whole lesson sits on. It was near-black: a baby lesson drawn
+# as a dim oval on a cinema backdrop. Every drawing carries its own dark
+# outline, and the spoken word is set with a nine-pixel dark stroke, so both
+# read better on a light ground than they did on the old one.
+CREAM = (255, 250, 238)
 
 
 def font(size):
@@ -192,7 +232,10 @@ def confetti(s, t, n=26):
         cy = p * s.h
         c = SEN.POP[i % len(SEN.POP)]
         r = 16 + (i % 3) * 9
-        s.d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=c)
+        # Outlined, because a white or yellow dot is invisible
+        # on the light ground the lesson now uses.
+        s.d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=c,
+                    outline=(54, 46, 62), width=3)
 
 
 def host(s, u, mood="watch"):
@@ -237,10 +280,10 @@ def segment_frames(s_dir, idx0, item, ask_secs, reveal_secs, fun_secs, kind):
     # 1 + 2: the question, and the box wobbling with something inside it
     for i in range(total_ask):
         u = i / float(total_ask)
-        s = D.Scene(bg=(8, 8, 14))
-        s.d.rectangle([0, 0, s.w, s.h], fill=(8, 8, 14))
+        s = D.Scene(bg=CREAM)
+        s.d.rectangle([0, 0, s.w, s.h], fill=CREAM)
         hue = (u * 0.4) % 1.0
-        r, g, b = colorsys.hsv_to_rgb(hue, 0.5, 0.2)
+        r, g, b = colorsys.hsv_to_rgb(hue, 0.30, 0.99)
         s.d.ellipse([-s.w * 0.4, s.h * 0.1, s.w * 1.4, s.h * 0.9],
                     fill=(int(r * 255), int(g * 255), int(b * 255)))
         wob = math.sin(u * 2 * math.pi * 6) * 26 * (0.4 + u)
@@ -258,10 +301,10 @@ def segment_frames(s_dir, idx0, item, ask_secs, reveal_secs, fun_secs, kind):
     # 3: the lid flies off and the thing bursts out
     for i in range(total_rev):
         u = i / float(total_rev)
-        s = D.Scene(bg=(8, 8, 14))
-        s.d.rectangle([0, 0, s.w, s.h], fill=(8, 8, 14))
+        s = D.Scene(bg=CREAM)
+        s.d.rectangle([0, 0, s.w, s.h], fill=CREAM)
         hue = (0.1 + u * 0.5) % 1.0
-        r, g, b = colorsys.hsv_to_rgb(hue, 0.5, 0.22)
+        r, g, b = colorsys.hsv_to_rgb(hue, 0.30, 0.99)
         s.d.ellipse([-s.w * 0.4, s.h * 0.1, s.w * 1.4, s.h * 0.9],
                     fill=(int(r * 255), int(g * 255), int(b * 255)))
         if u < 0.5:
@@ -293,10 +336,10 @@ def segment_frames(s_dir, idx0, item, ask_secs, reveal_secs, fun_secs, kind):
     # 4 + 5: it dances while the silly line plays, and the screen celebrates
     for i in range(total_fun):
         u = i / float(total_fun)
-        s = D.Scene(bg=(8, 8, 14))
-        s.d.rectangle([0, 0, s.w, s.h], fill=(8, 8, 14))
+        s = D.Scene(bg=CREAM)
+        s.d.rectangle([0, 0, s.w, s.h], fill=CREAM)
         hue = (0.35 + u * 0.8) % 1.0
-        r, g, b = colorsys.hsv_to_rgb(hue, 0.55, 0.24)
+        r, g, b = colorsys.hsv_to_rgb(hue, 0.30, 0.99)
         s.d.ellipse([-s.w * 0.4, s.h * 0.1, s.w * 1.4, s.h * 0.9],
                     fill=(int(r * 255), int(g * 255), int(b * 255)))
         confetti(s, u * 2.0)

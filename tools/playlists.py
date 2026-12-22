@@ -64,6 +64,19 @@ PLAYLISTS = {
 }
 
 
+# A kids channel has no documentaries and no "best of" - a parent is looking
+# for a lesson by name. LuluLand's every lesson runs past DOC_SECONDS, so the
+# generic titles would have filed sixty nursery videos under "Documentaries".
+PLAYLIST_TITLES = {
+    "LuluLand Baby": {
+        "documentaries": ("Full Lessons - 5 Minutes and Up",
+                          "The long ones. Put one on and let it play."),
+        "start_here": ("Start Here - Baby's Favourites",
+                       "New here? These are the ones babies watched most."),
+    },
+}
+
+
 BANKS = {"FaRu Fact": ("autopilot_fun/scripts_fun.json", "Facts That Sound Fake"),
          "Rise With Fate": ("autopilot_us/scripts_us.json", "Your Mind, Measured"),
          "History That Explains the World":
@@ -277,6 +290,9 @@ def main():
 
     budget = a.limit
     for key, spec in PLAYLISTS.items():
+        over = PLAYLIST_TITLES.get(name, {}).get(key)
+        if over:
+            spec = dict(spec, title=over[0], description=over[1])
         picks = want[key]
         if not picks:
             print("\n%s: nothing to put in it yet" % spec["title"])

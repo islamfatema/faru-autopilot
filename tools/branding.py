@@ -75,17 +75,34 @@ DESCRIPTIONS = {
         "Subscribe if you have ever finished a history lesson thinking that "
         "cannot be the whole story."
     ),
+    "baby": (
+        "Gentle learning videos for babies and toddlers.\n\n"
+        "Colours, counting, animals, the alphabet, things that go - each one "
+        "drawn by hand, named clearly and said slowly, with a friendly face "
+        "asking the question before it gives the answer.\n\n"
+        "No shouting, no flashing, nothing sold to your child. New lessons "
+        "every day, five minutes and up, so you can put one on and let it "
+        "play."
+    ),
 }
 
 KEYWORDS = {
     "fun": "facts surprising facts true facts science trivia did you know",
     "us": "motivation discipline mindset self improvement focus habits",
     "history": "history documentary empires ancient history world history money",
+    "baby": "learn colours for babies counting for toddlers abc nursery toddler learning",
 }
 
 # Which playlists to feature on the homepage, in order. Best work first: a
 # first-time visitor should not have to scroll past this week's uploads.
 SECTIONS = ["Start Here - Best of the Channel", "Documentaries"]
+
+# LuluLand's playlists are named for what they are: see PLAYLIST_TITLES in
+# tools/playlists.py. Featuring a section that does not exist does nothing,
+# so each channel names its own.
+SECTIONS_BY_KEY = {
+    "baby": ["Start Here - Baby's Favourites", "Full Lessons - 5 Minutes and Up"],
+}
 
 
 def _open(req, timeout=120):
@@ -290,7 +307,7 @@ def main():
     print("  existing sections: %d" % len(have.get("items", [])))
 
     pos = len(have.get("items", []))
-    for title in SECTIONS:
+    for title in SECTIONS_BY_KEY.get(a.channel, SECTIONS):
         pid = pls.get(title)
         if not pid:
             print("  %-38s playlist does not exist yet" % title)
