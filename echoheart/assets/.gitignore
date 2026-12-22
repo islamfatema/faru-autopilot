@@ -1,0 +1,7 @@
+# Fatema's original artwork. It has a photograph of a person in it, and this
+# repository is public, so the file stays on her machine. brand.py needs it
+# only to rebuild the channel picture; the banner it draws from scratch.
+source_banner.jpg
+# Built from it, so it carries the same photograph.
+channel_picture.png
+_*.png

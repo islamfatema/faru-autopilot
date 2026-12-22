@@ -1,0 +1,187 @@
+# -*- coding: utf-8 -*-
+"""Echo Heart's channel picture and banner.
+
+The picture is Fatema's own artwork, fitted whole inside the circle YouTube
+crops it to - 16:9 in a circle leaves room for 696x392, so nothing of hers is
+cut away.
+
+The banner is drawn here in the colours sampled from that artwork: the gold of
+its lettering, the pink of its neon heart, and the plum-black behind both.
+Everything that has to be read sits inside 1235x338 at the centre, which is
+all a phone ever shows of a 2048x1152 banner.
+"""
+import math
+import os
+import sys
+
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ASSETS = os.path.join(HERE, "assets")
+SOURCE = os.path.join(ASSETS, "source_banner.jpg")
+
+# Sampled from her artwork, not chosen.
+GOLD = (254, 218, 154)
+GOLD_DEEP = (212, 162, 86)
+PINK = (247, 203, 216)
+NEON = (255, 108, 164)
+PLUM = (51, 28, 46)
+INK = (26, 16, 15)
+
+SCRIPT = "C:/Windows/Fonts/Gabriola.ttf"
+SANS = "C:/Windows/Fonts/segoeuib.ttf"
+SANS_ALT = "C:/Windows/Fonts/arialbd.ttf"
+
+
+def _font(path, size, fallback=SANS_ALT):
+    for p in (path, fallback):
+        try:
+            return ImageFont.truetype(p, size)
+        except Exception:
+            continue
+    return ImageFont.load_default()
+
+
+def picture(size=800):
+    """Her artwork, whole, inside the circle. Nothing cropped."""
+    if not os.path.exists(SOURCE):
+        raise SystemExit(
+            "echoheart/assets/source_banner.jpg is missing. It is deliberately "
+            "not in this public repository - it holds a photograph. Put her "
+            "original artwork there to rebuild the channel picture; the banner "
+            "needs nothing and builds on its own.")
+    src = Image.open(SOURCE).convert("RGB")
+    out = Image.new("RGB", (size, size), INK)
+    # A soft, darkened blow-up of her own image behind it, so the corners are
+    # hers too rather than a flat block of colour.
+    back = src.resize((size, int(size * src.height / src.width)), Image.LANCZOS)
+    back = back.filter(ImageFilter.GaussianBlur(size * 0.05))
+    back = Image.blend(Image.new("RGB", back.size, INK), back, 0.45)
+    out.paste(back, (0, (size - back.height) // 2))
+    # The largest 16:9 rectangle that fits inside a circle of this diameter.
+    w = int(size / math.sqrt(1.0 + (9.0 / 16.0) ** 2)) - 6
+    h = int(w * 9.0 / 16.0)
+    out.paste(src.resize((w, h), Image.LANCZOS), ((size - w) // 2,
+                                                  (size - h) // 2))
+    return out
+
+
+def _bloom(img, draw_fn, blur, strength=1.0):
+    """Add a glow to img. ADDED, not blended.
+
+    Image.blend(base, glow, 0.85) keeps only 15% of the base, so the plum
+    behind the banner was being erased by its own glow and the whole thing
+    came out flat black.
+    """
+    layer = Image.new("RGB", img.size, (0, 0, 0))
+    draw_fn(ImageDraw.Draw(layer))
+    layer = layer.filter(ImageFilter.GaussianBlur(blur))
+    if strength != 1.0:
+        layer = layer.point(lambda v: int(min(255, v * strength)))
+    return ImageChops.add(img, layer)
+
+
+def _heart(d, cx, cy, r, fill):
+    """Filled, always. Outlined, it drew a triangle with two loose arcs."""
+    lobe = r * 0.54
+    top = cy - r * 0.26
+    d.polygon([(cx - r * 0.97, top - lobe * 0.10),
+               (cx + r * 0.97, top - lobe * 0.10),
+               (cx, cy + r * 0.86)], fill=fill)
+    for sx in (-1, 1):
+        d.ellipse([cx + sx * r * 0.44 - lobe, top - lobe,
+                   cx + sx * r * 0.44 + lobe, top + lobe], fill=fill)
+
+
+# What a phone shows of a 2048x1152 banner: 1235x338, dead centre. Every
+# readable thing on this banner is inside it.
+SAFE_W, SAFE_H = 1235, 338
+
+
+def banner(W=2048, H=1152):
+    img = Image.new("RGB", (W, H), INK)
+    d = ImageDraw.Draw(img)
+    # Plum light pooling at the centre, falling to black at the edges.
+    for i in range(160):
+        t = i / 159.0
+        rw, rh = W * (0.96 - t * 0.70), H * (1.25 - t * 0.92)
+        col = tuple(int(INK[k] + (PLUM[k] - INK[k]) * (t ** 0.8) * 2.1)
+                    for k in range(3))
+        d.ellipse([W / 2 - rw / 2, H / 2 - rh / 2,
+                   W / 2 + rw / 2, H / 2 + rh / 2], fill=col)
+
+    # The arc sits low enough that its ends run off the bottom corners
+    # rather than cutting across the top ones.
+    ARC = [int(-W * 0.14), int(-H * 0.16), int(W * 1.14), int(H * 1.95)]
+    img = _bloom(img, lambda dd: dd.arc(ARC, 204, 336, fill=(236, 120, 162),
+                                        width=int(H * 0.022)), H * 0.030, 1.1)
+    d = ImageDraw.Draw(img)
+    d.arc(ARC, 204, 336, fill=(255, 196, 214), width=int(H * 0.009))
+
+    cx, cy = W // 2, H // 2
+    top = cy - SAFE_H // 2          # 407
+    bottom = cy + SAFE_H // 2       # 745
+
+    # Clear of the final "t" of Heart, which it was sitting on top of.
+    hx, hy, hr = cx + 528, top + 96, 78
+    img = _bloom(img, lambda dd: _heart(dd, hx, hy, hr, (226, 74, 130)), 30, 1.3)
+    d = ImageDraw.Draw(img)
+    _heart(d, hx, hy, hr, NEON)
+    _heart(d, hx, hy - hr * 0.06, hr * 0.74, (255, 222, 236))
+
+    # Measured, not guessed. Gabriola carries a lot of empty leading above
+    # its capitals, so a y chosen by eye put the tops of E and H outside the
+    # safe box - cut off on every phone.
+    text = "Echo Heart"
+    f = _font(SCRIPT, 470)
+    while f.size > 120:
+        box = d.textbbox((0, 0), text, font=f)
+        if box[2] - box[0] <= 920 and box[3] - box[1] <= 212:
+            break
+        f = _font(SCRIPT, f.size - 10)
+    box = d.textbbox((0, 0), text, font=f)
+    tx = cx - (box[2] + box[0]) / 2 - 56
+    ty = top + 26 - box[1]
+
+    img = _bloom(img, lambda dd: dd.text((tx, ty), text, font=f,
+                                         fill=GOLD_DEEP), 24, 0.85)
+    d = ImageDraw.Draw(img)
+    d.text((tx + 5, ty + 6), text, font=f, fill=(74, 44, 20))
+    d.text((tx, ty), text, font=f, fill=GOLD)
+
+    # One unbroken waveform. The gap in the middle read as a missing piece.
+    base = bottom - 118
+    for i in range(54):
+        fr = (i - 26.5) / 26.5
+        hgt = (16 + 52 * abs(math.sin(i * 1.63)) * (1.0 - abs(fr) ** 2 * 0.80))
+        x = cx + fr * 540
+        d.rounded_rectangle([int(x - 5), int(base - hgt), int(x + 5),
+                             int(base + hgt)], radius=5,
+                            fill=GOLD if i % 3 else PINK)
+
+    fs = _font(SANS, 54)
+    sub = "M U S I C   C H A N N E L"
+    sw = d.textlength(sub, font=fs)
+    sy = bottom - 56
+    d.text((cx - sw / 2, sy), sub, font=fs, fill=(246, 232, 238))
+    for side in (-1, 1):
+        d.line([cx + side * (sw / 2 + 34), sy + 30,
+                cx + side * (sw / 2 + 118), sy + 30],
+               fill=GOLD_DEEP, width=5)
+    return img
+
+
+def main():
+    os.makedirs(ASSETS, exist_ok=True)
+    banner().save(os.path.join(ASSETS, "channel_banner.png"))
+    print("channel_banner.png 2048x1152")
+    if os.path.exists(SOURCE):
+        picture().save(os.path.join(ASSETS, "channel_picture.png"))
+        print("channel_picture.png 800x800")
+    else:
+        print("channel_picture.png skipped: source_banner.jpg is not here")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
