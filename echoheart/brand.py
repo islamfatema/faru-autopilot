@@ -19,6 +19,10 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "assets")
 SOURCE = os.path.join(ASSETS, "source_banner.jpg")
+# Her square artwork with her face in it. The wide banner above is cropped at
+# the shoulders and has no face anywhere in the frame, so nothing fitted from
+# it could ever show one.
+PORTRAIT = os.path.join(HERE, "photo", "echoheart_round.jpg")
 
 # Sampled from her artwork, not chosen.
 GOLD = (254, 218, 154)
@@ -44,6 +48,8 @@ def _font(path, size, fallback=SANS_ALT):
 
 def picture(size=800):
     """Her artwork, whole, inside the circle. Nothing cropped."""
+    if os.path.exists(PORTRAIT):
+        return _portrait_picture(size)
     if not os.path.exists(SOURCE):
         raise SystemExit(
             "echoheart/assets/source_banner.jpg is missing. It is deliberately "
@@ -64,6 +70,24 @@ def picture(size=800):
     out.paste(src.resize((w, h), Image.LANCZOS), ((size - w) // 2,
                                                   (size - h) // 2))
     return out
+
+
+def _portrait_picture(size):
+    """Her round design, kept clear of YouTube's circular crop.
+
+    Its glowing ring runs right to the edge of the square - measured at 0 to
+    2.2% in on the four sides - so a circle inscribed in that square shaves
+    it. The design is set at 94% and the margin filled from her own image,
+    blurred, so the whole ring survives with air around it.
+    """
+    src = Image.open(PORTRAIT).convert("RGB")
+    inner = int(size * 0.94)
+    back = src.resize((size, size), Image.LANCZOS)
+    back = back.filter(ImageFilter.GaussianBlur(size * 0.06))
+    back = Image.blend(Image.new("RGB", back.size, INK), back, 0.55)
+    back.paste(src.resize((inner, inner), Image.LANCZOS),
+               ((size - inner) // 2, (size - inner) // 2))
+    return back
 
 
 def _bloom(img, draw_fn, blur, strength=1.0):
@@ -98,7 +122,30 @@ def _heart(d, cx, cy, r, fill):
 SAFE_W, SAFE_H = 1235, 338
 
 
-def banner(W=2048, H=1152):
+def _her(size):
+    """Her face from the square artwork, as a disc that fades into the field.
+
+    A hard circle stamped on a gradient reads as a sticker; the alpha is run
+    down over the outer eighth so the edge dissolves instead.
+    """
+    src = Image.open(PORTRAIT).convert("RGB")
+    W = src.width
+    # Head and shoulders, measured off her composition, not the whole square -
+    # at banner scale the full square would put her face at about 90px.
+    box = (int(W * 0.22), int(W * 0.05), int(W * 0.72), int(W * 0.55))
+    face = src.crop(box).resize((size, size), Image.LANCZOS)
+    mask = Image.new("L", (size, size), 0)
+    md = ImageDraw.Draw(mask)
+    steps = max(1, size // 8)
+    for i in range(steps):
+        v = int(255 * (i + 1) / steps)
+        r = size / 2 - (steps - 1 - i) * 0.5
+        md.ellipse([size / 2 - r, size / 2 - r, size / 2 + r, size / 2 + r],
+                   fill=v)
+    return face, mask
+
+
+def banner(W=2048, H=1152, with_portrait=False):
     img = Image.new("RGB", (W, H), INK)
     d = ImageDraw.Draw(img)
     # Plum light pooling at the centre, falling to black at the edges.
@@ -123,7 +170,7 @@ def banner(W=2048, H=1152):
     bottom = cy + SAFE_H // 2       # 745
 
     # Clear of the final "t" of Heart, which it was sitting on top of.
-    hx, hy, hr = cx + 528, top + 96, 78
+    hx, hy, hr = cx + 528, top + 96, 78  # moved with the title below
     img = _bloom(img, lambda dd: _heart(dd, hx, hy, hr, (226, 74, 130)), 30, 1.3)
     d = ImageDraw.Draw(img)
     _heart(d, hx, hy, hr, NEON)
@@ -133,14 +180,28 @@ def banner(W=2048, H=1152):
     # its capitals, so a y chosen by eye put the tops of E and H outside the
     # safe box - cut off on every phone.
     text = "Echo Heart"
+    shift = 0
+    if with_portrait:
+        d_ = 318
+        px, py = cx - 430, top + SAFE_H // 2 - 6
+        face, mask = _her(d_)
+        img = _bloom(img, lambda dd: dd.ellipse(
+            [px - d_ // 2 - 8, py - d_ // 2 - 8,
+             px + d_ // 2 + 8, py + d_ // 2 + 8], fill=(150, 70, 100)), 22, 1.0)
+        img.paste(face, (px - d_ // 2, py - d_ // 2), mask)
+        d = ImageDraw.Draw(img)
+        d.ellipse([px - d_ // 2, py - d_ // 2, px + d_ // 2, py + d_ // 2],
+                  outline=GOLD, width=5)
+        shift = 210
+
     f = _font(SCRIPT, 470)
     while f.size > 120:
         box = d.textbbox((0, 0), text, font=f)
-        if box[2] - box[0] <= 920 and box[3] - box[1] <= 212:
+        if box[2] - box[0] <= 920 - shift and box[3] - box[1] <= 212:
             break
         f = _font(SCRIPT, f.size - 10)
     box = d.textbbox((0, 0), text, font=f)
-    tx = cx - (box[2] + box[0]) / 2 - 56
+    tx = cx - (box[2] + box[0]) / 2 - 56 + shift * 0.62
     ty = top + 26 - box[1]
 
     img = _bloom(img, lambda dd: dd.text((tx, ty), text, font=f,
@@ -154,7 +215,14 @@ def banner(W=2048, H=1152):
     for i in range(54):
         fr = (i - 26.5) / 26.5
         hgt = (16 + 52 * abs(math.sin(i * 1.63)) * (1.0 - abs(fr) ** 2 * 0.80))
-        x = cx + fr * 540
+        if shift:
+            hgt = min(hgt, 46)
+        # With her portrait in the frame the waveform cannot stay centred on
+        # the title: it ran straight across her chin. It spans from clear of
+        # her disc to the heart instead.
+        left = (cx - 238) if shift else (cx - 540)
+        right = cx + shift * 0.62 + (540 - shift * 0.42)
+        x = left + (right - left) * (i / 53.0)
         d.rounded_rectangle([int(x - 5), int(base - hgt), int(x + 5),
                              int(base + hgt)], radius=5,
                             fill=GOLD if i % 3 else PINK)
@@ -163,10 +231,11 @@ def banner(W=2048, H=1152):
     sub = "M U S I C   C H A N N E L"
     sw = d.textlength(sub, font=fs)
     sy = bottom - 56
-    d.text((cx - sw / 2, sy), sub, font=fs, fill=(246, 232, 238))
+    scx = cx + shift * 0.62
+    d.text((scx - sw / 2, sy), sub, font=fs, fill=(246, 232, 238))
     for side in (-1, 1):
-        d.line([cx + side * (sw / 2 + 34), sy + 30,
-                cx + side * (sw / 2 + 118), sy + 30],
+        d.line([scx + side * (sw / 2 + 34), sy + 30,
+                scx + side * (sw / 2 + 118), sy + 30],
                fill=GOLD_DEEP, width=5)
     return img
 
