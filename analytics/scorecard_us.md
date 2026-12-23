@@ -1,14 +1,14 @@
 # Subscriber scorecard - Rise With Fate
 
-Measured 2026-12-22 from YouTube Analytics. Gained and lost are both real; net is what matters.
+Measured 2026-12-23 from YouTube Analytics. Gained and lost are both real; net is what matters.
 
     CURRENT SUBSCRIBERS            193
     GAINED - LAST 7 DAYS           0
     LOST   - LAST 7 DAYS           0
     NET    - LAST 7 DAYS           +0
-    GAINED - LAST 28 DAYS          18
+    GAINED - LAST 28 DAYS          17
     LOST   - LAST 28 DAYS          5
-    NET    - LAST 28 DAYS          +13
+    NET    - LAST 28 DAYS          +12
 
     BEST CONVERTER   Your Progress Is Invisible (+18.52 net subs / 1k views, 54 views)
     WORST CONVERTER  Is Mouth Breathing Keeping You Anxious? #health #minds (930 views, 0 subscribers)
@@ -23,12 +23,12 @@ Measured 2026-12-22 from YouTube Analytics. Gained and lost are both real; net i
     FAN FUNDING (the nearer gate - memberships, Super Thanks, Shopping; not ad revenue)
     subscribers           193 / 500        gap 307
     watch hours           4.4 / 3000       gap 2995.6   long-form only
-    or Shorts views     20527 / 3000000    gap 2979473   (90 days, public count - the qualified one is roughly a quarter)
+    or Shorts views     20343 / 3000000    gap 2979657   (90 days, public count - the qualified one is roughly a quarter)
 
     AD REVENUE (the far gate; its bar rises 1 Feb 2027)
     watch hours (365d)        4.4 / 4,000      gap 3995.6   long-form only
-    of a 102.8 hour channel total - Shorts do not count toward this threshold
-    Shorts views (90d)        20527 / 10,000,000  gap 9979473
+    of a 102.9 hour channel total - Shorts do not count toward this threshold
+    Shorts views (90d)        20343 / 10,000,000  gap 9979657
 
-    at the last 28 days' rate: 1738 days to 1,000 subscribers, 111877 days to 4,000 hours
+    at the last 28 days' rate: 1883 days to 1,000 subscribers, 186461 days to 4,000 hours
 
