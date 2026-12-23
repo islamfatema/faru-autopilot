@@ -1,40 +1,40 @@
-# The week to 2026-12-22
+# The week to 2026-12-23
 
 Every number here is read from the YouTube Analytics API. Nothing is estimated.
 
 ## The target: 100 new subscribers a week, per channel
 
     channel        subs this week subs per 1k   views needed
-    History Tha     158         0        0.60        165,361
-    Rise With F     193         0        1.41         71,080
-    FaRu Fact        46         1        0.73        137,171
+    History Tha     158         1        0.64        155,218
+    Rise With F     193         0        1.40         71,222
+    FaRu Fact        46         1        0.73        136,900
 
-    all three need about 373,612 views a week; they made 2,690.
-    That is 139 times away.
+    all three need about 363,340 views a week; they made 3,012.
+    That is 121 times away.
 
 | channel | subs | published this week | views on them | watch hours |
 |---|---|---|---|---|
-| History That Explains the World | 158 | 69 | 450 | 0.6 |
-| Rise With Fate | 193 | 63 | 419 | 0.4 |
-| FaRu Fact | 46 | 63 | 1821 | 1.7 |
+| History That Explains the World | 158 | 65 | 805 | 1.3 |
+| Rise With Fate | 193 | 63 | 379 | 0.3 |
+| FaRu Fact | 46 | 63 | 1828 | 1.8 |
 
 ## History That Explains the World
 
     CURRENT SUBSCRIBERS            158
-    GAINED - LAST 7 DAYS           0
+    GAINED - LAST 7 DAYS           1
     LOST   - LAST 7 DAYS           0
-    NET    - LAST 7 DAYS           +0
-    GAINED - LAST 28 DAYS          16
+    NET    - LAST 7 DAYS           +1
+    GAINED - LAST 28 DAYS          17
     LOST   - LAST 28 DAYS          1
-    NET    - LAST 28 DAYS          +15
+    NET    - LAST 28 DAYS          +16
     subscribers             158 / 1,000        gap 842
     subscribers           158 / 500        gap 342
     watch hours          24.5 / 3000       gap 2975.5   long-form only
     watch hours (365d)       24.5 / 4,000      gap 3975.5   long-form only
-    Shorts views (90d)        38367 / 10,000,000  gap 9961633
-    at the last 28 days' rate: 1572 days to 1,000 subscribers, 33732 days to 4,000 hours
+    Shorts views (90d)        36851 / 10,000,000  gap 9963149
+    at the last 28 days' rate: 1474 days to 1,000 subscribers, 34786 days to 4,000 hours
 
-    best      70 views   14s watched  Roman Legions Used Interchangeable Weapons Two Millenn
+    best     236 views   22s watched  Samurai Armor Was Tied Together With Raw Silk 👘
     worst      0 views    0s watched  Ancient Persians Built Ice Houses in the Desert 🧊
 
 ## Rise With Fate
@@ -50,11 +50,11 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     subscribers           193 / 500        gap 307
     watch hours           4.4 / 3000       gap 2995.6   long-form only
     watch hours (365d)        4.4 / 4,000      gap 3995.6   long-form only
-    Shorts views (90d)        20610 / 10,000,000  gap 9979390
+    Shorts views (90d)        20527 / 10,000,000  gap 9979473
     at the last 28 days' rate: 1738 days to 1,000 subscribers, 111877 days to 4,000 hours
 
-    best      78 views   11s watched  Listen For The Echo Of Your Kindness 💖
-    worst      0 views    0s watched  Abundance Starts In Your Mind 🏞️
+    best     106 views   11s watched  Listen For The Echo Of Your Kindness 💖
+    worst      0 views    0s watched  Why Justin Bieber Wrote Sorry in 2015
 
 ## FaRu Fact
 
@@ -69,8 +69,8 @@ Every number here is read from the YouTube Analytics API. Nothing is estimated.
     subscribers            46 / 500        gap 454
     watch hours          12.3 / 3000       gap 2987.7   long-form only
     watch hours (365d)       12.3 / 4,000      gap 3987.7   long-form only
-    Shorts views (90d)        25215 / 10,000,000  gap 9974785
+    Shorts views (90d)        25222 / 10,000,000  gap 9974778
     at the last 28 days' rate: 2671 days to 1,000 subscribers, 65680 days to 4,000 hours
 
-    best     759 views   12s watched  Why Most Streetlights Glow Orange 💡
-    worst      0 views    0s watched  Why the Colosseum is Covered in Holes 🏛️
+    best     710 views   12s watched  Why Most Streetlights Glow Orange 💡
+    worst      0 views    0s watched  Why Rivers Curve and Snake 🌊
