@@ -1,6 +1,6 @@
 # Subscriber scorecard - LuluLand Baby
 
-Measured 2026-12-22 from YouTube Analytics. Gained and lost are both real; net is what matters.
+Measured 2026-12-23 from YouTube Analytics. Gained and lost are both real; net is what matters.
 
     CURRENT SUBSCRIBERS            21
     GAINED - LAST 7 DAYS           5
@@ -10,7 +10,7 @@ Measured 2026-12-22 from YouTube Analytics. Gained and lost are both real; net i
     LOST   - LAST 28 DAYS          0
     NET    - LAST 28 DAYS          +21
 
-    BEST CONVERTER   Animal Sounds for Babies | LuluLand Baby (+9.80 net subs / 1k views, 102 views)
+    BEST CONVERTER   Animal Sounds for Babies | LuluLand Baby (+9.71 net subs / 1k views, 103 views)
 
 ## Monetisation, by YouTube's own thresholds
 
@@ -18,12 +18,12 @@ Measured 2026-12-22 from YouTube Analytics. Gained and lost are both real; net i
     FAN FUNDING (the nearer gate - memberships, Super Thanks, Shopping; not ad revenue)
     subscribers            21 / 500        gap 479
     watch hours          22.2 / 3000       gap 2977.8   long-form only
-    or Shorts views       216 / 3000000    gap 2999784   (90 days, public count - the qualified one is roughly a quarter)
+    or Shorts views       260 / 3000000    gap 2999740   (90 days, public count - the qualified one is roughly a quarter)
 
     AD REVENUE (the far gate; its bar rises 1 Feb 2027)
     watch hours (365d)       22.2 / 4,000      gap 3977.8   long-form only
-    of a 22.5 hour channel total - Shorts do not count toward this threshold
-    Shorts views (90d)          216 / 10,000,000  gap 9999784
+    of a 22.6 hour channel total - Shorts do not count toward this threshold
+    Shorts views (90d)          260 / 10,000,000  gap 9999740
 
     at the last 28 days' rate: 1305 days to 1,000 subscribers, 5017 days to 4,000 hours
 
