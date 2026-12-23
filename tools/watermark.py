@@ -165,7 +165,11 @@ def set_watermark(tok, channel_id, png_path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("channel", choices=["fun", "us", "history"])
+    # "baby" was missing, and LuluLand is the one channel of the five that
+    # actually converts subscribers (4.4 per 1,000 views against 0.6-1.4) and
+    # the one that publishes long-form, which is the only place a watermark
+    # is ever drawn.
+    ap.add_argument("channel", choices=["fun", "us", "history", "baby"])
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--expect", default="")

@@ -286,3 +286,11 @@ jobs:
         run: |
           python tools/branding.py baby --expect "LuluLand Baby" ${{ inputs.mode == 'check' && '--check' || '--apply' }} \
             || echo "::warning::branding failed - this run carried on without it"
+
+      - name: Subscribe button inside the videos
+        if: steps.tok.outputs.run == 'yes'
+        env:
+          REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_MANAGE_BABY }}
+        run: |
+          python tools/watermark.py baby --expect "LuluLand Baby" ${{ inputs.mode == 'check' && '--check' || '--apply' }} \
+            || echo "::warning::watermark failed - this run carried on without it"
