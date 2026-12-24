@@ -1,16 +1,16 @@
 {
  "key": "history",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "art",
-  "armor",
   "fitness",
-  "army",
+  "armor",
   "christianity",
-  "ancient",
   "citizenship",
-  "empire"
+  "ancient",
+  "exploration",
+  "conquest"
  ],
  "avoid_tags": [
   "finance",
@@ -21,13 +21,11 @@
   "business"
  ],
  "prefer_title_shapes": [
-  "comparison",
   "plain"
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
   "09",
-  "06",
   "13"
  ],
  "recovery_mode": false,
