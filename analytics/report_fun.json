@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-22T13:22:38.396779+00:00",
-  "subscribers": "46",
-  "total_views": "45693",
+  "generated": "2026-12-24T13:07:42.234020+00:00",
+  "subscribers": "47",
+  "total_views": "46246",
   "videos_analysed": 399,
-  "median_views_per_day": 1.3450000000000002,
+  "median_views_per_day": 1.3250000000000002,
   "top_10": [
     {
-      "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
-      "views": 271,
-      "vpd": 533.11,
-      "verdict": "WINNER",
-      "id": "IUxRjtYr42s"
-    },
-    {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
-      "views": 710,
-      "vpd": 165.28,
+      "views": 712,
+      "vpd": 113.24,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 974,
-      "vpd": 132.37,
+      "vpd": 104.22,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
+      "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
+      "views": 228,
+      "vpd": 91.2,
+      "verdict": "WINNER",
+      "id": "IUxRjtYr42s"
+    },
+    {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 909,
-      "vpd": 97.48,
+      "vpd": 80.35,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
       "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
       "views": 403,
-      "vpd": 73.78,
+      "vpd": 54.09,
       "verdict": "WINNER",
       "id": "D1xa3PEUqKc"
     },
     {
+      "title": "Why Skateboards Have Grip Tape \ud83d\udef9 #facts #shorts #physics",
+      "views": 66,
+      "vpd": 52.45,
+      "verdict": "WINNER",
+      "id": "4iS7S4n6fIw"
+    },
+    {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 924,
-      "vpd": 51.06,
+      "vpd": 46.01,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 49.44,
+      "vpd": 44.32,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
-      "title": "Why Cardboard Boxes Have Wavy Centers \ud83d\udce6 #facts #shorts #science",
-      "views": 24,
-      "vpd": 48.0,
-      "verdict": "TOO_NEW",
-      "id": "7ZPwYUUmj0M"
+      "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
+      "views": 845,
+      "vpd": 36.29,
+      "verdict": "WINNER",
+      "id": "nbYhHUecJik"
     },
     {
-      "title": "Why Guitars Have Circular Sound Holes \ud83c\udfb8 #facts #physics #music",
-      "views": 165,
-      "vpd": 47.09,
+      "title": "Why Your Tongue Doesn't Rest Where You Think!",
+      "views": 803,
+      "vpd": 36.18,
       "verdict": "WINNER",
-      "id": "08uOF_1JuJk"
-    },
-    {
-      "title": "Why Tennis Nets Have a Center Strap! \ud83c\udfbe #facts #sports #shorts",
-      "views": 90,
-      "vpd": 41.22,
-      "verdict": "WINNER",
-      "id": "zaaaINn61ZQ"
+      "id": "4VT0qlBq1eY"
     }
   ],
   "bottom_5": [
@@ -116,15 +116,15 @@
   ],
   "winning_tags": [
     {
-      "tag": "aerodynamics",
-      "wins": 6,
-      "seen": 6,
-      "rate": 1.0
-    },
-    {
       "tag": "digestion",
       "wins": 4,
       "seen": 4,
+      "rate": 1.0
+    },
+    {
+      "tag": "sports",
+      "wins": 3,
+      "seen": 3,
       "rate": 1.0
     },
     {
@@ -134,16 +134,16 @@
       "rate": 1.0
     },
     {
-      "tag": "aviation",
+      "tag": "aerodynamics",
       "wins": 5,
       "seen": 6,
       "rate": 0.83
     },
     {
-      "tag": "flight",
-      "wins": 5,
-      "seen": 6,
-      "rate": 0.83
+      "tag": "agriculture",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
     },
     {
       "tag": "paper",
@@ -152,25 +152,13 @@
       "rate": 0.75
     },
     {
-      "tag": "nutrition",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
+      "tag": "earth",
+      "wins": 8,
+      "seen": 11,
+      "rate": 0.73
     },
     {
-      "tag": "animals",
-      "wins": 12,
-      "seen": 18,
-      "rate": 0.67
-    },
-    {
-      "tag": "condensation",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "metal",
+      "tag": "mechanics",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -186,23 +174,35 @@
       "wins": 2,
       "seen": 3,
       "rate": 0.67
+    },
+    {
+      "tag": "microbes",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "animals",
+      "wins": 10,
+      "seen": 17,
+      "rate": 0.59
     }
   ],
   "counts": {
-    "WINNER": 119,
-    "AVERAGE": 144,
-    "UNDERPERFORMER": 129,
-    "TOO_NEW": 7
+    "WINNER": 117,
+    "AVERAGE": 139,
+    "UNDERPERFORMER": 134,
+    "TOO_NEW": 9
   },
   "engagement_top_15": [
     {
       "title": "Why Are Your Closed Eyes Not Pitch Black? \ud83d\udc41\ufe0f #brain #vision #science",
-      "views": 32,
+      "views": 33,
       "likes": 1,
       "comments": 4,
-      "like_rate": 31.25,
-      "comment_rate": 125.0,
-      "engagement": 656.25,
+      "like_rate": 30.3,
+      "comment_rate": 121.21,
+      "engagement": 636.36,
       "id": "bn647XAim-E"
     },
     {
@@ -296,16 +296,6 @@
       "id": "W1IcvUDpNE0"
     },
     {
-      "title": "Why These Clouds Look Like UFOs \u2601\ufe0f #facts #shorts #weather",
-      "views": 31,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 32.26,
-      "engagement": 161.29,
-      "id": "QSvUGyM2bDI"
-    },
-    {
       "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
       "views": 38,
       "likes": 1,
@@ -316,14 +306,14 @@
       "id": "jLaOwfga1rU"
     },
     {
-      "title": "Why Rubber Bands Snap Back Into Shape \ud83e\udea2 #facts #shorts #science",
+      "title": "Why These Clouds Look Like UFOs \u2601\ufe0f #facts #shorts #weather",
       "views": 32,
       "likes": 0,
       "comments": 1,
       "like_rate": 0.0,
       "comment_rate": 31.25,
       "engagement": 156.25,
-      "id": "7stqlrMKfXA"
+      "id": "QSvUGyM2bDI"
     },
     {
       "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
@@ -344,6 +334,16 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "9APZk4QmZ28"
+    },
+    {
+      "title": "Why Credit Cards Have Raised Numbers \ud83d\udcb3 #facts #history #money",
+      "views": 33,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 30.3,
+      "engagement": 151.52,
+      "id": "4snaOUwo9S0"
     }
   ],
   "engagement_bottom_10": [
@@ -379,12 +379,12 @@
     },
     {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
-      "views": 802,
+      "views": 803,
       "likes": 3,
       "comments": 1,
       "like_rate": 3.74,
       "comment_rate": 1.25,
-      "engagement": 9.98,
+      "engagement": 9.96,
       "id": "4VT0qlBq1eY"
     },
     {
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 71.43
+  "median_engagement": 73.53
 }
