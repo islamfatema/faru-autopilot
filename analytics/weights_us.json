@@ -1,14 +1,15 @@
 {
  "key": "us",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
-  "biology",
-  "healing",
+  "confidence",
   "emotions",
+  "healing",
   "habits",
   "energy",
   "communication",
+  "change",
   "inspiration"
  ],
  "avoid_tags": [],
@@ -18,9 +19,7 @@
  "prefer_length": [
   "<=20s"
  ],
- "prefer_hours_utc": [
-  "11"
- ],
+ "prefer_hours_utc": [],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
 }

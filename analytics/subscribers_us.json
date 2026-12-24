@@ -1,44 +1,34 @@
 {
  "channel": "Rise With Fate",
  "key": "us",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "subscribers": 193,
  "last_7": {
   "gained": 0,
   "lost": 0,
   "net": 0,
-  "views": 536,
-  "watch_hours": 0.7
+  "views": 541,
+  "watch_hours": 0.6
  },
  "last_28": {
-  "gained": 17,
-  "lost": 5,
-  "net": 12,
-  "views": 15150,
-  "watch_hours": 16.4
+  "gained": 15,
+  "lost": 4,
+  "net": 11,
+  "views": 13510,
+  "watch_hours": 14.3
  },
  "monetisation": {
   "subscribers": 193,
   "subscriber_gap": 807,
   "watch_hours_365": 4.4,
   "watch_hour_gap": 3995.6,
-  "shorts_views_90": 20343,
-  "shorts_view_gap": 9979657,
-  "days_to_1000_subs_at_this_rate": 1883,
-  "days_to_4000_hours_at_this_rate": 186461,
-  "longform_hours_28d": 0.6
+  "shorts_views_90": 20418,
+  "shorts_view_gap": 9979582,
+  "days_to_1000_subs_at_this_rate": 2054,
+  "days_to_4000_hours_at_this_rate": 279692,
+  "longform_hours_28d": 0.4
  },
  "best_converters": [
-  {
-   "id": "CJoPbYNu83c",
-   "title": "Your Progress Is Invisible",
-   "views": 54,
-   "gained": 1,
-   "lost": 0,
-   "net": 1,
-   "per_1k": 18.52,
-   "avg_pct": 57.68
-  },
   {
    "id": "Pxktkd3inp8",
    "title": "Your Depression Isn't Weakness, It's A Signal #mindset #healing #courage",
@@ -100,14 +90,24 @@
    "avg_pct": 81.82
   },
   {
-   "id": "JVPYm75FKeo",
-   "title": "Your Awkwardness Is Not A Flaw #courage #authenticity #connection",
-   "views": 157,
+   "id": "kEGVDL2F8sU",
+   "title": "Your Emotional Reaction Is Protection #mindset #courage #selfcontrol",
+   "views": 183,
    "gained": 1,
    "lost": 0,
    "net": 1,
-   "per_1k": 6.37,
-   "avg_pct": 63
+   "per_1k": 5.46,
+   "avg_pct": 67.11
+  },
+  {
+   "id": "m96n8NWG8IA",
+   "title": "How To Stop Being Sad? It's Your Guide. #mindset #growth #healing",
+   "views": 183,
+   "gained": 1,
+   "lost": 0,
+   "net": 1,
+   "per_1k": 5.46,
+   "avg_pct": 73.58
   }
  ],
  "subscriber_losing_videos": [
@@ -164,16 +164,6 @@
    "avg_pct": 36.76
   },
   {
-   "id": "bjxkPfzMmJ8",
-   "title": "You Don't Lack Emotional Control 🧠 #mindset #courage #mindfulness",
-   "views": 267,
-   "gained": 0,
-   "lost": 0,
-   "net": 0,
-   "per_1k": 0.0,
-   "avg_pct": 55.59
-  },
-  {
    "id": "qLN2DyeXQWE",
    "title": "How To Stop Arguing? You Need To Be Heard.",
    "views": 233,
@@ -202,6 +192,16 @@
    "net": 0,
    "per_1k": 0.0,
    "avg_pct": 63.96999999999999
+  },
+  {
+   "id": "d8qgkvjGdqE",
+   "title": "Why Do I Keep Dropping My Habits? You Set Too Many Rules.",
+   "views": 195,
+   "gained": 0,
+   "lost": 0,
+   "net": 0,
+   "per_1k": 0.0,
+   "avg_pct": 57.42
   }
  ]
 }
