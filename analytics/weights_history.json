@@ -1,23 +1,23 @@
 {
  "key": "history",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "art",
   "fitness",
   "armor",
-  "christianity",
+  "army",
   "citizenship",
+  "empire",
   "ancient",
-  "exploration",
-  "conquest"
+  "exploration"
  ],
  "avoid_tags": [
   "finance",
   "hyperinflation",
   "inflation",
-  "economics",
   "animals",
+  "economics",
   "business"
  ],
  "prefer_title_shapes": [
@@ -25,9 +25,8 @@
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
-  "09",
   "13"
  ],
- "recovery_mode": false,
+ "recovery_mode": true,
  "biggest_problem": "WEAK_SUBSCRIBE"
 }
