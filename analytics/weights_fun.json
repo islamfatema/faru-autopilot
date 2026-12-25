@@ -1,26 +1,29 @@
 {
  "key": "fun",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
+  "cosmos",
   "ancient",
   "earth",
   "astronomy",
-  "body",
   "eyes"
  ],
  "avoid_tags": [
-  "bacteria"
+  "bacteria",
+  "cleaning"
  ],
  "prefer_title_shapes": [
   "correction",
   "comparison",
   "plain"
  ],
- "prefer_length": [],
+ "prefer_length": [
+  "21-35s"
+ ],
  "prefer_hours_utc": [
   "08",
-  "03"
+  "06"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
