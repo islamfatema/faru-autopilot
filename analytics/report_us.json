@@ -1,80 +1,80 @@
 {
   "channel": "Rise With Fate",
-  "generated": "2026-12-24T13:07:47.009343+00:00",
+  "generated": "2026-12-25T12:58:01.844381+00:00",
   "subscribers": "193",
-  "total_views": "41584",
+  "total_views": "41627",
   "videos_analysed": 400,
-  "median_views_per_day": 1.22,
+  "median_views_per_day": 1.12,
   "top_10": [
     {
       "title": "Is Mouth Breathing Keeping You Anxious? #health #mindset #focus",
       "views": 930,
-      "vpd": 59.9,
+      "vpd": 56.31,
       "verdict": "WINNER",
       "id": "DPP02L4fGL0"
     },
     {
       "title": "Design Your Own Future Blueprint \ud83d\uddfa\ufe0f #vision #creation #clarity",
       "views": 329,
-      "vpd": 32.27,
+      "vpd": 29.41,
       "verdict": "WINNER",
       "id": "-EV6aFCve2A"
     },
     {
-      "title": "Your Brain Doesn't Erase Old Habits \ud83e\udde0 #habits #discipline #shorts",
-      "views": 14,
-      "vpd": 28.0,
-      "verdict": "TOO_NEW",
-      "id": "rHMHK5lMNgA"
-    },
-    {
       "title": "Is It Too Late To Say Sorry? It's For You. #peace #growth #release",
       "views": 500,
-      "vpd": 21.41,
+      "vpd": 20.53,
       "verdict": "WINNER",
       "id": "n_I0xmmIFV8"
     },
     {
-      "title": "Your Emotions Are Pure Intelligence \ud83e\udded #mindfulness #growth #courage",
-      "views": 52,
-      "vpd": 21.33,
-      "verdict": "WINNER",
-      "id": "px5Q8U3WjLA"
-    },
-    {
       "title": "Missing Someone Isn't Love Returning #healing #mindset #growth",
       "views": 397,
-      "vpd": 20.38,
+      "vpd": 19.39,
       "verdict": "WINNER",
       "id": "ENfXtnD723s"
     },
     {
-      "title": "Listen For The Echo Of Your Kindness \ud83d\udc96 #connection #impact #generosity",
-      "views": 107,
-      "vpd": 19.32,
-      "verdict": "WINNER",
-      "id": "mFRYQngT13M"
-    },
-    {
       "title": "Why Your Cold Hands Are Actually Fear",
       "views": 436,
-      "vpd": 18.54,
+      "vpd": 17.79,
       "verdict": "WINNER",
       "id": "R8HBjQ5NsfY"
     },
     {
       "title": "Your Goal Is Not The Hardest Part \ud83c\udfaf #action #process #shorts",
       "views": 191,
-      "vpd": 18.23,
+      "vpd": 16.65,
       "verdict": "WINNER",
       "id": "JFBifP_T7wo"
     },
     {
+      "title": "Listen For The Echo Of Your Kindness \ud83d\udc96 #connection #impact #generosity",
+      "views": 107,
+      "vpd": 16.39,
+      "verdict": "WINNER",
+      "id": "mFRYQngT13M"
+    },
+    {
       "title": "You Think You Are Anti-Social When You Are Drained \ud83d\udd0b #energy #boundaries #shorts",
       "views": 359,
-      "vpd": 16.67,
+      "vpd": 15.93,
       "verdict": "WINNER",
       "id": "u5_ZHocTgqM"
+    },
+    {
+      "title": "How To Stop Catastrophizing? It's Your Protection. #mindset #clarity #growth",
+      "views": 468,
+      "vpd": 15.25,
+      "verdict": "WINNER",
+      "id": "uVX-1Iv5C1c"
+    },
+    {
+      "title": "Your Emotions Are Pure Intelligence \ud83e\udded #mindfulness #growth #courage",
+      "views": 52,
+      "vpd": 15.16,
+      "verdict": "WINNER",
+      "id": "px5Q8U3WjLA"
     }
   ],
   "bottom_5": [
@@ -128,9 +128,21 @@
       "rate": 0.72
     },
     {
-      "tag": "calm",
-      "wins": 4,
-      "seen": 6,
+      "tag": "healing",
+      "wins": 18,
+      "seen": 27,
+      "rate": 0.67
+    },
+    {
+      "tag": "release",
+      "wins": 6,
+      "seen": 9,
+      "rate": 0.67
+    },
+    {
+      "tag": "individuality",
+      "wins": 2,
+      "seen": 3,
       "rate": 0.67
     },
     {
@@ -146,28 +158,16 @@
       "rate": 0.67
     },
     {
-      "tag": "comparison",
+      "tag": "mind",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     },
     {
-      "tag": "control",
-      "wins": 7,
-      "seen": 11,
-      "rate": 0.64
-    },
-    {
-      "tag": "healing",
-      "wins": 17,
-      "seen": 27,
-      "rate": 0.63
-    },
-    {
-      "tag": "potential",
-      "wins": 6,
-      "seen": 10,
-      "rate": 0.6
+      "tag": "comparison",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
     },
     {
       "tag": "communication",
@@ -189,9 +189,9 @@
     }
   ],
   "counts": {
-    "WINNER": 120,
-    "AVERAGE": 132,
-    "UNDERPERFORMER": 138,
+    "WINNER": 123,
+    "AVERAGE": 135,
+    "UNDERPERFORMER": 132,
     "TOO_NEW": 10
   },
   "engagement_top_15": [
@@ -306,16 +306,6 @@
       "id": "QDYKuSOJ2Ew"
     },
     {
-      "title": "How To Stop Maladaptive Daydreaming? You Are Creative. #creativity #mindset #growth",
-      "views": 35,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 28.57,
-      "comment_rate": 28.57,
-      "engagement": 171.43,
-      "id": "owKgvNJHaUA"
-    },
-    {
       "title": "Why Your People-Pleasing Is Just Fearful Control",
       "views": 42,
       "likes": 2,
@@ -344,6 +334,16 @@
       "comment_rate": 27.78,
       "engagement": 166.67,
       "id": "BiEujQiH5KM"
+    },
+    {
+      "title": "Why Do I Keep Running Into Patterns? Your Brain Prefers Familiar. #awareness #growth #mindset",
+      "views": 42,
+      "likes": 2,
+      "comments": 1,
+      "like_rate": 47.62,
+      "comment_rate": 23.81,
+      "engagement": 166.67,
+      "id": "KZLbN_y05GU"
     }
   ],
   "engagement_bottom_10": [

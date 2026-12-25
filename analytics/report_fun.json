@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-24T13:07:42.234020+00:00",
+  "generated": "2026-12-25T12:57:57.582673+00:00",
   "subscribers": "47",
-  "total_views": "46246",
+  "total_views": "46415",
   "videos_analysed": 399,
-  "median_views_per_day": 1.3250000000000002,
+  "median_views_per_day": 1.3599999999999999,
   "top_10": [
     {
+      "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
+      "views": 787,
+      "vpd": 1574.0,
+      "verdict": "TOO_NEW",
+      "id": "ijmcp5oPuWI"
+    },
+    {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
-      "views": 712,
-      "vpd": 113.24,
+      "views": 714,
+      "vpd": 98.09,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
+      "title": "Why Fastballs Curve in Baseball \u26be #facts #sports #physics",
+      "views": 48,
+      "vpd": 96.0,
+      "verdict": "TOO_NEW",
+      "id": "UQBubIyQhXo"
+    },
+    {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 974,
-      "vpd": 104.22,
+      "views": 975,
+      "vpd": 94.28,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
-      "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
-      "views": 228,
-      "vpd": 91.2,
-      "verdict": "WINNER",
-      "id": "IUxRjtYr42s"
+      "title": "Why Basketball Nets Have Open Bottoms \ud83c\udfc0 #facts #shorts #sports",
+      "views": 39,
+      "vpd": 78.0,
+      "verdict": "TOO_NEW",
+      "id": "vYLs0ohMCLo"
+    },
+    {
+      "title": "Why Bowling Balls Always Float in Water \ud83c\udfb3 #facts #physics #sports",
+      "views": 37,
+      "vpd": 74.0,
+      "verdict": "TOO_NEW",
+      "id": "WryMl17Oroo"
     },
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 909,
-      "vpd": 80.35,
+      "vpd": 73.85,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
+      "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
+      "views": 228,
+      "vpd": 65.3,
+      "verdict": "WINNER",
+      "id": "IUxRjtYr42s"
+    },
+    {
+      "title": "How Geckos Walk Upside Down on Glass \ud83e\udd8e #facts #shorts #science",
+      "views": 32,
+      "vpd": 64.0,
+      "verdict": "TOO_NEW",
+      "id": "7copSVZ8Rl8"
+    },
+    {
       "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
       "views": 403,
-      "vpd": 54.09,
+      "vpd": 47.72,
       "verdict": "WINNER",
       "id": "D1xa3PEUqKc"
-    },
-    {
-      "title": "Why Skateboards Have Grip Tape \ud83d\udef9 #facts #shorts #physics",
-      "views": 66,
-      "vpd": 52.45,
-      "verdict": "WINNER",
-      "id": "4iS7S4n6fIw"
-    },
-    {
-      "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
-      "views": 924,
-      "vpd": 46.01,
-      "verdict": "WINNER",
-      "id": "k8-MFKTuStE"
-    },
-    {
-      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
-      "views": 850,
-      "vpd": 44.32,
-      "verdict": "WINNER",
-      "id": "-sJRF5dZFiQ"
-    },
-    {
-      "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
-      "views": 845,
-      "vpd": 36.29,
-      "verdict": "WINNER",
-      "id": "nbYhHUecJik"
-    },
-    {
-      "title": "Why Your Tongue Doesn't Rest Where You Think!",
-      "views": 803,
-      "vpd": 36.18,
-      "verdict": "WINNER",
-      "id": "4VT0qlBq1eY"
     }
   ],
   "bottom_5": [
@@ -122,31 +122,13 @@
       "rate": 1.0
     },
     {
-      "tag": "sports",
-      "wins": 3,
-      "seen": 3,
-      "rate": 1.0
-    },
-    {
       "tag": "mountains",
       "wins": 3,
       "seen": 3,
       "rate": 1.0
     },
     {
-      "tag": "aerodynamics",
-      "wins": 5,
-      "seen": 6,
-      "rate": 0.83
-    },
-    {
-      "tag": "agriculture",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
-    },
-    {
-      "tag": "paper",
+      "tag": "mechanics",
       "wins": 3,
       "seen": 4,
       "rate": 0.75
@@ -158,13 +140,19 @@
       "rate": 0.73
     },
     {
-      "tag": "mechanics",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
+      "tag": "aviation",
+      "wins": 5,
+      "seen": 7,
+      "rate": 0.71
     },
     {
-      "tag": "music",
+      "tag": "aerodynamics",
+      "wins": 5,
+      "seen": 7,
+      "rate": 0.71
+    },
+    {
+      "tag": "airplanes",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -182,16 +170,28 @@
       "rate": 0.67
     },
     {
-      "tag": "animals",
-      "wins": 10,
-      "seen": 17,
-      "rate": 0.59
+      "tag": "sports",
+      "wins": 3,
+      "seen": 5,
+      "rate": 0.6
+    },
+    {
+      "tag": "paper",
+      "wins": 3,
+      "seen": 5,
+      "rate": 0.6
+    },
+    {
+      "tag": "flight",
+      "wins": 4,
+      "seen": 7,
+      "rate": 0.57
     }
   ],
   "counts": {
-    "WINNER": 117,
-    "AVERAGE": 139,
-    "UNDERPERFORMER": 134,
+    "WINNER": 118,
+    "AVERAGE": 142,
+    "UNDERPERFORMER": 130,
     "TOO_NEW": 9
   },
   "engagement_top_15": [
@@ -266,6 +266,16 @@
       "id": "pG4ojYRy-_U"
     },
     {
+      "title": "Why Does Food Poisoning Happen Hours Later? \ud83e\udd22 #food #science #biology",
+      "views": 30,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 33.33,
+      "engagement": 166.67,
+      "id": "ZZtRZp7-DLc"
+    },
+    {
       "title": "Does your pillow double in weight? #home#science#facts",
       "views": 36,
       "likes": 1,
@@ -306,14 +316,14 @@
       "id": "jLaOwfga1rU"
     },
     {
-      "title": "Why These Clouds Look Like UFOs \u2601\ufe0f #facts #shorts #weather",
+      "title": "How Geckos Walk Upside Down on Glass \ud83e\udd8e #facts #shorts #science",
       "views": 32,
       "likes": 0,
       "comments": 1,
       "like_rate": 0.0,
       "comment_rate": 31.25,
       "engagement": 156.25,
-      "id": "QSvUGyM2bDI"
+      "id": "7copSVZ8Rl8"
     },
     {
       "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
@@ -334,29 +344,9 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "9APZk4QmZ28"
-    },
-    {
-      "title": "Why Credit Cards Have Raised Numbers \ud83d\udcb3 #facts #history #money",
-      "views": 33,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 30.3,
-      "engagement": 151.52,
-      "id": "4snaOUwo9S0"
     }
   ],
   "engagement_bottom_10": [
-    {
-      "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
-      "views": 909,
-      "likes": 5,
-      "comments": 1,
-      "like_rate": 5.5,
-      "comment_rate": 1.1,
-      "engagement": 11.0,
-      "id": "UAcs9fi4O1Y"
-    },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
@@ -369,12 +359,12 @@
     },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 974,
+      "views": 975,
       "likes": 5,
       "comments": 1,
       "like_rate": 5.13,
       "comment_rate": 1.03,
-      "engagement": 10.27,
+      "engagement": 10.26,
       "id": "CECQlcBIWq8"
     },
     {
@@ -396,6 +386,16 @@
       "comment_rate": 0.0,
       "engagement": 8.45,
       "id": "srzZQJnC88w"
+    },
+    {
+      "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
+      "views": 787,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 1.27,
+      "comment_rate": 1.27,
+      "engagement": 7.62,
+      "id": "ijmcp5oPuWI"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 73.53
+  "median_engagement": 75.76
 }

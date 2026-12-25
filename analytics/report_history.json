@@ -1,80 +1,80 @@
 {
   "channel": "History That Explains the World",
-  "generated": "2026-12-24T13:07:37.827688+00:00",
+  "generated": "2026-12-25T12:57:53.386779+00:00",
   "subscribers": "158",
-  "total_views": "114069",
+  "total_views": "115159",
   "videos_analysed": 400,
-  "median_views_per_day": 2.52,
+  "median_views_per_day": 2.59,
   "top_10": [
     {
       "title": "Why Bathmats Have Rubber Backing \ud83d\udec1 #history #home #safety",
       "views": 841,
-      "vpd": 1682.0,
-      "verdict": "TOO_NEW",
+      "vpd": 698.41,
+      "verdict": "WINNER",
       "id": "ABsGN5SOZj8"
+    },
+    {
+      "title": "Why We Call an Unlucky Streak a Jinx \ud83e\udd85 #history #shorts #language",
+      "views": 204,
+      "vpd": 408.0,
+      "verdict": "TOO_NEW",
+      "id": "nXJo6LBvEbE"
     },
     {
       "title": "Why Firefighters Wear Red Helmets and Coats \ud83d\ude92 #history #shorts #safety",
       "views": 1096,
-      "vpd": 87.71,
+      "vpd": 81.24,
       "verdict": "WINNER",
       "id": "F5fENQWcfPk"
     },
     {
-      "title": "Why Umbrellas Have Curved Wooden or Plastic Handles \u2602\ufe0f #history #shorts",
-      "views": 38,
-      "vpd": 76.0,
-      "verdict": "TOO_NEW",
-      "id": "nq5RGpwpBoU"
-    },
-    {
       "title": "Ancient Romans Taxed Urine to Fund the Treasury \ud83e\ude99 #history #rome #economy",
       "views": 1008,
-      "vpd": 69.46,
+      "vpd": 65.0,
       "verdict": "WINNER",
       "id": "6lpoTEFySKI"
     },
     {
+      "title": "Ancient Greeks Won Battles With Burning Mirrors \ud83d\udd0d #history #greece #science",
+      "views": 32,
+      "vpd": 64.0,
+      "verdict": "TOO_NEW",
+      "id": "iBj7o9n4u7k"
+    },
+    {
+      "title": "Ancient Romans Used Purple Dye Made From Snails \ud83d\udc0c #history #rome #fashion",
+      "views": 32,
+      "vpd": 64.0,
+      "verdict": "TOO_NEW",
+      "id": "a1oe9vwrBJA"
+    },
+    {
       "title": "Samurai Armor Was Tied Together With Raw Silk \ud83d\udc58 #history #japan #armor",
       "views": 286,
-      "vpd": 54.56,
+      "vpd": 45.88,
       "verdict": "WINNER",
       "id": "oEIFCxxsclg"
     },
     {
       "title": "Ancient Babies Wore No Disposable Diapers \ud83d\udc76 #history #parenting #innovation",
-      "views": 1165,
-      "vpd": 46.74,
+      "views": 1166,
+      "vpd": 44.98,
       "verdict": "WINNER",
       "id": "VoqgXQ1QFvU"
     },
     {
       "title": "Ancient Romans Drank Wine Mixed With Melted Snow \ud83c\udf77 #history #rome #food",
       "views": 492,
-      "vpd": 43.6,
+      "vpd": 40.07,
       "verdict": "WINNER",
       "id": "-Gr_7xDrco0"
     },
     {
       "title": "Why Escalators Have Side Brushes \ud83e\ude9c #history #safety #engineering",
       "views": 703,
-      "vpd": 37.01,
+      "vpd": 35.17,
       "verdict": "WINNER",
       "id": "7TzKogc-9H8"
-    },
-    {
-      "title": "Why Soldiers Salute This Way \ud83e\udee1 #history #military #shorts",
-      "views": 44,
-      "vpd": 36.41,
-      "verdict": "WINNER",
-      "id": "HXi8kA4RDkQ"
-    },
-    {
-      "title": "Why Wedding Dresses Are Traditionally White \ud83d\udc70 #history #shorts",
-      "views": 477,
-      "vpd": 33.39,
-      "verdict": "WINNER",
-      "id": "8I6CBOFoHJw"
     }
   ],
   "bottom_5": [
@@ -140,25 +140,31 @@
       "rate": 0.7
     },
     {
+      "tag": "antiquity",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
+    },
+    {
+      "tag": "building",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
+    },
+    {
       "tag": "dining",
       "wins": 4,
       "seen": 6,
       "rate": 0.67
     },
     {
-      "tag": "exploration",
-      "wins": 4,
-      "seen": 6,
-      "rate": 0.67
-    },
-    {
-      "tag": "1970s",
+      "tag": "alphabet",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     },
     {
-      "tag": "alphabet",
+      "tag": "aztec",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -180,19 +186,13 @@
       "wins": 3,
       "seen": 5,
       "rate": 0.6
-    },
-    {
-      "tag": "origins",
-      "wins": 3,
-      "seen": 5,
-      "rate": 0.6
     }
   ],
   "counts": {
-    "WINNER": 123,
-    "AVERAGE": 134,
-    "UNDERPERFORMER": 133,
-    "TOO_NEW": 10
+    "WINNER": 121,
+    "AVERAGE": 133,
+    "UNDERPERFORMER": 137,
+    "TOO_NEW": 9
   },
   "engagement_top_15": [
     {
@@ -256,6 +256,16 @@
       "id": "FUxZtp1J4xc"
     },
     {
+      "title": "Ancient Greeks Won Battles With Burning Mirrors \ud83d\udd0d #history #greece #science",
+      "views": 32,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 31.25,
+      "engagement": 156.25,
+      "id": "iBj7o9n4u7k"
+    },
+    {
       "title": "Ancient Romans Drank Warm Wine With Hot Ash Inside \ud83c\udf77 #history #rome #food",
       "views": 32,
       "likes": 0,
@@ -296,16 +306,6 @@
       "id": "v0tWWaz23kI"
     },
     {
-      "title": "Aztec Warriors Wore Wooden Armor Into Battle \ud83d\udee1\ufe0f #history #aztec #war",
-      "views": 41,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 24.39,
-      "comment_rate": 24.39,
-      "engagement": 146.34,
-      "id": "QKwdJiFYcgA"
-    },
-    {
       "title": "Ancient Romans Had Multi-Story Subways Built for Freight \ud83d\ude87 #history #rome #engineering",
       "views": 41,
       "likes": 1,
@@ -314,6 +314,16 @@
       "comment_rate": 24.39,
       "engagement": 146.34,
       "id": "K4lMfPA1DB0"
+    },
+    {
+      "title": "Aztec Warriors Wore Wooden Armor Into Battle \ud83d\udee1\ufe0f #history #aztec #war",
+      "views": 42,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 23.81,
+      "comment_rate": 23.81,
+      "engagement": 142.86,
+      "id": "QKwdJiFYcgA"
     },
     {
       "title": "Why Professional Tennis Balls Are Yellow \ud83c\udfbe #history #shorts",
@@ -334,16 +344,6 @@
       "comment_rate": 22.73,
       "engagement": 136.36,
       "id": "B6UwyoWIxKw"
-    },
-    {
-      "title": "Woolly Mammoths Survived While London Was Founded \ud83e\udda3 #history #london #animals",
-      "views": 37,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 27.03,
-      "engagement": 135.14,
-      "id": "jP2uZ6Hpt5s"
     }
   ],
   "engagement_bottom_10": [
@@ -448,5 +448,5 @@
       "id": "dUclhpk8DPs"
     }
   ],
-  "median_engagement": 49.69
+  "median_engagement": 49.5
 }
