@@ -1,11 +1,11 @@
 # What the numbers say about FaRu Fact
 
-Measured on 2026-12-25 from 127 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
+Measured on 2026-12-26 from 124 judged videos. These are this channel's own numbers, not a target copied from somewhere else.
 
-    median views per Short      50
-    median percent viewed       42.0
-    median subscribers per 1k   0.43
-    median comments per 1k      17.84
+    median views per Short      51.0
+    median percent viewed       42.3
+    median subscribers per 1k   0.44
+    median comments per 1k      18.33
     median shares per 1k        0.04
 
 ## The one thing to fix now: weak hook
@@ -18,28 +18,28 @@ This channel's own numbers prefer **21-35s** Shorts. Write the next batch to tha
 
 ## More of this - it is beating the channel median
 
-- tag **cosmos** (3 videos): views 235 vs 50 median, subs/1k 1.15 vs 0.43
-- tag **ancient** (5 videos): views 216 vs 50 median
-- title **correction** (15 videos): views 125 vs 50 median
-- tag **earth** (8 videos): views 98.5 vs 50 median, subs/1k 2.97 vs 0.43
-- hour_utc **08** (14 videos): views 94.5 vs 50 median
-- tag **astronomy** (5 videos): views 85 vs 50 median, subs/1k 0.69 vs 0.43
-- title **comparison** (13 videos): views 72 vs 50 median
-- title **plain** (15 videos): views 68 vs 50 median, subs/1k 0.79 vs 0.43
+- tag **cosmos** (3 videos): views 228 vs 51.0 median, subs/1k 1.15 vs 0.44
+- tag **ancient** (5 videos): views 216 vs 51.0 median
+- title **correction** (14 videos): views 146.5 vs 51.0 median
+- tag **earth** (8 videos): views 98.5 vs 51.0 median, subs/1k 2.97 vs 0.44
+- hour_utc **08** (14 videos): views 95.5 vs 51.0 median
+- tag **astronomy** (5 videos): views 85 vs 51.0 median, subs/1k 0.69 vs 0.44
+- title **comparison** (13 videos): views 72 vs 51.0 median
+- length **21-35s** (57 videos): views 68 vs 51.0 median, subs/1k 0.68 vs 0.44
 
 ## Stop making this - it has already been tested and lost
 
-- tag **bacteria** (3 videos): views 27 vs 50 median, 3 of 3 diagnosed as failures
-- tag **cleaning** (3 videos): views 27 vs 50 median, 2 of 3 diagnosed as failures
+- tag **bacteria** (3 videos): views 27 vs 51.0 median, 3 of 3 diagnosed as failures
+- tag **cleaning** (3 videos): views 27 vs 51.0 median, 2 of 3 diagnosed as failures
 
 ## What won, and what to build from it
 
-- **Why Cardboard Boxes Have Wavy Centers 📦 #facts #shorts #science** - 689% viewed vs 42% median
-- **Why Rivers Curve and Snake 🌊 #facts #geography #geology** - 58% viewed vs 42% median
-- **Many Stars You See Are Already Dead! ✨ #facts #space #astronomy** - views 235 - above this channel's best fifth (132); 58% viewed vs 42% median
+- **Why Skateboards Have Grip Tape 🛹 #facts #shorts #physics** - 63% viewed vs 42% median
+- **Why Cardboard Boxes Have Wavy Centers 📦 #facts #shorts #science** - 540% viewed vs 42% median
+- **Why Rivers Curve and Snake 🌊 #facts #geography #geology** - 53% viewed vs 42% median
+- **Many Stars You See Are Already Dead! ✨ #facts #space #astronomy** - views 228 - above this channel's best fifth (132); 58% viewed vs 42% median
 - **Why Guitars Have Circular Sound Holes 🎸 #facts #physics #music** - views 165 - above this channel's best fifth (132)
 - **Why Most Streetlights Glow Orange 💡 #facts #science #technology** - views 712 - above this channel's best fifth (132); 1.4 subs/1k vs 0.4 median
-- **How Spiders Avoid Their Own Sticky Webs! 🕷️ #facts #animals #science** - views 403 - above this channel's best fifth (132)
 
 Scale the principle, not the video: the same shape and length on a new subject in the same family, and a long-form on the subject that won.
 
@@ -61,6 +61,6 @@ Scale the principle, not the video: the same shape and length on a new subject i
 - **Dogs Don't See Only Black & White! 🐕 #facts #animals #biology** (845 views): views 845 - above this channel's best fifth (132); 63% viewed vs 42% median
   - a second Short in the same shape on a neighbouring subject to 'dogs don see' - what someone who watched this would want next, not this one reworded
   - queue a documentary about dogs don see - this Short is the cheapest test a twelve-minute idea can get, and it passed
-- **Why Your Tongue Doesn't Rest Where You Think!** (802 views): views 802 - above this channel's best fifth (132); 58% viewed vs 42% median
+- **Why Your Tongue Doesn't Rest Where You Think!** (803 views): views 803 - above this channel's best fifth (132); 58% viewed vs 42% median
   - a second Short in the same shape on a neighbouring subject to 'tongue doesn rest' - what someone who watched this would want next, not this one reworded
   - queue a documentary about tongue doesn rest - this Short is the cheapest test a twelve-minute idea can get, and it passed
