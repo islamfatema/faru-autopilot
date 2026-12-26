@@ -1,78 +1,78 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-25T12:57:57.582673+00:00",
+  "generated": "2026-12-26T12:19:00.514705+00:00",
   "subscribers": "47",
-  "total_views": "46415",
+  "total_views": "47473",
   "videos_analysed": 399,
-  "median_views_per_day": 1.3599999999999999,
+  "median_views_per_day": 1.38,
   "top_10": [
     {
-      "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
-      "views": 787,
-      "vpd": 1574.0,
+      "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
+      "views": 846,
+      "vpd": 1692.0,
       "verdict": "TOO_NEW",
+      "id": "QmEnSYLw68c"
+    },
+    {
+      "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
+      "views": 756,
+      "vpd": 535.22,
+      "verdict": "WINNER",
       "id": "ijmcp5oPuWI"
+    },
+    {
+      "title": "Why Airplane Windows Always Have a Tiny Hole \u2708\ufe0f #facts #aviation #physics",
+      "views": 55,
+      "vpd": 110.0,
+      "verdict": "TOO_NEW",
+      "id": "ccdFFgjNPWg"
     },
     {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
       "views": 714,
-      "vpd": 98.09,
+      "vpd": 86.55,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
-      "title": "Why Fastballs Curve in Baseball \u26be #facts #sports #physics",
-      "views": 48,
-      "vpd": 96.0,
-      "verdict": "TOO_NEW",
-      "id": "UQBubIyQhXo"
-    },
-    {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 975,
-      "vpd": 94.28,
+      "vpd": 86.19,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
-      "title": "Why Basketball Nets Have Open Bottoms \ud83c\udfc0 #facts #shorts #sports",
-      "views": 39,
-      "vpd": 78.0,
-      "verdict": "TOO_NEW",
-      "id": "vYLs0ohMCLo"
-    },
-    {
-      "title": "Why Bowling Balls Always Float in Water \ud83c\udfb3 #facts #physics #sports",
-      "views": 37,
-      "vpd": 74.0,
-      "verdict": "TOO_NEW",
-      "id": "WryMl17Oroo"
-    },
-    {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 909,
-      "vpd": 73.85,
+      "vpd": 68.45,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
+      "title": "Why Fastballs Curve in Baseball \u26be #facts #sports #physics",
+      "views": 75,
+      "vpd": 62.07,
+      "verdict": "WINNER",
+      "id": "UQBubIyQhXo"
+    },
+    {
       "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
       "views": 228,
-      "vpd": 65.3,
+      "vpd": 51.04,
       "verdict": "WINNER",
       "id": "IUxRjtYr42s"
     },
     {
-      "title": "How Geckos Walk Upside Down on Glass \ud83e\udd8e #facts #shorts #science",
-      "views": 32,
-      "vpd": 64.0,
-      "verdict": "TOO_NEW",
-      "id": "7copSVZ8Rl8"
+      "title": "Why Guitars Have Truss Rods Inside! \ud83c\udfb8 #facts #shorts #music",
+      "views": 55,
+      "vpd": 45.67,
+      "verdict": "WINNER",
+      "id": "p-D-tHcdeNI"
     },
     {
       "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
       "views": 403,
-      "vpd": 47.72,
+      "vpd": 42.8,
       "verdict": "WINNER",
       "id": "D1xa3PEUqKc"
     }
@@ -128,28 +128,34 @@
       "rate": 1.0
     },
     {
-      "tag": "mechanics",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
+      "tag": "aerodynamics",
+      "wins": 6,
+      "seen": 7,
+      "rate": 0.86
     },
     {
-      "tag": "earth",
-      "wins": 8,
-      "seen": 11,
-      "rate": 0.73
+      "tag": "paper",
+      "wins": 4,
+      "seen": 5,
+      "rate": 0.8
+    },
+    {
+      "tag": "music",
+      "wins": 4,
+      "seen": 5,
+      "rate": 0.8
+    },
+    {
+      "tag": "sports",
+      "wins": 4,
+      "seen": 5,
+      "rate": 0.8
     },
     {
       "tag": "aviation",
-      "wins": 5,
-      "seen": 7,
-      "rate": 0.71
-    },
-    {
-      "tag": "aerodynamics",
-      "wins": 5,
-      "seen": 7,
-      "rate": 0.71
+      "wins": 6,
+      "seen": 9,
+      "rate": 0.67
     },
     {
       "tag": "airplanes",
@@ -158,7 +164,7 @@
       "rate": 0.67
     },
     {
-      "tag": "egypt",
+      "tag": "metal",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -170,28 +176,22 @@
       "rate": 0.67
     },
     {
-      "tag": "sports",
+      "tag": "earth",
+      "wins": 7,
+      "seen": 11,
+      "rate": 0.64
+    },
+    {
+      "tag": "air",
       "wins": 3,
       "seen": 5,
       "rate": 0.6
-    },
-    {
-      "tag": "paper",
-      "wins": 3,
-      "seen": 5,
-      "rate": 0.6
-    },
-    {
-      "tag": "flight",
-      "wins": 4,
-      "seen": 7,
-      "rate": 0.57
     }
   ],
   "counts": {
-    "WINNER": 118,
+    "WINNER": 117,
     "AVERAGE": 142,
-    "UNDERPERFORMER": 130,
+    "UNDERPERFORMER": 131,
     "TOO_NEW": 9
   },
   "engagement_top_15": [
@@ -316,16 +316,6 @@
       "id": "jLaOwfga1rU"
     },
     {
-      "title": "How Geckos Walk Upside Down on Glass \ud83e\udd8e #facts #shorts #science",
-      "views": 32,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 31.25,
-      "engagement": 156.25,
-      "id": "7copSVZ8Rl8"
-    },
-    {
       "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
       "views": 32,
       "likes": 0,
@@ -344,6 +334,16 @@
       "comment_rate": 31.25,
       "engagement": 156.25,
       "id": "9APZk4QmZ28"
+    },
+    {
+      "title": "Why Credit Cards Have Raised Numbers \ud83d\udcb3 #facts #history #money",
+      "views": 33,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 30.3,
+      "engagement": 151.52,
+      "id": "4snaOUwo9S0"
     }
   ],
   "engagement_bottom_10": [
@@ -389,12 +389,12 @@
     },
     {
       "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
-      "views": 787,
+      "views": 756,
       "likes": 1,
       "comments": 1,
-      "like_rate": 1.27,
-      "comment_rate": 1.27,
-      "engagement": 7.62,
+      "like_rate": 1.32,
+      "comment_rate": 1.32,
+      "engagement": 7.94,
       "id": "ijmcp5oPuWI"
     },
     {
