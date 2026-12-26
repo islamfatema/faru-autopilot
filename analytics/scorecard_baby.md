@@ -1,11 +1,11 @@
 # Subscriber scorecard - LuluLand Baby
 
-Measured 2026-12-25 from YouTube Analytics. Gained and lost are both real; net is what matters.
+Measured 2026-12-26 from YouTube Analytics. Gained and lost are both real; net is what matters.
 
     CURRENT SUBSCRIBERS            21
-    GAINED - LAST 7 DAYS           5
+    GAINED - LAST 7 DAYS           2
     LOST   - LAST 7 DAYS           0
-    NET    - LAST 7 DAYS           +5
+    NET    - LAST 7 DAYS           +2
     GAINED - LAST 28 DAYS          21
     LOST   - LAST 28 DAYS          0
     NET    - LAST 28 DAYS          +21
