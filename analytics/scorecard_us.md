@@ -1,6 +1,6 @@
 # Subscriber scorecard - Rise With Fate
 
-Measured 2026-12-25 from YouTube Analytics. Gained and lost are both real; net is what matters.
+Measured 2026-12-26 from YouTube Analytics. Gained and lost are both real; net is what matters.
 
     CURRENT SUBSCRIBERS            193
     GAINED - LAST 7 DAYS           0
@@ -15,20 +15,20 @@ Measured 2026-12-25 from YouTube Analytics. Gained and lost are both real; net i
 
 ## Videos that cost subscribers in the last 28 days
 
-- **Your Overwhelm Hides Direction 🧭 #focus #clarity #action** - gained 1, lost 1, net +0 on 45 views
+- **Your Overwhelm Hides Direction 🧭 #focus #clarity #action** - gained 1, lost 1, net +0 on 27 views
 
 ## Monetisation, by YouTube's own thresholds
 
     subscribers             193 / 1,000        gap 807
     FAN FUNDING (the nearer gate - memberships, Super Thanks, Shopping; not ad revenue)
     subscribers           193 / 500        gap 307
-    watch hours           4.4 / 3000       gap 2995.6   long-form only
-    or Shorts views     19809 / 3000000    gap 2980191   (90 days, public count - the qualified one is roughly a quarter)
+    watch hours           4.6 / 3000       gap 2995.4   long-form only
+    or Shorts views     19283 / 3000000    gap 2980717   (90 days, public count - the qualified one is roughly a quarter)
 
     AD REVENUE (the far gate; its bar rises 1 Feb 2027)
-    watch hours (365d)        4.4 / 4,000      gap 3995.6   long-form only
-    of a 103.0 hour channel total - Shorts do not count toward this threshold
-    Shorts views (90d)        19809 / 10,000,000  gap 9980191
+    watch hours (365d)        4.6 / 4,000      gap 3995.4   long-form only
+    of a 103.2 hour channel total - Shorts do not count toward this threshold
+    Shorts views (90d)        19283 / 10,000,000  gap 9980717
 
-    at the last 28 days' rate: 2260 days to 1,000 subscribers, 279692 days to 4,000 hours
+    at the last 28 days' rate: 2260 days to 1,000 subscribers, 186452 days to 4,000 hours
 
