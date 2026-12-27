@@ -1,16 +1,14 @@
 {
  "key": "history",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "fitness",
-  "art",
-  "armor",
   "army",
   "citizenship",
-  "empire",
   "ancient",
-  "exploration"
+  "exploration",
+  "conquest"
  ],
  "avoid_tags": [
   "finance",
@@ -18,8 +16,8 @@
   "inflation",
   "animals",
   "economics",
-  "customs",
-  "business"
+  "business",
+  "customs"
  ],
  "prefer_title_shapes": [
   "plain",
@@ -27,7 +25,6 @@
  ],
  "prefer_length": [],
  "prefer_hours_utc": [
-  "09",
   "13"
  ],
  "recovery_mode": false,
