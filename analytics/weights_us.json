@@ -1,16 +1,16 @@
 {
  "key": "us",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
   "confidence",
   "habits",
   "emotions",
   "energy",
-  "boundaries",
   "communication",
-  "inspiration",
-  "clarity"
+  "motivation",
+  "boundaries",
+  "focus"
  ],
  "avoid_tags": [
   "authenticity"
