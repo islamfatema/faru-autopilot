@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-26T12:19:00.514705+00:00",
+  "generated": "2026-12-27T12:33:34.280430+00:00",
   "subscribers": "47",
-  "total_views": "47473",
+  "total_views": "48655",
   "videos_analysed": 399,
-  "median_views_per_day": 1.38,
+  "median_views_per_day": 1.35,
   "top_10": [
     {
       "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
-      "views": 846,
-      "vpd": 1692.0,
-      "verdict": "TOO_NEW",
+      "views": 937,
+      "vpd": 823.74,
+      "verdict": "WINNER",
       "id": "QmEnSYLw68c"
     },
     {
       "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
       "views": 756,
-      "vpd": 535.22,
+      "vpd": 311.75,
       "verdict": "WINNER",
       "id": "ijmcp5oPuWI"
     },
     {
-      "title": "Why Airplane Windows Always Have a Tiny Hole \u2708\ufe0f #facts #aviation #physics",
-      "views": 55,
-      "vpd": 110.0,
-      "verdict": "TOO_NEW",
-      "id": "ccdFFgjNPWg"
-    },
-    {
-      "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
-      "views": 714,
-      "vpd": 86.55,
-      "verdict": "WINNER",
-      "id": "HAkC0H5cOe4"
-    },
-    {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 975,
-      "vpd": 86.19,
+      "vpd": 79.11,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
+      "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
+      "views": 714,
+      "vpd": 77.09,
+      "verdict": "WINNER",
+      "id": "HAkC0H5cOe4"
+    },
+    {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 909,
-      "vpd": 68.45,
+      "vpd": 63.6,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
-      "title": "Why Fastballs Curve in Baseball \u26be #facts #sports #physics",
-      "views": 75,
-      "vpd": 62.07,
-      "verdict": "WINNER",
-      "id": "UQBubIyQhXo"
-    },
-    {
-      "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
-      "views": 228,
-      "vpd": 51.04,
-      "verdict": "WINNER",
-      "id": "IUxRjtYr42s"
-    },
-    {
       "title": "Why Guitars Have Truss Rods Inside! \ud83c\udfb8 #facts #shorts #music",
-      "views": 55,
-      "vpd": 45.67,
+      "views": 94,
+      "vpd": 42.41,
       "verdict": "WINNER",
       "id": "p-D-tHcdeNI"
     },
     {
+      "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
+      "views": 228,
+      "vpd": 41.64,
+      "verdict": "WINNER",
+      "id": "IUxRjtYr42s"
+    },
+    {
+      "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
+      "views": 924,
+      "vpd": 40.07,
+      "verdict": "WINNER",
+      "id": "k8-MFKTuStE"
+    },
+    {
       "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
       "views": 403,
-      "vpd": 42.8,
+      "vpd": 38.64,
       "verdict": "WINNER",
       "id": "D1xa3PEUqKc"
+    },
+    {
+      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
+      "views": 850,
+      "vpd": 38.36,
+      "verdict": "WINNER",
+      "id": "-sJRF5dZFiQ"
     }
   ],
   "bottom_5": [
@@ -134,12 +134,6 @@
       "rate": 0.86
     },
     {
-      "tag": "paper",
-      "wins": 4,
-      "seen": 5,
-      "rate": 0.8
-    },
-    {
       "tag": "music",
       "wins": 4,
       "seen": 5,
@@ -153,18 +147,24 @@
     },
     {
       "tag": "aviation",
-      "wins": 6,
+      "wins": 7,
       "seen": 9,
-      "rate": 0.67
+      "rate": 0.78
     },
     {
-      "tag": "airplanes",
+      "tag": "tools",
+      "wins": 3,
+      "seen": 4,
+      "rate": 0.75
+    },
+    {
+      "tag": "coins",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     },
     {
-      "tag": "metal",
+      "tag": "airplanes",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -182,7 +182,7 @@
       "rate": 0.64
     },
     {
-      "tag": "air",
+      "tag": "metal",
       "wins": 3,
       "seen": 5,
       "rate": 0.6
@@ -190,21 +190,11 @@
   ],
   "counts": {
     "WINNER": 117,
-    "AVERAGE": 142,
-    "UNDERPERFORMER": 131,
+    "AVERAGE": 147,
+    "UNDERPERFORMER": 126,
     "TOO_NEW": 9
   },
   "engagement_top_15": [
-    {
-      "title": "Why Are Your Closed Eyes Not Pitch Black? \ud83d\udc41\ufe0f #brain #vision #science",
-      "views": 33,
-      "likes": 1,
-      "comments": 4,
-      "like_rate": 30.3,
-      "comment_rate": 121.21,
-      "engagement": 636.36,
-      "id": "bn647XAim-E"
-    },
     {
       "title": "Why Does Your Skin Shed Millions of Cells Daily?",
       "views": 30,
@@ -266,16 +256,6 @@
       "id": "pG4ojYRy-_U"
     },
     {
-      "title": "Why Does Food Poisoning Happen Hours Later? \ud83e\udd22 #food #science #biology",
-      "views": 30,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 33.33,
-      "engagement": 166.67,
-      "id": "ZZtRZp7-DLc"
-    },
-    {
       "title": "Does your pillow double in weight? #home#science#facts",
       "views": 36,
       "likes": 1,
@@ -304,6 +284,26 @@
       "comment_rate": 27.03,
       "engagement": 162.16,
       "id": "W1IcvUDpNE0"
+    },
+    {
+      "title": "Why Coins Have Ridges on the Edges \ud83e\ude99 #facts #history #money",
+      "views": 31,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 32.26,
+      "engagement": 161.29,
+      "id": "1375pTtpoAU"
+    },
+    {
+      "title": "Why Does Food Poisoning Happen Hours Later? \ud83e\udd22 #food #science #biology",
+      "views": 31,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 32.26,
+      "engagement": 161.29,
+      "id": "ZZtRZp7-DLc"
     },
     {
       "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
@@ -348,16 +348,6 @@
   ],
   "engagement_bottom_10": [
     {
-      "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
-      "views": 850,
-      "likes": 9,
-      "comments": 0,
-      "like_rate": 10.59,
-      "comment_rate": 0.0,
-      "engagement": 10.59,
-      "id": "-sJRF5dZFiQ"
-    },
-    {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 975,
       "likes": 5,
@@ -376,6 +366,16 @@
       "comment_rate": 1.25,
       "engagement": 9.96,
       "id": "4VT0qlBq1eY"
+    },
+    {
+      "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
+      "views": 937,
+      "likes": 4,
+      "comments": 1,
+      "like_rate": 4.27,
+      "comment_rate": 1.07,
+      "engagement": 9.61,
+      "id": "QmEnSYLw68c"
     },
     {
       "title": "Sloths Can Hold Their Breath Longer Than Dolphins \ud83e\udda5 #facts #shorts",
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 75.76
+  "median_engagement": 74.47
 }
