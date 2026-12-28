@@ -1,78 +1,78 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-27T12:33:34.280430+00:00",
+  "generated": "2026-12-28T15:26:12.979942+00:00",
   "subscribers": "47",
-  "total_views": "48655",
+  "total_views": "48986",
   "videos_analysed": 399,
-  "median_views_per_day": 1.35,
+  "median_views_per_day": 1.31,
   "top_10": [
     {
+      "title": "Why Neon Light Glows in Different Colors \ud83d\udca1 #facts #science #physics",
+      "views": 877,
+      "vpd": 1754.0,
+      "verdict": "TOO_NEW",
+      "id": "vzfivCS0sMI"
+    },
+    {
       "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
-      "views": 937,
-      "vpd": 823.74,
+      "views": 1025,
+      "vpd": 454.71,
       "verdict": "WINNER",
       "id": "QmEnSYLw68c"
     },
     {
       "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
-      "views": 756,
-      "vpd": 311.75,
+      "views": 754,
+      "vpd": 212.89,
       "verdict": "WINNER",
       "id": "ijmcp5oPuWI"
     },
     {
+      "title": "Why Tennis Balls Are Fuzzy \ud83c\udfbe #facts #sports #physics",
+      "views": 91,
+      "vpd": 81.49,
+      "verdict": "WINNER",
+      "id": "K5WFDx3Ns7w"
+    },
+    {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 975,
-      "vpd": 79.11,
+      "vpd": 72.51,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
-      "views": 714,
-      "vpd": 77.09,
+      "views": 715,
+      "vpd": 68.86,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
-      "views": 909,
-      "vpd": 63.6,
+      "views": 910,
+      "vpd": 59.06,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
-      "title": "Why Guitars Have Truss Rods Inside! \ud83c\udfb8 #facts #shorts #music",
-      "views": 94,
-      "vpd": 42.41,
-      "verdict": "WINNER",
-      "id": "p-D-tHcdeNI"
-    },
-    {
-      "title": "Many Stars You See Are Already Dead! \u2728 #facts #space #astronomy",
-      "views": 228,
-      "vpd": 41.64,
-      "verdict": "WINNER",
-      "id": "IUxRjtYr42s"
+      "title": "How a Moving Bicycle Stays Upright! \ud83d\udeb2 #facts #physics #engineering",
+      "views": 21,
+      "vpd": 42.0,
+      "verdict": "TOO_NEW",
+      "id": "xI45LglKGdk"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
-      "views": 924,
-      "vpd": 40.07,
+      "views": 925,
+      "vpd": 38.26,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
-      "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
-      "views": 403,
-      "vpd": 38.64,
-      "verdict": "WINNER",
-      "id": "D1xa3PEUqKc"
-    },
-    {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 38.36,
+      "vpd": 36.52,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     }
@@ -129,9 +129,21 @@
     },
     {
       "tag": "aerodynamics",
-      "wins": 6,
-      "seen": 7,
-      "rate": 0.86
+      "wins": 7,
+      "seen": 8,
+      "rate": 0.88
+    },
+    {
+      "tag": "sports",
+      "wins": 5,
+      "seen": 6,
+      "rate": 0.83
+    },
+    {
+      "tag": "metal",
+      "wins": 4,
+      "seen": 5,
+      "rate": 0.8
     },
     {
       "tag": "music",
@@ -140,22 +152,22 @@
       "rate": 0.8
     },
     {
-      "tag": "sports",
-      "wins": 4,
-      "seen": 5,
-      "rate": 0.8
-    },
-    {
       "tag": "aviation",
-      "wins": 7,
+      "wins": 6,
       "seen": 9,
-      "rate": 0.78
+      "rate": 0.67
     },
     {
-      "tag": "tools",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
+      "tag": "lightning",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "math",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
     },
     {
       "tag": "coins",
@@ -174,25 +186,13 @@
       "wins": 2,
       "seen": 3,
       "rate": 0.67
-    },
-    {
-      "tag": "earth",
-      "wins": 7,
-      "seen": 11,
-      "rate": 0.64
-    },
-    {
-      "tag": "metal",
-      "wins": 3,
-      "seen": 5,
-      "rate": 0.6
     }
   ],
   "counts": {
-    "WINNER": 117,
-    "AVERAGE": 147,
-    "UNDERPERFORMER": 126,
-    "TOO_NEW": 9
+    "WINNER": 121,
+    "AVERAGE": 150,
+    "UNDERPERFORMER": 122,
+    "TOO_NEW": 6
   },
   "engagement_top_15": [
     {
@@ -214,16 +214,6 @@
       "comment_rate": 32.26,
       "engagement": 193.55,
       "id": "H1TSCAUs1Ck"
-    },
-    {
-      "title": "Why Water Actually Puts Out Fire \ud83d\udd25 #facts #science #physics",
-      "views": 32,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 31.25,
-      "comment_rate": 31.25,
-      "engagement": 187.5,
-      "id": "_BLTIpBzxKA"
     },
     {
       "title": "Is Your Window Glass Melting Slowly?",
@@ -326,16 +316,6 @@
       "id": "9_uHlNNQ-tI"
     },
     {
-      "title": "Why Does Your Phone Die Fast At 20 Percent? \ud83d\udcf1 #tech #phone #science",
-      "views": 32,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 31.25,
-      "engagement": 156.25,
-      "id": "9APZk4QmZ28"
-    },
-    {
       "title": "Why Credit Cards Have Raised Numbers \ud83d\udcb3 #facts #history #money",
       "views": 33,
       "likes": 0,
@@ -344,19 +324,29 @@
       "comment_rate": 30.3,
       "engagement": 151.52,
       "id": "4snaOUwo9S0"
+    },
+    {
+      "title": "How Long Can Your Body Actually Run? \ud83c\udfc3 #body #science #fitness",
+      "views": 40,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 25.0,
+      "comment_rate": 25.0,
+      "engagement": 150.0,
+      "id": "F_j57fzZByU"
+    },
+    {
+      "title": "Why Rubber Bands Snap Back Into Shape \ud83e\udea2 #facts #shorts #science",
+      "views": 34,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 29.41,
+      "engagement": 147.06,
+      "id": "7stqlrMKfXA"
     }
   ],
   "engagement_bottom_10": [
-    {
-      "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 975,
-      "likes": 5,
-      "comments": 1,
-      "like_rate": 5.13,
-      "comment_rate": 1.03,
-      "engagement": 10.26,
-      "id": "CECQlcBIWq8"
-    },
     {
       "title": "Why Your Tongue Doesn't Rest Where You Think!",
       "views": 803,
@@ -369,12 +359,12 @@
     },
     {
       "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
-      "views": 937,
+      "views": 1025,
       "likes": 4,
       "comments": 1,
-      "like_rate": 4.27,
-      "comment_rate": 1.07,
-      "engagement": 9.61,
+      "like_rate": 3.9,
+      "comment_rate": 0.98,
+      "engagement": 8.78,
       "id": "QmEnSYLw68c"
     },
     {
@@ -388,23 +378,33 @@
       "id": "srzZQJnC88w"
     },
     {
+      "title": "Why Neon Light Glows in Different Colors \ud83d\udca1 #facts #science #physics",
+      "views": 877,
+      "likes": 2,
+      "comments": 1,
+      "like_rate": 2.28,
+      "comment_rate": 1.14,
+      "engagement": 7.98,
+      "id": "vzfivCS0sMI"
+    },
+    {
       "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
-      "views": 756,
+      "views": 754,
       "likes": 1,
       "comments": 1,
-      "like_rate": 1.32,
-      "comment_rate": 1.32,
-      "engagement": 7.94,
+      "like_rate": 1.33,
+      "comment_rate": 1.33,
+      "engagement": 7.96,
       "id": "ijmcp5oPuWI"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
-      "views": 924,
+      "views": 925,
       "likes": 2,
       "comments": 1,
       "like_rate": 2.16,
       "comment_rate": 1.08,
-      "engagement": 7.58,
+      "engagement": 7.57,
       "id": "k8-MFKTuStE"
     },
     {
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 74.47
+  "median_engagement": 73.53
 }
