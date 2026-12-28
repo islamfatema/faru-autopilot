@@ -1,13 +1,15 @@
 {
  "key": "fun",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
   "cosmos",
   "ancient",
   "earth",
   "astronomy",
-  "eyes"
+  "cars",
+  "anatomy",
+  "funfacts"
  ],
  "avoid_tags": [
   "bacteria",
@@ -23,8 +25,7 @@
  ],
  "prefer_hours_utc": [
   "08",
-  "06",
-  "03"
+  "06"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
