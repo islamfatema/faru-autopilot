@@ -1,6 +1,6 @@
 # Subscriber scorecard - LuluLand Baby
 
-Measured 2026-12-27 from YouTube Analytics. Gained and lost are both real; net is what matters.
+Measured 2026-12-28 from YouTube Analytics. Gained and lost are both real; net is what matters.
 
     CURRENT SUBSCRIBERS            21
     GAINED - LAST 7 DAYS           0
@@ -17,13 +17,13 @@ Measured 2026-12-27 from YouTube Analytics. Gained and lost are both real; net i
     subscribers              21 / 1,000        gap 979
     FAN FUNDING (the nearer gate - memberships, Super Thanks, Shopping; not ad revenue)
     subscribers            21 / 500        gap 479
-    watch hours          22.1 / 3000       gap 2977.9   long-form only
-    or Shorts views       263 / 3000000    gap 2999737   (90 days, public count - the qualified one is roughly a quarter)
+    watch hours          22.2 / 3000       gap 2977.8   long-form only
+    or Shorts views       265 / 3000000    gap 2999735   (90 days, public count - the qualified one is roughly a quarter)
 
     AD REVENUE (the far gate; its bar rises 1 Feb 2027)
-    watch hours (365d)       22.1 / 4,000      gap 3977.9   long-form only
+    watch hours (365d)       22.2 / 4,000      gap 3977.8   long-form only
     of a 22.5 hour channel total - Shorts do not count toward this threshold
-    Shorts views (90d)          263 / 10,000,000  gap 9999737
+    Shorts views (90d)          265 / 10,000,000  gap 9999735
 
-    at the last 28 days' rate: 1305 days to 1,000 subscribers, 5040 days to 4,000 hours
+    at the last 28 days' rate: 1305 days to 1,000 subscribers, 5017 days to 4,000 hours
 
