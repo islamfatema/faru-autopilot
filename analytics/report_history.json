@@ -1,80 +1,80 @@
 {
   "channel": "History That Explains the World",
-  "generated": "2026-12-28T15:26:09.039599+00:00",
+  "generated": "2026-12-29T14:27:15.605457+00:00",
   "subscribers": "159",
-  "total_views": "116824",
+  "total_views": "116939",
   "videos_analysed": 400,
-  "median_views_per_day": 2.465,
+  "median_views_per_day": 2.39,
   "top_10": [
     {
       "title": "Why Bathmats Have Rubber Backing \ud83d\udec1 #history #home #safety",
-      "views": 1058,
-      "vpd": 245.81,
+      "views": 1059,
+      "vpd": 201.08,
       "verdict": "WINNER",
       "id": "ABsGN5SOZj8"
     },
     {
+      "title": "Abraham Lincoln Shared the Planet With the Last Samurai \ud83c\uddfa\ud83c\uddf8 #history #japan #shorts",
+      "views": 87,
+      "vpd": 174.0,
+      "verdict": "TOO_NEW",
+      "id": "6UPAkCiQrmU"
+    },
+    {
       "title": "Why Firefighters Wear Red Helmets and Coats \ud83d\ude92 #history #shorts #safety",
       "views": 1097,
-      "vpd": 66.12,
+      "vpd": 62.49,
       "verdict": "WINNER",
       "id": "F5fENQWcfPk"
     },
     {
+      "title": "The \"Thumbs Up\" Gesture Has Ancient Roots \ud83d\udc4d #history #shorts #rome",
+      "views": 29,
+      "vpd": 58.0,
+      "verdict": "TOO_NEW",
+      "id": "7I-C6T6eDxQ"
+    },
+    {
       "title": "Ancient Romans Taxed Urine to Fund the Treasury \ud83e\ude99 #history #rome #economy",
       "views": 1008,
-      "vpd": 54.17,
+      "vpd": 51.51,
       "verdict": "WINNER",
       "id": "6lpoTEFySKI"
     },
     {
+      "title": "Abraham Lincoln Was a Licensed Bartender \ud83c\udf7b #history #presidents #america",
+      "views": 27,
+      "vpd": 51.02,
+      "verdict": "WINNER",
+      "id": "Pw6fxm7XxVE"
+    },
+    {
       "title": "Why We Call an Unlucky Streak a Jinx \ud83e\udd85 #history #shorts #language",
       "views": 177,
-      "vpd": 51.06,
+      "vpd": 39.96,
       "verdict": "WINNER",
       "id": "nXJo6LBvEbE"
     },
     {
+      "title": "Ancient Babies Wore No Disposable Diapers \ud83d\udc76 #history #parenting #innovation",
+      "views": 1168,
+      "vpd": 38.95,
+      "verdict": "WINNER",
+      "id": "VoqgXQ1QFvU"
+    },
+    {
       "title": "Why Sinks Have an Overflow Hole \ud83d\udebf #history #design #safety",
       "views": 116,
-      "vpd": 50.25,
+      "vpd": 35.51,
       "verdict": "WINNER",
       "id": "Q9LYQ1tH9rs"
     },
     {
       "title": "Why Fast Food French Fries Are Cut So Thin \ud83c\udf5f #history #food #shorts",
-      "views": 114,
-      "vpd": 49.39,
+      "views": 115,
+      "vpd": 35.2,
       "verdict": "WINNER",
       "id": "4MrV4nB18CM"
-    },
-    {
-      "title": "Ancient Babies Wore No Disposable Diapers \ud83d\udc76 #history #parenting #innovation",
-      "views": 1168,
-      "vpd": 40.25,
-      "verdict": "WINNER",
-      "id": "VoqgXQ1QFvU"
-    },
-    {
-      "title": "Why Musicians Use Sheet Music Stands \ud83c\udfbc #history #shorts #music",
-      "views": 47,
-      "vpd": 39.86,
-      "verdict": "WINNER",
-      "id": "rkNQUL12vTc"
-    },
-    {
-      "title": "Medieval Castles Had Moats Filled With Mud \ud83c\udff0 #history #medieval #architecture",
-      "views": 49,
-      "vpd": 37.57,
-      "verdict": "WINNER",
-      "id": "4GyqImuMKOw"
-    },
-    {
-      "title": "Ancient Romans Drank Wine Mixed With Melted Snow \ud83c\udf77 #history #rome #food",
-      "views": 492,
-      "vpd": 31.98,
-      "verdict": "WINNER",
-      "id": "-Gr_7xDrco0"
     }
   ],
   "bottom_5": [
@@ -146,6 +146,18 @@
       "rate": 0.67
     },
     {
+      "tag": "samurai",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "ocean",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
       "tag": "hair",
       "wins": 2,
       "seen": 3,
@@ -174,25 +186,13 @@
       "wins": 2,
       "seen": 3,
       "rate": 0.67
-    },
-    {
-      "tag": "gaming",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "army",
-      "wins": 5,
-      "seen": 8,
-      "rate": 0.62
     }
   ],
   "counts": {
-    "WINNER": 123,
-    "AVERAGE": 140,
+    "WINNER": 127,
+    "AVERAGE": 143,
     "UNDERPERFORMER": 127,
-    "TOO_NEW": 10
+    "TOO_NEW": 3
   },
   "engagement_top_15": [
     {
@@ -316,16 +316,6 @@
       "id": "K4lMfPA1DB0"
     },
     {
-      "title": "Medieval Castles Had Moats Filled With Mud \ud83c\udff0 #history #medieval #architecture",
-      "views": 49,
-      "likes": 2,
-      "comments": 1,
-      "like_rate": 40.82,
-      "comment_rate": 20.41,
-      "engagement": 142.86,
-      "id": "4GyqImuMKOw"
-    },
-    {
       "title": "Why Professional Tennis Balls Are Yellow \ud83c\udfbe #history #shorts",
       "views": 35,
       "likes": 0,
@@ -344,9 +334,29 @@
       "comment_rate": 22.73,
       "engagement": 136.36,
       "id": "B6UwyoWIxKw"
+    },
+    {
+      "title": "Woolly Mammoths Survived While London Was Founded \ud83e\udda3 #history #london #animals",
+      "views": 37,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 27.03,
+      "engagement": 135.14,
+      "id": "jP2uZ6Hpt5s"
     }
   ],
   "engagement_bottom_10": [
+    {
+      "title": "Why Slot Machines Have Fruit Symbols \ud83c\udf52 #history #shorts #gaming",
+      "views": 51,
+      "likes": 0,
+      "comments": 0,
+      "like_rate": 0.0,
+      "comment_rate": 0.0,
+      "engagement": 0.0,
+      "id": "PHcLQB7NSWw"
+    },
     {
       "title": "Why Doughnuts Have Holes in the Middle \ud83c\udf69 #history #shorts",
       "views": 38,
@@ -436,16 +446,6 @@
       "comment_rate": 0.0,
       "engagement": 0.0,
       "id": "jMku6xTp9bo"
-    },
-    {
-      "title": "The Taj Mahal is Younger Than the Telescope \ud83d\udd4c #history #science #shorts",
-      "views": 32,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "dUclhpk8DPs"
     }
   ],
   "median_engagement": 48.78

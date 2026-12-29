@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-28T15:26:12.979942+00:00",
+  "generated": "2026-12-29T14:27:19.879000+00:00",
   "subscribers": "47",
-  "total_views": "48986",
+  "total_views": "49999",
   "videos_analysed": 399,
-  "median_views_per_day": 1.31,
+  "median_views_per_day": 1.275,
   "top_10": [
     {
       "title": "Why Neon Light Glows in Different Colors \ud83d\udca1 #facts #science #physics",
-      "views": 877,
-      "vpd": 1754.0,
-      "verdict": "TOO_NEW",
+      "views": 894,
+      "vpd": 771.8,
+      "verdict": "WINNER",
       "id": "vzfivCS0sMI"
     },
     {
       "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
-      "views": 1025,
-      "vpd": 454.71,
+      "views": 1026,
+      "vpd": 319.38,
       "verdict": "WINNER",
       "id": "QmEnSYLw68c"
     },
     {
       "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
       "views": 754,
-      "vpd": 212.89,
+      "vpd": 167.4,
       "verdict": "WINNER",
       "id": "ijmcp5oPuWI"
     },
     {
-      "title": "Why Tennis Balls Are Fuzzy \ud83c\udfbe #facts #sports #physics",
-      "views": 91,
-      "vpd": 81.49,
-      "verdict": "WINNER",
-      "id": "K5WFDx3Ns7w"
-    },
-    {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 975,
-      "vpd": 72.51,
+      "vpd": 67.69,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
       "views": 715,
-      "vpd": 68.86,
+      "vpd": 63.04,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 910,
-      "vpd": 59.06,
+      "vpd": 55.59,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
-      "title": "How a Moving Bicycle Stays Upright! \ud83d\udeb2 #facts #physics #engineering",
-      "views": 21,
-      "vpd": 42.0,
-      "verdict": "TOO_NEW",
-      "id": "xI45LglKGdk"
+      "title": "Why Tennis Balls Are Fuzzy \ud83c\udfbe #facts #sports #physics",
+      "views": 112,
+      "vpd": 53.98,
+      "verdict": "WINNER",
+      "id": "K5WFDx3Ns7w"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 925,
-      "vpd": 38.26,
+      "vpd": 36.79,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 36.52,
+      "vpd": 35.07,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
+    },
+    {
+      "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
+      "views": 403,
+      "vpd": 32.22,
+      "verdict": "WINNER",
+      "id": "D1xa3PEUqKc"
     }
   ],
   "bottom_5": [
@@ -116,22 +116,16 @@
   ],
   "winning_tags": [
     {
-      "tag": "digestion",
-      "wins": 4,
-      "seen": 4,
-      "rate": 1.0
-    },
-    {
       "tag": "mountains",
       "wins": 3,
       "seen": 3,
       "rate": 1.0
     },
     {
-      "tag": "aerodynamics",
-      "wins": 7,
-      "seen": 8,
-      "rate": 0.88
+      "tag": "digestion",
+      "wins": 3,
+      "seen": 3,
+      "rate": 1.0
     },
     {
       "tag": "sports",
@@ -152,13 +146,13 @@
       "rate": 0.8
     },
     {
-      "tag": "aviation",
-      "wins": 6,
+      "tag": "aerodynamics",
+      "wins": 7,
       "seen": 9,
-      "rate": 0.67
+      "rate": 0.78
     },
     {
-      "tag": "lightning",
+      "tag": "bread",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -176,25 +170,41 @@
       "rate": 0.67
     },
     {
-      "tag": "airplanes",
+      "tag": "microbes",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
     },
     {
-      "tag": "microbes",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
+      "tag": "earth",
+      "wins": 7,
+      "seen": 11,
+      "rate": 0.64
+    },
+    {
+      "tag": "material",
+      "wins": 3,
+      "seen": 5,
+      "rate": 0.6
     }
   ],
   "counts": {
-    "WINNER": 121,
+    "WINNER": 122,
     "AVERAGE": 150,
-    "UNDERPERFORMER": 122,
-    "TOO_NEW": 6
+    "UNDERPERFORMER": 124,
+    "TOO_NEW": 3
   },
   "engagement_top_15": [
+    {
+      "title": "Why Geese Fly in a 'V' Shape! \ud83e\udda2 #animals #nature #physics",
+      "views": 30,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 33.33,
+      "comment_rate": 33.33,
+      "engagement": 200.0,
+      "id": "yY8Wq0fiJ8w"
+    },
     {
       "title": "Why Does Your Skin Shed Millions of Cells Daily?",
       "views": 30,
@@ -334,16 +344,6 @@
       "comment_rate": 25.0,
       "engagement": 150.0,
       "id": "F_j57fzZByU"
-    },
-    {
-      "title": "Why Rubber Bands Snap Back Into Shape \ud83e\udea2 #facts #shorts #science",
-      "views": 34,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 29.41,
-      "engagement": 147.06,
-      "id": "7stqlrMKfXA"
     }
   ],
   "engagement_bottom_10": [
@@ -359,12 +359,12 @@
     },
     {
       "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
-      "views": 1025,
+      "views": 1026,
       "likes": 4,
       "comments": 1,
       "like_rate": 3.9,
-      "comment_rate": 0.98,
-      "engagement": 8.78,
+      "comment_rate": 0.97,
+      "engagement": 8.77,
       "id": "QmEnSYLw68c"
     },
     {
@@ -378,16 +378,6 @@
       "id": "srzZQJnC88w"
     },
     {
-      "title": "Why Neon Light Glows in Different Colors \ud83d\udca1 #facts #science #physics",
-      "views": 877,
-      "likes": 2,
-      "comments": 1,
-      "like_rate": 2.28,
-      "comment_rate": 1.14,
-      "engagement": 7.98,
-      "id": "vzfivCS0sMI"
-    },
-    {
       "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
       "views": 754,
       "likes": 1,
@@ -396,6 +386,16 @@
       "comment_rate": 1.33,
       "engagement": 7.96,
       "id": "ijmcp5oPuWI"
+    },
+    {
+      "title": "Why Neon Light Glows in Different Colors \ud83d\udca1 #facts #science #physics",
+      "views": 894,
+      "likes": 2,
+      "comments": 1,
+      "like_rate": 2.24,
+      "comment_rate": 1.12,
+      "engagement": 7.83,
+      "id": "vzfivCS0sMI"
     },
     {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 73.53
+  "median_engagement": 75.76
 }
