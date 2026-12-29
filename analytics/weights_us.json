@@ -1,27 +1,25 @@
 {
  "key": "us",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
-  "confidence",
-  "emotions",
   "habits",
+  "emotions",
+  "clarity",
   "energy",
   "boundaries",
-  "hardwork",
   "communication",
-  "clarity"
+  "inspiration"
  ],
- "avoid_tags": [],
+ "avoid_tags": [
+  "authenticity"
+ ],
  "prefer_title_shapes": [
   "question"
  ],
- "prefer_length": [
-  "<=20s"
- ],
+ "prefer_length": [],
  "prefer_hours_utc": [
-  "00",
-  "10"
+  "00"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
