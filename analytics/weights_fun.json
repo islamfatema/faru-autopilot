@@ -1,15 +1,14 @@
 {
  "key": "fun",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
   "cosmos",
   "ancient",
-  "earth",
-  "astronomy",
-  "cars",
   "anatomy",
-  "funfacts"
+  "engineering",
+  "cars",
+  "earth"
  ],
  "avoid_tags": [
   "bacteria",
@@ -17,13 +16,13 @@
  ],
  "prefer_title_shapes": [
   "correction",
-  "comparison",
-  "plain"
+  "comparison"
  ],
  "prefer_length": [
-  "21-35s"
+  "<=20s"
  ],
  "prefer_hours_utc": [
+  "11",
   "08",
   "06"
  ],
