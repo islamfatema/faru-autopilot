@@ -1,22 +1,32 @@
 {
  "channel": "FaRu Fact",
- "start": "2026-12-01",
- "end": "2026-12-28",
+ "start": "2026-12-02",
+ "end": "2026-12-29",
  "channel_totals": {
-  "views": 17925,
-  "estimatedMinutesWatched": 1266,
-  "averageViewDuration": 16,
-  "averageViewPercentage": 44.89,
-  "subscribersGained": 12,
-  "subscribersLost": 4,
-  "likes": 111,
+  "views": 15882,
+  "estimatedMinutesWatched": 1104,
+  "averageViewDuration": 15,
+  "averageViewPercentage": 44.36,
+  "subscribersGained": 11,
+  "subscribersLost": 3,
+  "likes": 97,
   "comments": 218,
   "shares": 5
  },
  "impressions": 0,
  "ctr": 0,
- "subs_per_1k": 0.67,
+ "subs_per_1k": 0.69,
  "videos": [
+  {
+   "id": "QmEnSYLw68c",
+   "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
+   "views": 1028,
+   "pct_viewed": 62.13000000000001,
+   "avg_duration": 14,
+   "subs_gained": 0,
+   "subs_per_1k": 0.0,
+   "minutes_watched": 56
+  },
   {
    "id": "CECQlcBIWq8",
    "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
@@ -26,16 +36,6 @@
    "subs_gained": 0,
    "subs_per_1k": 0.0,
    "minutes_watched": 42
-  },
-  {
-   "id": "QmEnSYLw68c",
-   "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
-   "views": 936,
-   "pct_viewed": 60.480000000000004,
-   "avg_duration": 14,
-   "subs_gained": 0,
-   "subs_per_1k": 0.0,
-   "minutes_watched": 49
   },
   {
    "id": "k8-MFKTuStE",
@@ -50,7 +50,7 @@
   {
    "id": "UAcs9fi4O1Y",
    "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
-   "views": 909,
+   "views": 910,
    "pct_viewed": 51.93,
    "avg_duration": 11,
    "subs_gained": 0,
@@ -66,16 +66,6 @@
    "subs_gained": 5,
    "subs_per_1k": 5.88,
    "minutes_watched": 71
-  },
-  {
-   "id": "nbYhHUecJik",
-   "title": "Dogs Don't See Only Black & White! \ud83d\udc15 #facts #animals #biology",
-   "views": 813,
-   "pct_viewed": 63.800000000000004,
-   "avg_duration": 13,
-   "subs_gained": 0,
-   "subs_per_1k": 0.0,
-   "minutes_watched": 58
   },
   {
    "id": "4VT0qlBq1eY",
@@ -100,7 +90,7 @@
   {
    "id": "HAkC0H5cOe4",
    "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
-   "views": 714,
+   "views": 715,
    "pct_viewed": 26.090000000000003,
    "avg_duration": 12,
    "subs_gained": 1,
@@ -136,6 +126,16 @@
    "subs_gained": 0,
    "subs_per_1k": 0.0,
    "minutes_watched": 26
+  },
+  {
+   "id": "YUjn-RJfbdc",
+   "title": "Are cameras older than photography? #facts#history#technology",
+   "views": 253,
+   "pct_viewed": 42.97,
+   "avg_duration": 10,
+   "subs_gained": 0,
+   "subs_per_1k": 0.0,
+   "minutes_watched": 13
   }
  ]
 }
