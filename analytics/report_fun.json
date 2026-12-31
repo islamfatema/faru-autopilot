@@ -1,83 +1,90 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2026-12-30T13:34:25.377118+00:00",
+  "generated": "2026-12-31T13:48:35.661884+00:00",
   "subscribers": "47",
-  "total_views": "50117",
-  "videos_analysed": 399,
-  "median_views_per_day": 1.1749999999999998,
+  "total_views": "50322",
+  "videos_analysed": 400,
+  "median_views_per_day": 1.1,
   "top_10": [
     {
       "title": "Why Neon Light Glows in Different Colors \ud83d\udca1 #facts #science #physics",
       "views": 998,
-      "vpd": 470.57,
+      "vpd": 318.93,
       "verdict": "WINNER",
       "id": "vzfivCS0sMI"
     },
     {
       "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
       "views": 1028,
-      "vpd": 245.98,
+      "vpd": 198.17,
       "verdict": "WINNER",
       "id": "QmEnSYLw68c"
     },
     {
       "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
       "views": 754,
-      "vpd": 137.93,
+      "vpd": 116.45,
       "verdict": "WINNER",
       "id": "ijmcp5oPuWI"
     },
     {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
       "views": 975,
-      "vpd": 63.45,
+      "vpd": 59.54,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
+      "title": "Alaska Is the Northernmost, Westernmost, and Easternmost State \ud83d\uddfa\ufe0f #facts #shorts #geography",
+      "views": 27,
+      "vpd": 54.0,
+      "verdict": "TOO_NEW",
+      "id": "e4vNU0VdPTE"
+    },
+    {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
       "views": 715,
-      "vpd": 58.11,
+      "vpd": 53.71,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 910,
-      "vpd": 52.5,
+      "vpd": 49.61,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
     },
     {
-      "title": "Why Tennis Balls Are Fuzzy \ud83c\udfbe #facts #sports #physics",
-      "views": 114,
-      "vpd": 37.53,
-      "verdict": "WINNER",
-      "id": "K5WFDx3Ns7w"
-    },
-    {
       "title": "Rubik's Cubes Have 43 Quintillion Combinations \ud83e\udde9 #facts #math #puzzle",
       "views": 925,
-      "vpd": 35.43,
+      "vpd": 34.12,
       "verdict": "WINNER",
       "id": "k8-MFKTuStE"
     },
     {
       "title": "Did T-Rex live closer to humans than to Stegosaurus? #history#science#dinosaurs",
       "views": 850,
-      "vpd": 33.73,
+      "vpd": 32.43,
       "verdict": "WINNER",
       "id": "-sJRF5dZFiQ"
     },
     {
-      "title": "How Spiders Avoid Their Own Sticky Webs! \ud83d\udd77\ufe0f #facts #animals #science",
-      "views": 403,
-      "vpd": 29.92,
+      "title": "Why Tennis Balls Are Fuzzy \ud83c\udfbe #facts #sports #physics",
+      "views": 114,
+      "vpd": 28.15,
       "verdict": "WINNER",
-      "id": "D1xa3PEUqKc"
+      "id": "K5WFDx3Ns7w"
     }
   ],
   "bottom_5": [
+    {
+      "title": "Why does your voice sound different to you? #facts#science#physics",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "dxtLC8s_c2I"
+    },
     {
       "title": "Why does your money disappear with hidden fees? #finance#economy",
       "views": 0,
@@ -105,13 +112,6 @@
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
       "id": "S9cVbvdVpK4"
-    },
-    {
-      "title": "Why Does Your Saliva Protect Your Teeth So Much?",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "des93D7-7Bk"
     }
   ],
   "winning_tags": [
@@ -140,16 +140,22 @@
       "rate": 0.8
     },
     {
-      "tag": "music",
-      "wins": 4,
-      "seen": 5,
-      "rate": 0.8
-    },
-    {
       "tag": "aerodynamics",
       "wins": 7,
       "seen": 9,
       "rate": 0.78
+    },
+    {
+      "tag": "music",
+      "wins": 4,
+      "seen": 6,
+      "rate": 0.67
+    },
+    {
+      "tag": "africa",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
     },
     {
       "tag": "bread",
@@ -176,25 +182,29 @@
       "rate": 0.67
     },
     {
-      "tag": "aviation",
-      "wins": 5,
-      "seen": 9,
-      "rate": 0.56
-    },
-    {
-      "tag": "hygiene",
-      "wins": 7,
-      "seen": 13,
-      "rate": 0.54
+      "tag": "mouth",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
     }
   ],
   "counts": {
-    "WINNER": 117,
-    "AVERAGE": 152,
-    "UNDERPERFORMER": 121,
-    "TOO_NEW": 9
+    "WINNER": 118,
+    "AVERAGE": 155,
+    "UNDERPERFORMER": 120,
+    "TOO_NEW": 7
   },
   "engagement_top_15": [
+    {
+      "title": "Why Strobe Lights Make Motion Look Slow \ud83d\udcab #facts #shorts #physics",
+      "views": 30,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 33.33,
+      "comment_rate": 33.33,
+      "engagement": 200.0,
+      "id": "MnhXaFtpF0c"
+    },
     {
       "title": "Why Geese Fly in a 'V' Shape! \ud83e\udda2 #animals #nature #physics",
       "views": 30,
@@ -214,16 +224,6 @@
       "comment_rate": 33.33,
       "engagement": 200.0,
       "id": "HciHIenucuA"
-    },
-    {
-      "title": "What Happens When You Don't Brush Your Teeth? \ud83e\uddb7 #body #health #hygiene",
-      "views": 31,
-      "likes": 1,
-      "comments": 1,
-      "like_rate": 32.26,
-      "comment_rate": 32.26,
-      "engagement": 193.55,
-      "id": "H1TSCAUs1Ck"
     },
     {
       "title": "Is Your Window Glass Melting Slowly?",
@@ -306,16 +306,6 @@
       "id": "1375pTtpoAU"
     },
     {
-      "title": "Why Does Food Poisoning Happen Hours Later? \ud83e\udd22 #food #science #biology",
-      "views": 31,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 32.26,
-      "engagement": 161.29,
-      "id": "ZZtRZp7-DLc"
-    },
-    {
       "title": "Why Does Your Thumbprint Change When You Press Hard? \ud83d\udd90\ufe0f #facts #body #science",
       "views": 38,
       "likes": 1,
@@ -326,13 +316,23 @@
       "id": "jLaOwfga1rU"
     },
     {
-      "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
+      "title": "Why Does Food Poisoning Happen Hours Later? \ud83e\udd22 #food #science #biology",
       "views": 32,
       "likes": 0,
       "comments": 1,
       "like_rate": 0.0,
       "comment_rate": 31.25,
       "engagement": 156.25,
+      "id": "ZZtRZp7-DLc"
+    },
+    {
+      "title": "Why Baseballs Have Those Distinct Stitches \u26be #sports #physics #aerodynamics",
+      "views": 33,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 30.3,
+      "engagement": 151.52,
       "id": "9_uHlNNQ-tI"
     },
     {
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 79.37
+  "median_engagement": 81.08
 }
