@@ -1,20 +1,20 @@
 {
  "key": "us",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
   "habits",
   "emotions",
-  "energy",
   "hardwork",
-  "clarity",
+  "focus",
+  "energy",
   "boundaries",
-  "grind"
+  "inspiration"
  ],
- "avoid_tags": [],
- "prefer_title_shapes": [
-  "question"
+ "avoid_tags": [
+  "authenticity"
  ],
+ "prefer_title_shapes": [],
  "prefer_length": [],
  "prefer_hours_utc": [
   "00"
