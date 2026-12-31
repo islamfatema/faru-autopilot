@@ -1,20 +1,20 @@
 # Monetisation eligibility - FaRu Fact
 
-Checked 2026-12-30 against the thresholds on YouTube's own eligibility pages.
+Checked 2026-12-31 against the thresholds on YouTube's own eligibility pages.
 
 ## Fan funding (expanded YPP)
 
     no   subscribers                   47 / 500      
-    no   long-form watch hours      12.3 / 3000       (365 days, Shorts excluded)
-    no   or Shorts views             21737 / 3000000    (90 days, PUBLIC views)
+    no   long-form watch hours      12.5 / 3000       (365 days, Shorts excluded)
+    no   or Shorts views             21337 / 3000000    (90 days, PUBLIC views)
          the threshold counts ENGAGED views, which measured about a quarter of that
-    MET  public uploads               586 / 3          (90 days)
+    MET  public uploads               594 / 3          (90 days)
 
 ## Ad revenue (full YPP)
 
     no   subscribers                   47 / 1000     
-    no   long-form watch hours      12.3 / 4000       (365 days, Shorts excluded)
-    no   or Shorts views             21737 / 10000000   (90 days, PUBLIC views)
+    no   long-form watch hours      12.5 / 4000       (365 days, Shorts excluded)
+    no   or Shorts views             21337 / 10000000   (90 days, PUBLIC views)
          the threshold counts ENGAGED views, which measured about a quarter of that
 
 ## Settings, which are true or false today
