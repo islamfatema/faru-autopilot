@@ -1,83 +1,97 @@
 {
   "channel": "Rise With Fate",
-  "generated": "2026-12-31T13:48:41.181482+00:00",
+  "generated": "2027-01-01T14:24:28.302729+00:00",
   "subscribers": "192",
-  "total_views": "41830",
+  "total_views": "41857",
   "videos_analysed": 400,
-  "median_views_per_day": 0.79,
+  "median_views_per_day": 0.76,
   "top_10": [
     {
       "title": "Is Mouth Breathing Keeping You Anxious? #health #mindset #focus",
       "views": 930,
-      "vpd": 41.24,
+      "vpd": 39.45,
       "verdict": "WINNER",
       "id": "DPP02L4fGL0"
     },
     {
       "title": "Design Your Own Future Blueprint \ud83d\uddfa\ufe0f #vision #creation #clarity",
       "views": 329,
-      "vpd": 19.1,
+      "vpd": 18.03,
       "verdict": "WINNER",
       "id": "-EV6aFCve2A"
     },
     {
       "title": "Is It Too Late To Say Sorry? It's For You. #peace #growth #release",
       "views": 500,
-      "vpd": 16.45,
+      "vpd": 15.92,
       "verdict": "WINNER",
       "id": "n_I0xmmIFV8"
     },
     {
       "title": "Missing Someone Isn't Love Returning #healing #mindset #growth",
-      "views": 397,
-      "vpd": 14.98,
+      "views": 398,
+      "vpd": 14.46,
       "verdict": "WINNER",
       "id": "ENfXtnD723s"
     },
     {
       "title": "Why Your Cold Hands Are Actually Fear",
       "views": 436,
-      "vpd": 14.28,
+      "vpd": 13.81,
       "verdict": "WINNER",
       "id": "R8HBjQ5NsfY"
     },
     {
-      "title": "Your Answers Aren't In Your Head \ud83e\udde0 #action #clarity #overthinking",
-      "views": 7,
-      "vpd": 14.0,
-      "verdict": "TOO_NEW",
-      "id": "Yk7NwMgATkk"
-    },
-    {
       "title": "How To Stop Catastrophizing? It's Your Protection. #mindset #clarity #growth",
       "views": 468,
-      "vpd": 12.75,
+      "vpd": 12.4,
       "verdict": "WINNER",
       "id": "uVX-1Iv5C1c"
     },
     {
       "title": "You Think You Are Anti-Social When You Are Drained \ud83d\udd0b #energy #boundaries #shorts",
       "views": 359,
-      "vpd": 12.57,
+      "vpd": 12.13,
       "verdict": "WINNER",
       "id": "u5_ZHocTgqM"
     },
     {
       "title": "Your Goal Is Not The Hardest Part \ud83c\udfaf #action #process #shorts",
       "views": 191,
-      "vpd": 10.91,
+      "vpd": 10.31,
       "verdict": "WINNER",
       "id": "JFBifP_T7wo"
     },
     {
       "title": "You Think 'Loser' Is Who You Are. It's A Verb. #identity #action #growth",
       "views": 226,
-      "vpd": 8.53,
+      "vpd": 8.21,
       "verdict": "WINNER",
       "id": "XT9csSYm0mw"
+    },
+    {
+      "title": "How To Stop Arguing? You Need To Be Heard.",
+      "views": 233,
+      "vpd": 7.97,
+      "verdict": "WINNER",
+      "id": "qLN2DyeXQWE"
     }
   ],
   "bottom_5": [
+    {
+      "title": "Waking Up At 3 AM Isn't Broken Sleep #sleep #mindset #health",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "wGEnswR4cJE"
+    },
+    {
+      "title": "Why You Keep Hitting Behind Your Golf Shots",
+      "views": 0,
+      "vpd": 0.0,
+      "verdict": "UNDERPERFORMER",
+      "id": "xFWkeHmAUAU"
+    },
     {
       "title": "Why Your Brain Holds Onto Embarrassing Memories \ud83e\udde0 #mindset #growth #memory",
       "views": 0,
@@ -98,20 +112,6 @@
       "vpd": 0.0,
       "verdict": "UNDERPERFORMER",
       "id": "wbH9z_AN03g"
-    },
-    {
-      "title": "The Shortest War Lasted Less Than An HOUR \u2694\ufe0f #brevity #impact #decision",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "wTaLL1064UQ"
-    },
-    {
-      "title": "Why Overloaded Backpacks Make Us Feel Stuck in Time",
-      "views": 0,
-      "vpd": 0.0,
-      "verdict": "UNDERPERFORMER",
-      "id": "ogyK21sOt5k"
     }
   ],
   "winning_tags": [
@@ -123,9 +123,9 @@
     },
     {
       "tag": "patterns",
-      "wins": 13,
-      "seen": 19,
-      "rate": 0.68
+      "wins": 12,
+      "seen": 18,
+      "rate": 0.67
     },
     {
       "tag": "individuality",
@@ -140,24 +140,6 @@
       "rate": 0.67
     },
     {
-      "tag": "process",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "planning",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "healing",
-      "wins": 17,
-      "seen": 28,
-      "rate": 0.61
-    },
-    {
       "tag": "selfrespect",
       "wins": 6,
       "seen": 10,
@@ -170,29 +152,47 @@
       "rate": 0.6
     },
     {
-      "tag": "protection",
-      "wins": 3,
-      "seen": 5,
-      "rate": 0.6
+      "tag": "selfcontrol",
+      "wins": 4,
+      "seen": 7,
+      "rate": 0.57
+    },
+    {
+      "tag": "healing",
+      "wins": 15,
+      "seen": 27,
+      "rate": 0.56
+    },
+    {
+      "tag": "communication",
+      "wins": 6,
+      "seen": 11,
+      "rate": 0.55
     },
     {
       "tag": "control",
-      "wins": 7,
-      "seen": 12,
-      "rate": 0.58
+      "wins": 6,
+      "seen": 11,
+      "rate": 0.55
     },
     {
-      "tag": "mindfulness",
-      "wins": 28,
-      "seen": 51,
-      "rate": 0.55
+      "tag": "connection",
+      "wins": 15,
+      "seen": 28,
+      "rate": 0.54
+    },
+    {
+      "tag": "fear",
+      "wins": 10,
+      "seen": 19,
+      "rate": 0.53
     }
   ],
   "counts": {
-    "WINNER": 129,
-    "AVERAGE": 116,
-    "UNDERPERFORMER": 151,
-    "TOO_NEW": 4
+    "WINNER": 125,
+    "AVERAGE": 119,
+    "UNDERPERFORMER": 149,
+    "TOO_NEW": 7
   },
   "engagement_top_15": [
     {

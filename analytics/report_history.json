@@ -1,80 +1,80 @@
 {
   "channel": "History That Explains the World",
-  "generated": "2026-12-31T13:48:31.084253+00:00",
+  "generated": "2027-01-01T14:24:18.804659+00:00",
   "subscribers": "159",
-  "total_views": "117477",
+  "total_views": "117621",
   "videos_analysed": 400,
-  "median_views_per_day": 2.1550000000000002,
+  "median_views_per_day": 2.02,
   "top_10": [
     {
       "title": "Why Bathmats Have Rubber Backing \ud83d\udec1 #history #home #safety",
       "views": 1059,
-      "vpd": 146.32,
+      "vpd": 128.17,
       "verdict": "WINNER",
       "id": "ABsGN5SOZj8"
     },
     {
-      "title": "Abraham Lincoln Shared the Planet With the Last Samurai \ud83c\uddfa\ud83c\uddf8 #history #japan #shorts",
-      "views": 135,
-      "vpd": 57.65,
-      "verdict": "WINNER",
-      "id": "6UPAkCiQrmU"
-    },
-    {
       "title": "Why Firefighters Wear Red Helmets and Coats \ud83d\ude92 #history #shorts #safety",
       "views": 1098,
-      "vpd": 56.24,
+      "vpd": 53.43,
       "verdict": "WINNER",
       "id": "F5fENQWcfPk"
     },
     {
       "title": "Ancient Romans Taxed Urine to Fund the Treasury \ud83e\ude99 #history #rome #economy",
       "views": 1009,
-      "vpd": 46.84,
+      "vpd": 44.71,
       "verdict": "WINNER",
       "id": "6lpoTEFySKI"
     },
     {
+      "title": "Abraham Lincoln Shared the Planet With the Last Samurai \ud83c\uddfa\ud83c\uddf8 #history #japan #shorts",
+      "views": 137,
+      "vpd": 40.69,
+      "verdict": "WINNER",
+      "id": "6UPAkCiQrmU"
+    },
+    {
       "title": "Ancient Babies Wore No Disposable Diapers \ud83d\udc76 #history #parenting #innovation",
       "views": 1171,
-      "vpd": 36.65,
+      "vpd": 35.51,
       "verdict": "WINNER",
       "id": "VoqgXQ1QFvU"
     },
     {
-      "title": "Why We Call an Unlucky Streak a Jinx \ud83e\udd85 #history #shorts #language",
-      "views": 181,
-      "vpd": 28.28,
-      "verdict": "WINNER",
-      "id": "nXJo6LBvEbE"
-    },
-    {
       "title": "Why Escalators Have Side Brushes \ud83e\ude9c #history #safety #engineering",
       "views": 703,
-      "vpd": 27.01,
+      "vpd": 25.99,
       "verdict": "WINNER",
       "id": "7TzKogc-9H8"
     },
     {
       "title": "Ancient Romans Drank Wine Mixed With Melted Snow \ud83c\udf77 #history #rome #food",
       "views": 492,
-      "vpd": 26.87,
+      "vpd": 25.44,
       "verdict": "WINNER",
       "id": "-Gr_7xDrco0"
     },
     {
-      "title": "Samurai Armor Was Tied Together With Raw Silk \ud83d\udc58 #history #japan #armor",
-      "views": 286,
-      "vpd": 23.31,
+      "title": "Why We Call an Unlucky Streak a Jinx \ud83e\udd85 #history #shorts #language",
+      "views": 181,
+      "vpd": 24.38,
       "verdict": "WINNER",
-      "id": "oEIFCxxsclg"
+      "id": "nXJo6LBvEbE"
     },
     {
-      "title": "Why Wedding Dresses Are Traditionally White \ud83d\udc70 #history #shorts",
-      "views": 477,
-      "vpd": 22.38,
-      "verdict": "WINNER",
-      "id": "8I6CBOFoHJw"
+      "title": "Why Beer Bottles Are Brown and Green \ud83c\udf7a #history #shorts #science",
+      "views": 12,
+      "vpd": 24.0,
+      "verdict": "TOO_NEW",
+      "id": "DP02pVXILzg"
+    },
+    {
+      "title": "The Military Lie Behind Carrots Improving Eyesight \ud83e\udd55 #history #wwii #science",
+      "views": 12,
+      "vpd": 24.0,
+      "verdict": "TOO_NEW",
+      "id": "C3AhuxFvDck"
     }
   ],
   "bottom_5": [
@@ -116,9 +116,9 @@
   ],
   "winning_tags": [
     {
-      "tag": "myths",
-      "wins": 3,
-      "seen": 3,
+      "tag": "industry",
+      "wins": 4,
+      "seen": 4,
       "rate": 1.0
     },
     {
@@ -134,16 +134,22 @@
       "rate": 0.8
     },
     {
-      "tag": "industry",
-      "wins": 3,
-      "seen": 4,
-      "rate": 0.75
-    },
-    {
       "tag": "armor",
       "wins": 7,
       "seen": 10,
       "rate": 0.7
+    },
+    {
+      "tag": "justice",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "castles",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
     },
     {
       "tag": "1900s",
@@ -176,12 +182,6 @@
       "rate": 0.67
     },
     {
-      "tag": "gaming",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
       "tag": "army",
       "wins": 5,
       "seen": 8,
@@ -189,20 +189,20 @@
     }
   ],
   "counts": {
-    "WINNER": 122,
-    "AVERAGE": 137,
-    "UNDERPERFORMER": 131,
+    "WINNER": 119,
+    "AVERAGE": 135,
+    "UNDERPERFORMER": 136,
     "TOO_NEW": 10
   },
   "engagement_top_15": [
     {
       "title": "How Romans Explored Deep South Africa's Interior Trade Routes",
-      "views": 50,
+      "views": 51,
       "likes": 1,
       "comments": 3,
-      "like_rate": 20.0,
-      "comment_rate": 60.0,
-      "engagement": 320.0,
+      "like_rate": 19.61,
+      "comment_rate": 58.82,
+      "engagement": 313.73,
       "id": "n4nwN5uqBLk"
     },
     {
@@ -234,6 +234,16 @@
       "comment_rate": 33.33,
       "engagement": 166.67,
       "id": "1KJ7QOzp-0Q"
+    },
+    {
+      "title": "How Croatian Soldiers Invented the Necktie \ud83d\udc54 #history #fashion #military",
+      "views": 31,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 32.26,
+      "engagement": 161.29,
+      "id": "O5i-OO_wgH0"
     },
     {
       "title": "Why Stores Have Fixed Price Tags \ud83c\udff7\ufe0f #history #shopping #shorts",
@@ -276,16 +286,6 @@
       "id": "9G0cAPDRbZs"
     },
     {
-      "title": "Ancient Romans Kept Pet Mullet Fish With Jewels \ud83d\udc1f #history #rome #pets",
-      "views": 34,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 29.41,
-      "engagement": 147.06,
-      "id": "rhKLi_SXjAQ"
-    },
-    {
       "title": "Why Most Songs Are Three Minutes Long \ud83c\udfb5 #history #music #shorts",
       "views": 34,
       "likes": 0,
@@ -316,6 +316,16 @@
       "id": "K4lMfPA1DB0"
     },
     {
+      "title": "Ancient Romans Kept Pet Mullet Fish With Jewels \ud83d\udc1f #history #rome #pets",
+      "views": 35,
+      "likes": 0,
+      "comments": 1,
+      "like_rate": 0.0,
+      "comment_rate": 28.57,
+      "engagement": 142.86,
+      "id": "rhKLi_SXjAQ"
+    },
+    {
       "title": "Why Professional Tennis Balls Are Yellow \ud83c\udfbe #history #shorts",
       "views": 35,
       "likes": 0,
@@ -334,16 +344,6 @@
       "comment_rate": 22.73,
       "engagement": 136.36,
       "id": "B6UwyoWIxKw"
-    },
-    {
-      "title": "Woolly Mammoths Survived While London Was Founded \ud83e\udda3 #history #london #animals",
-      "views": 37,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 27.03,
-      "engagement": 135.14,
-      "id": "jP2uZ6Hpt5s"
     }
   ],
   "engagement_bottom_10": [
@@ -419,7 +419,7 @@
     },
     {
       "title": "Why the Romans Destroyed the Jewish Temple in 70 AD",
-      "views": 30,
+      "views": 31,
       "likes": 0,
       "comments": 0,
       "like_rate": 0.0,
@@ -448,5 +448,5 @@
       "id": "B8cdd0IHBL4"
     }
   ],
-  "median_engagement": 48.78
+  "median_engagement": 49.18
 }
