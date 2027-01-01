@@ -1,17 +1,19 @@
 {
  "key": "us",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "growth/playbook_us.json",
  "prefer_tags": [
   "habits",
-  "emotions",
   "hardwork",
   "focus",
-  "energy",
-  "boundaries",
-  "inspiration"
+  "control",
+  "healing",
+  "courage",
+  "inspiration",
+  "boundaries"
  ],
  "avoid_tags": [
+  "emotion",
   "authenticity"
  ],
  "prefer_title_shapes": [],
