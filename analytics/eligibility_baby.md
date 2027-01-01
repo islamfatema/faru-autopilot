@@ -1,6 +1,6 @@
 # Monetisation eligibility - LuluLand Baby
 
-Checked 2026-12-31 against the thresholds on YouTube's own eligibility pages.
+Checked 2027-01-01 against the thresholds on YouTube's own eligibility pages.
 
 ## Fan funding (expanded YPP)
 
@@ -8,7 +8,7 @@ Checked 2026-12-31 against the thresholds on YouTube's own eligibility pages.
     no   long-form watch hours      22.3 / 3000       (365 days, Shorts excluded)
     no   or Shorts views               267 / 3000000    (90 days, PUBLIC views)
          the threshold counts ENGAGED views, which measured about a quarter of that
-    MET  public uploads               176 / 3          (90 days)
+    MET  public uploads               181 / 3          (90 days)
 
 ## Ad revenue (full YPP)
 
