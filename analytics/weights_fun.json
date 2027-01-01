@@ -1,26 +1,24 @@
 {
  "key": "fun",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "growth/playbook_fun.json",
  "prefer_tags": [
+  "ancient",
+  "anatomy",
   "earth",
   "cars",
-  "ancient",
   "engineering",
-  "interesting",
-  "funfacts"
+  "interesting"
  ],
  "avoid_tags": [
-  "brain",
   "bacteria",
   "cleaning"
  ],
  "prefer_title_shapes": [
-  "correction"
+  "correction",
+  "comparison"
  ],
- "prefer_length": [
-  "21-35s"
- ],
+ "prefer_length": [],
  "prefer_hours_utc": [
   "08"
  ],
