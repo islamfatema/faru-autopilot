@@ -1,14 +1,12 @@
 {
  "key": "history",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "growth/playbook_history.json",
  "prefer_tags": [
   "fitness",
   "health",
-  "army",
-  "ancient",
-  "architecture",
   "exploration",
+  "ancient",
   "documentary"
  ],
  "avoid_tags": [
@@ -23,8 +21,8 @@
  "prefer_length": [],
  "prefer_hours_utc": [
   "09",
-  "13",
-  "06"
+  "00",
+  "13"
  ],
  "recovery_mode": false,
  "biggest_problem": "WEAK_HOOK"
