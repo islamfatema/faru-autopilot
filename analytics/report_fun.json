@@ -1,80 +1,80 @@
 {
   "channel": "FaRu Fact",
-  "generated": "2027-01-01T14:24:23.281605+00:00",
+  "generated": "2027-01-02T12:55:46.452769+00:00",
   "subscribers": "47",
-  "total_views": "50428",
+  "total_views": "50839",
   "videos_analysed": 400,
-  "median_views_per_day": 1.06,
+  "median_views_per_day": 1.02,
   "top_10": [
     {
-      "title": "Cats Cannot Taste Sweet Things \ud83d\udc31 #facts #shorts #animals",
-      "views": 175,
-      "vpd": 350.0,
-      "verdict": "TOO_NEW",
-      "id": "yVx2xaEo6YE"
-    },
-    {
       "title": "Why Neon Light Glows in Different Colors \ud83d\udca1 #facts #science #physics",
-      "views": 1000,
-      "vpd": 240.72,
+      "views": 1002,
+      "vpd": 196.63,
       "verdict": "WINNER",
       "id": "vzfivCS0sMI"
     },
     {
+      "title": "Cats Cannot Taste Sweet Things \ud83d\udc31 #facts #shorts #animals",
+      "views": 175,
+      "vpd": 159.09,
+      "verdict": "WINNER",
+      "id": "yVx2xaEo6YE"
+    },
+    {
       "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
       "views": 1028,
-      "vpd": 165.47,
+      "vpd": 143.78,
       "verdict": "WINNER",
       "id": "QmEnSYLw68c"
     },
     {
-      "title": "Flamingos Are Born Gray \ud83e\udda9 #facts #shorts #animals",
-      "views": 71,
-      "vpd": 142.0,
-      "verdict": "TOO_NEW",
-      "id": "1ZxbClbrlOU"
-    },
-    {
       "title": "Why Diesel Engines Don't Have Spark Plugs \ud83d\ude97 #facts #shorts #engineering",
       "views": 754,
-      "vpd": 100.53,
+      "vpd": 89.36,
       "verdict": "WINNER",
       "id": "ijmcp5oPuWI"
     },
     {
-      "title": "Humans Have a Secret Superpower: The Dive Reflex! \ud83c\udfca #facts #shorts #humanbody",
-      "views": 34,
-      "vpd": 68.0,
-      "verdict": "TOO_NEW",
-      "id": "tTY923BOlkc"
-    },
-    {
       "title": "Why Old Paper Books Turn Yellow Over Time \ud83d\udcda #facts #history #science",
-      "views": 975,
-      "vpd": 56.03,
+      "views": 976,
+      "vpd": 53.22,
       "verdict": "WINNER",
       "id": "CECQlcBIWq8"
     },
     {
-      "title": "Lobsters Taste With Their Legs \ud83e\udd9e #facts #shorts #animals",
-      "views": 27,
-      "vpd": 54.0,
-      "verdict": "TOO_NEW",
-      "id": "EJGXP0F9hQA"
+      "title": "Flamingos Are Born Gray \ud83e\udda9 #facts #shorts #animals",
+      "views": 70,
+      "vpd": 48.98,
+      "verdict": "WINNER",
+      "id": "1ZxbClbrlOU"
     },
     {
       "title": "Why Most Streetlights Glow Orange \ud83d\udca1 #facts #science #technology",
       "views": 716,
-      "vpd": 49.94,
+      "vpd": 46.86,
       "verdict": "WINNER",
       "id": "HAkC0H5cOe4"
     },
     {
       "title": "Why Golf Flags Have a Wavy Part! \u26f3 #facts #sports #design",
       "views": 910,
-      "vpd": 46.99,
+      "vpd": 44.82,
       "verdict": "WINNER",
       "id": "UAcs9fi4O1Y"
+    },
+    {
+      "title": "Lobsters Taste With Their Legs \ud83e\udd9e #facts #shorts #animals",
+      "views": 52,
+      "vpd": 42.89,
+      "verdict": "WINNER",
+      "id": "EJGXP0F9hQA"
+    },
+    {
+      "title": "Humans Have a Secret Superpower: The Dive Reflex! \ud83c\udfca #facts #shorts #humanbody",
+      "views": 40,
+      "vpd": 33.1,
+      "verdict": "WINNER",
+      "id": "tTY923BOlkc"
     }
   ],
   "bottom_5": [
@@ -116,13 +116,13 @@
   ],
   "winning_tags": [
     {
-      "tag": "mountains",
+      "tag": "motion",
       "wins": 3,
       "seen": 3,
       "rate": 1.0
     },
     {
-      "tag": "digestion",
+      "tag": "mountains",
       "wins": 3,
       "seen": 3,
       "rate": 1.0
@@ -142,20 +142,8 @@
     {
       "tag": "metal",
       "wins": 4,
-      "seen": 5,
-      "rate": 0.8
-    },
-    {
-      "tag": "aerodynamics",
-      "wins": 7,
-      "seen": 9,
-      "rate": 0.78
-    },
-    {
-      "tag": "earth",
-      "wins": 15,
-      "seen": 22,
-      "rate": 0.68
+      "seen": 6,
+      "rate": 0.67
     },
     {
       "tag": "africa",
@@ -165,12 +153,6 @@
     },
     {
       "tag": "bread",
-      "wins": 2,
-      "seen": 3,
-      "rate": 0.67
-    },
-    {
-      "tag": "motion",
       "wins": 2,
       "seen": 3,
       "rate": 0.67
@@ -186,15 +168,43 @@
       "wins": 2,
       "seen": 3,
       "rate": 0.67
+    },
+    {
+      "tag": "cities",
+      "wins": 2,
+      "seen": 3,
+      "rate": 0.67
+    },
+    {
+      "tag": "earth",
+      "wins": 15,
+      "seen": 24,
+      "rate": 0.62
+    },
+    {
+      "tag": "animals",
+      "wins": 15,
+      "seen": 25,
+      "rate": 0.6
     }
   ],
   "counts": {
-    "WINNER": 118,
-    "AVERAGE": 155,
-    "UNDERPERFORMER": 118,
-    "TOO_NEW": 9
+    "WINNER": 125,
+    "AVERAGE": 147,
+    "UNDERPERFORMER": 121,
+    "TOO_NEW": 7
   },
   "engagement_top_15": [
+    {
+      "title": "Alaska Is the Northernmost, Westernmost, and Easternmost State \ud83d\uddfa\ufe0f #facts #shorts #geography",
+      "views": 30,
+      "likes": 1,
+      "comments": 1,
+      "like_rate": 33.33,
+      "comment_rate": 33.33,
+      "engagement": 200.0,
+      "id": "e4vNU0VdPTE"
+    },
     {
       "title": "Why Geese Fly in a 'V' Shape! \ud83e\udda2 #animals #nature #physics",
       "views": 30,
@@ -217,12 +227,12 @@
     },
     {
       "title": "Why Strobe Lights Make Motion Look Slow \ud83d\udcab #facts #shorts #physics",
-      "views": 32,
+      "views": 33,
       "likes": 1,
       "comments": 1,
-      "like_rate": 31.25,
-      "comment_rate": 31.25,
-      "engagement": 187.5,
+      "like_rate": 30.3,
+      "comment_rate": 30.3,
+      "engagement": 181.82,
       "id": "MnhXaFtpF0c"
     },
     {
@@ -334,19 +344,29 @@
       "comment_rate": 30.3,
       "engagement": 151.52,
       "id": "4snaOUwo9S0"
-    },
-    {
-      "title": "How a Moving Bicycle Stays Upright! \ud83d\udeb2 #facts #physics #engineering",
-      "views": 34,
-      "likes": 0,
-      "comments": 1,
-      "like_rate": 0.0,
-      "comment_rate": 29.41,
-      "engagement": 147.06,
-      "id": "xI45LglKGdk"
     }
   ],
   "engagement_bottom_10": [
+    {
+      "title": "Why Your Tongue Doesn't Rest Where You Think!",
+      "views": 803,
+      "likes": 3,
+      "comments": 1,
+      "like_rate": 3.74,
+      "comment_rate": 1.25,
+      "engagement": 9.96,
+      "id": "4VT0qlBq1eY"
+    },
+    {
+      "title": "Why Corkscrews Have That Tiny Wire Coil! \ud83c\udf77 #facts #shorts #history",
+      "views": 1028,
+      "likes": 4,
+      "comments": 1,
+      "like_rate": 3.89,
+      "comment_rate": 0.97,
+      "engagement": 8.75,
+      "id": "QmEnSYLw68c"
+    },
     {
       "title": "Sloths Can Hold Their Breath Longer Than Dolphins \ud83e\udda5 #facts #shorts",
       "views": 355,
@@ -379,12 +399,12 @@
     },
     {
       "title": "Why Neon Light Glows in Different Colors \ud83d\udca1 #facts #science #physics",
-      "views": 1000,
+      "views": 1002,
       "likes": 2,
       "comments": 1,
       "like_rate": 2.0,
       "comment_rate": 1.0,
-      "engagement": 7.0,
+      "engagement": 6.99,
       "id": "vzfivCS0sMI"
     },
     {
@@ -396,26 +416,6 @@
       "comment_rate": 0.0,
       "engagement": 4.59,
       "id": "UGZKIYdyTnE"
-    },
-    {
-      "title": "Cats Cannot Taste Sweet Things \ud83d\udc31 #facts #shorts #animals",
-      "views": 175,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "yVx2xaEo6YE"
-    },
-    {
-      "title": "Humans Have a Secret Superpower: The Dive Reflex! \ud83c\udfca #facts #shorts #humanbody",
-      "views": 34,
-      "likes": 0,
-      "comments": 0,
-      "like_rate": 0.0,
-      "comment_rate": 0.0,
-      "engagement": 0.0,
-      "id": "tTY923BOlkc"
     },
     {
       "title": "Were woolly mammoths alive when pyramids were built? #facts#history#animals",
@@ -448,5 +448,5 @@
       "id": "4QXdtF7g8lQ"
     }
   ],
-  "median_engagement": 81.08
+  "median_engagement": 83.33
 }
